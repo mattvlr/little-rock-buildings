@@ -1,6 +1,6 @@
 # Little Rock buildings
 
-3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1961 and 1985. 541 models, all glTF.
+3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1961 and 1985. 658 models, all glTF.
 
 I'm building a city sim of Little Rock through the years. These are the buildings I've made for it so far. They seemed worth putting out on their own.
 
@@ -10,12 +10,12 @@ I'm building a city sim of Little Rock through the years. These are the building
 
 | Folder | What | Models |
 |---|---|---|
-| `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 144 |
+| `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 163 |
 | `1913/structures` | the three railroad bridges and a footbridge | 4 |
-| `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 184 |
+| `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 236 |
 | `1961/structures` | four river bridges and the piers of the old footbridge | 5 |
 | `1961/houses` | a sample of houses, with a few garages, sheds and stores | 38 |
-| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 160 |
+| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 206 |
 | `1985/structures` | five river bridges and Murray Lock and Dam | 6 |
 
 Each year is really one day: 15 June 1913, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.

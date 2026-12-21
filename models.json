@@ -1,5 +1,5 @@
 {
- "count": 541,
+ "count": 658,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -25,7 +25,7 @@
   },
   {
    "id": "albert-pike-consistory",
-   "name": "The Albert Pike Consistory of 1902 (A.A.S.R.M.), Scott and E 8th, north-east corner, as in June 1913",
+   "name": "The Albert Pike Consistory (1902, enlarged 1913; A.A.S.R.M.), Scott and E 8th, north-west corner, as in June 1913",
    "era": 1913,
    "stands_in": [
     1913
@@ -36,13 +36,13 @@
    "confidence": null,
    "style": null,
    "lon": -92.27079,
-   "lat": 34.74132,
-   "heading": 278.0,
+   "lat": 34.74131,
+   "heading": 99.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3376,
-   "bytes": 217248,
+   "triangles": 11909,
+   "bytes": 504140,
    "file": "1913/landmarks/albert-pike-consistory.glb"
   },
   {
@@ -55,7 +55,7 @@
    "built": "1913",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
    "lon": -92.27188,
    "lat": 34.7569,
@@ -63,8 +63,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4002,
-   "bytes": 267996,
+   "triangles": 11712,
+   "bytes": 589004,
    "file": "1913/landmarks/argenta-high-school.glb"
   },
   {
@@ -119,24 +119,21 @@
    "name": "The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1908",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27154,
-   "lat": 34.74654,
-   "heading": 189.3,
+   "lon": -92.27151,
+   "lat": 34.74657,
+   "heading": 189.5,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3420,
-   "bytes": 213616,
+   "triangles": 17127,
+   "bytes": 772660,
    "file": "1913/landmarks/arkansas-gazette-building.glb"
   },
   {
@@ -294,28 +291,6 @@
    "file": "1913/landmarks/bank-1913-b13415.glb"
   },
   {
-   "id": "bank-1913-b13553",
-   "name": "The bank at the south-west corner of 3rd and Main",
-   "era": 1913,
-   "stands_in": [
-    1913
-   ],
-   "built": "by 1913",
-   "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
-   "style": null,
-   "lon": -92.27111,
-   "lat": 34.74604,
-   "heading": 99.4,
-   "elev_m": null,
-   "plan_source": "sanborn",
-   "osm": false,
-   "triangles": 426,
-   "bytes": 36760,
-   "file": "1913/landmarks/bank-1913-b13553.glb"
-  },
-  {
    "id": "bank-1913-b13765",
    "name": "A bank on W 4th between Main and Louisiana",
    "era": 1913,
@@ -449,8 +424,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1540,
-   "bytes": 91748,
+   "triangles": 1668,
+   "bytes": 98864,
    "file": "1913/landmarks/boyle-building.glb"
   },
   {
@@ -458,10 +433,7 @@
    "name": "Bracy-Manning House (c.1898), E 6th",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "c.1898",
    "kind": "landmark",
@@ -474,8 +446,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 636,
-   "bytes": 46928,
+   "triangles": 23770,
+   "bytes": 1125340,
    "file": "1913/landmarks/bracy-manning-house.glb"
   },
   {
@@ -483,23 +455,21 @@
    "name": "The J. E. Bush School (1891), 21st and Barber",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961
+    1913
    ],
    "built": "1891",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.26255,
-   "lat": 34.72773,
-   "heading": 214.7,
+   "lon": -92.26248,
+   "lat": 34.72792,
+   "heading": 2.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2847,
-   "bytes": 194056,
+   "triangles": 9061,
+   "bytes": 589712,
    "file": "1913/landmarks/bush.glb"
   },
   {
@@ -552,25 +522,24 @@
   },
   {
    "id": "catholic-high-school",
-   "name": "Little Rock College / Catholic High School, the 1911 building, S State",
+   "name": "Little Rock College and St. John's Seminary, the 1911 building, S State",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
    "built": "1911",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.2823,
+   "lon": -92.28227,
    "lat": 34.7243,
    "heading": 272.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2752,
-   "bytes": 185160,
+   "triangles": 12630,
+   "bytes": 585640,
    "file": "1913/landmarks/catholic-high-school.glb"
   },
   {
@@ -601,7 +570,8 @@
    "name": "Little Rock Central Fire Station (Thompson and Harding, 1913), as new in June 1913",
    "era": 1913,
    "stands_in": [
-    1913
+    1913,
+    1939
    ],
    "built": "1913",
    "kind": "landmark",
@@ -614,8 +584,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2287,
-   "bytes": 144436,
+   "triangles": 2395,
+   "bytes": 151040,
    "file": "1913/landmarks/central-fire-station-1913.glb"
   },
   {
@@ -1683,8 +1653,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 19138,
-   "bytes": 705700,
+   "triangles": 15584,
+   "bytes": 710600,
    "file": "1913/landmarks/ch-second-presbyterian-1913.glb"
   },
   {
@@ -1881,8 +1851,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 20717,
-   "bytes": 719384,
+   "triangles": 16112,
+   "bytes": 729044,
    "file": "1913/landmarks/ch-winfield-1913.glb"
   },
   {
@@ -1952,25 +1922,47 @@
    "file": "1913/landmarks/clendenin-school-1913.glb"
   },
   {
+   "id": "concordia-hall",
+   "name": "Concordia Hall, East Markham Street",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1882",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26628,
+   "lat": 34.74726,
+   "heading": 8.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 9533,
+   "bytes": 476856,
+   "file": "1913/landmarks/concordia-hall.glb"
+  },
+  {
    "id": "cook-building-1913",
-   "name": "The Cook Building (1891), Main at W 5th, North Little Rock, south-west corner",
+   "name": "The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",
    "era": 1913,
    "stands_in": [
     1913
    ],
    "built": "1891",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.26794,
-   "lat": 34.75792,
-   "heading": 90.8,
+   "lon": -92.26793,
+   "lat": 34.7579,
+   "heading": 91.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1974,
-   "bytes": 132208,
+   "triangles": 11717,
+   "bytes": 569504,
    "file": "1913/landmarks/cook-building-1913.glb"
   },
   {
@@ -2010,25 +2002,24 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26459,
-   "lat": 34.74284,
-   "heading": 188.8,
+   "lon": -92.26458,
+   "lat": 34.74287,
+   "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 860,
-   "bytes": 60400,
+   "triangles": 932,
+   "bytes": 64672,
    "file": "1913/landmarks/curran-hall.glb"
   },
   {
    "id": "donaghey-building",
-   "name": "The Geo. W. Donaghey Building of 1911 (Hollenberg Music Co. corner; the Waldon Building by 1950), Main at E 7th, north-east corner",
+   "name": "The Geo. W. Donaghey Building (1911), Main at E 7th, north-east corner",
    "era": 1913,
    "stands_in": [
     1913,
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1911",
    "kind": "landmark",
@@ -2037,12 +2028,12 @@
    "style": null,
    "lon": -92.27108,
    "lat": 34.74235,
-   "heading": 276.4,
+   "heading": 279.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4246,
-   "bytes": 274420,
+   "triangles": 11703,
+   "bytes": 587164,
    "file": "1913/landmarks/donaghey-building.glb"
   },
   {
@@ -2069,28 +2060,47 @@
   },
   {
    "id": "elks-club",
-   "name": "B.P.O.E. Elks Club (1908), the Woman's City Club from 1928, 4th and Scott",
+   "name": "B.P.O.E. Elks Club (Lodge No. 29), Fourth and Scott",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
-   "built": "1908",
+   "built": "1911",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.26943,
-   "lat": 34.74475,
-   "heading": 278.8,
+   "lat": 34.74476,
+   "heading": 279.6,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2733,
-   "bytes": 180840,
+   "triangles": 11586,
+   "bytes": 540616,
    "file": "1913/landmarks/elks-club.glb"
+  },
+  {
+   "id": "faucette-building",
+   "name": "Faucette Building, Main Street at East Fourth, North Little Rock (1890-91)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1891",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26747,
+   "lat": 34.75721,
+   "heading": 271.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10955,
+   "bytes": 530796,
+   "file": "1913/landmarks/faucette-building.glb"
   },
   {
    "id": "first-baptist-church",
@@ -2104,14 +2114,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27849,
-   "lat": 34.74294,
-   "heading": 276.4,
+   "lon": -92.27843,
+   "lat": 34.74292,
+   "heading": 279.9,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2614,
-   "bytes": 174836,
+   "triangles": 12340,
+   "bytes": 560880,
    "file": "1913/landmarks/first-baptist-church.glb"
   },
   {
@@ -2206,8 +2216,30 @@
    "file": "1913/landmarks/fowler-house-1913.glb"
   },
   {
+   "id": "fulk-building",
+   "name": "Fulk Building, Third and Main Streets (1900)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27109,
+   "lat": 34.74603,
+   "heading": 99.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12009,
+   "bytes": 583324,
+   "file": "1913/landmarks/fulk-building.glb"
+  },
+  {
    "id": "furniture-company-building",
-   "name": "The Galloway Building (Charles L. Thompson, 1912; the Furniture Company Building), Main at E 6th, south-east corner, as in June 1913",
+   "name": "The Galloway Building (Charles L. Thompson, 1912; the Furniture Company Building), Main at E 6th, south-east corner, as in June 1913 (its 1912 front)",
    "era": 1913,
    "stands_in": [
     1913
@@ -2215,16 +2247,16 @@
    "built": "1912",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.27099,
-   "lat": 34.74296,
-   "heading": 9.4,
+   "lon": -92.2712,
+   "lat": 34.74292,
+   "heading": 279.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2124,
-   "bytes": 140556,
+   "triangles": 11026,
+   "bytes": 575184,
    "file": "1913/landmarks/furniture-company-building.glb"
   },
   {
@@ -2251,26 +2283,72 @@
    "file": "1913/landmarks/gem-theatre-1913.glb"
   },
   {
-   "id": "gus-blass-co-department-store",
-   "name": "The Gus Blass Co. Department Store (1912-13), Main at W 4th, north-west corner, under construction in June 1913",
+   "id": "george-r-mann-building",
+   "name": "Urquhart Building (the George R. Mann Building of 1906), East Fifth Street (East Capitol Avenue)",
    "era": 1913,
    "stands_in": [
     1913
+   ],
+   "built": "1906",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27037,
+   "lat": 34.74395,
+   "heading": 9.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11205,
+   "bytes": 476576,
+   "file": "1913/landmarks/george-r-mann-building.glb"
+  },
+  {
+   "id": "gus-blass-co-department-store",
+   "name": "The Gus Blass Co. Department Store (1912-13), Main at W 4th, north-west corner",
+   "era": 1913,
+   "stands_in": [
+    1913,
+    1939,
+    1961
    ],
    "built": "1912-13",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27122,
+   "lon": -92.27121,
    "lat": 34.74542,
-   "heading": 96.4,
+   "heading": 99.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4922,
-   "bytes": 304776,
+   "triangles": 15261,
+   "bytes": 760588,
    "file": "1913/landmarks/gus-blass-co-department-store.glb"
+  },
+  {
+   "id": "hanger-house",
+   "name": "Hanger House (1889), Scott",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1889",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27116,
+   "lat": 34.73854,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1759,
+   "bytes": 131868,
+   "file": "1913/landmarks/hanger-house.glb"
   },
   {
    "id": "hinderliter-grog-shop-1913",
@@ -2299,10 +2377,7 @@
    "name": "Holtzman-Vinsonhaler House (c.1898; porch 1906), E 9th",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "c.1898",
    "kind": "landmark",
@@ -2315,19 +2390,39 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1086,
-   "bytes": 74768,
+   "triangles": 14118,
+   "bytes": 620468,
    "file": "1913/landmarks/holtzman-vinsonhaler-house.glb"
   },
   {
+   "id": "hornibrook-house",
+   "name": "Hornibrook House (1888), Louisiana",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1888",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27527,
+   "lat": 34.72802,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 2473,
+   "bytes": 186972,
+   "file": "1913/landmarks/hornibrook-house.glb"
+  },
+  {
    "id": "hotel-frederica",
-   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines: the tower without its 1941 annex and 1960 motel wing",
+   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines",
    "era": 1913,
    "stands_in": [
     1913,
-    1939,
-    1961,
-    1985
+    1939
    ],
    "built": "1913",
    "kind": "landmark",
@@ -2338,37 +2433,81 @@
    "lat": 34.74488,
    "heading": 8.8,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "city-outline",
    "osm": false,
-   "triangles": 698,
-   "bytes": 45388,
+   "triangles": 1088,
+   "bytes": 81204,
    "file": "1913/landmarks/hotel-frederica.glb"
   },
   {
+   "id": "hotel-main-1913",
+   "name": "Hotel Main (c.1890), north-west corner of Main and Markham Streets, as in June 1913",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "c.1890",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27045,
+   "lat": 34.74841,
+   "heading": 188.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 9364,
+   "bytes": 746916,
+   "file": "1913/landmarks/hotel-main-1913.glb"
+  },
+  {
+   "id": "interstate-life-building",
+   "name": "The Street Building (1895), Main, North Little Rock (lodge rooms upstairs)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1895",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26796,
+   "lat": 34.75775,
+   "heading": 91.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10926,
+   "bytes": 568692,
+   "file": "1913/landmarks/interstate-life-building.glb"
+  },
+  {
    "id": "james-mitchell-school-1913",
-   "name": "James Mitchell School (1909), 24th and Battery",
+   "name": "James Mitchell School, 1913 (before the 1915 portico block)",
    "era": 1913,
    "stands_in": [
     1913
    ],
    "built": "1908-09",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.29484,
-   "lat": 34.72593,
-   "heading": 182.3,
+   "lon": -92.29479,
+   "lat": 34.72592,
+   "heading": 0.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 782,
-   "bytes": 56180,
+   "triangles": 11220,
+   "bytes": 573484,
    "file": "1913/landmarks/james-mitchell-school-1913.glb"
   },
   {
    "id": "kempner-theatre-1913",
-   "name": "Kempner Theatre (1910), S Louisiana, as a massing",
+   "name": "Kempner Theatre (opened 20 September 1910; the Sullivanesque front), S Louisiana",
    "era": 1913,
    "stands_in": [
     1913
@@ -2376,16 +2515,16 @@
    "built": "1910",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.27274,
-   "lat": 34.74381,
-   "heading": 98.8,
+   "lon": -92.2725,
+   "lat": 34.74378,
+   "heading": 99.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 152,
-   "bytes": 14956,
+   "triangles": 11519,
+   "bytes": 588392,
    "file": "1913/landmarks/kempner-theatre-1913.glb"
   },
   {
@@ -2411,11 +2550,34 @@
    "file": "1913/landmarks/kramer-school-1913.glb"
   },
   {
+   "id": "lincoln-building",
+   "name": "Lincoln Building, South Main Street at Fifteenth (1905)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1905",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27275,
+   "lat": 34.73448,
+   "heading": 279.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11691,
+   "bytes": 588152,
+   "file": "1913/landmarks/lincoln-building.glb"
+  },
+  {
    "id": "little-rock-city-hall-1913",
    "name": "Little Rock City Hall (Charles L. Thompson, 1907-08), with its copper dome, as in June 1913",
    "era": 1913,
    "stands_in": [
-    1913
+    1913,
+    1939
    ],
    "built": "1907-08",
    "kind": "landmark",
@@ -2428,8 +2590,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 6568,
-   "bytes": 403536,
+   "triangles": 6526,
+   "bytes": 400856,
    "file": "1913/landmarks/little-rock-city-hall-1913.glb"
   },
   {
@@ -2478,7 +2640,7 @@
   },
   {
    "id": "marion-hotel-1913",
-   "name": "The Marion Hotel (George R. Mann, 1905-07), as in June 1913",
+   "name": "The Marion Hotel (George R. Mann, 1905-07), with its 1910 west annex, as in June 1913",
    "era": 1913,
    "stands_in": [
     1913
@@ -2494,8 +2656,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3762,
-   "bytes": 221716,
+   "triangles": 15950,
+   "bytes": 743512,
    "file": "1913/landmarks/marion-hotel-1913.glb"
   },
   {
@@ -2522,6 +2684,50 @@
    "file": "1913/landmarks/masonic-temple-bank-1913.glb"
   },
   {
+   "id": "mcdonald-wait-newton-house",
+   "name": "McDonald-Wait-Newton House (1869), Cantrell Road",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1869",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2854,
+   "lat": 34.75331,
+   "heading": 192.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 2477,
+   "bytes": 190880,
+   "file": "1913/landmarks/mcdonald-wait-newton-house.glb"
+  },
+  {
+   "id": "moore-house-1887",
+   "name": "Moore House (c.1887), Center",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "c.1887",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27598,
+   "lat": 34.73337,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1639,
+   "bytes": 134024,
+   "file": "1913/landmarks/moore-house-1887.glb"
+  },
+  {
    "id": "mosaic-templars-temple-site-1913",
    "name": "Mosaic Templars of America National Grand Temple (1913) under construction, June 1913",
    "era": 1913,
@@ -2533,14 +2739,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27703,
-   "lat": 34.74078,
+   "lon": -92.27701,
+   "lat": 34.74085,
    "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 178,
-   "bytes": 13456,
+   "triangles": 142,
+   "bytes": 11524,
    "file": "1913/landmarks/mosaic-templars-temple-site-1913.glb"
   },
   {
@@ -2611,47 +2817,69 @@
    "file": "1913/landmarks/peabody-school-1913.glb"
   },
   {
-   "id": "pfeifer-brothers-department-store",
-   "name": "Pfeifer Brothers Department Store, Main at W 6th, north-west corner",
+   "id": "peoples-building-loan-building",
+   "name": "Gans Building (Peoples Building & Loan Building), West Second Street (1903)",
    "era": 1913,
    "stands_in": [
     1913
    ],
-   "built": "1898",
+   "built": "1903",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.27161,
-   "lat": 34.7434,
-   "heading": 96.3,
+   "lon": -92.27245,
+   "lat": 34.74715,
+   "heading": 8.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 7946,
-   "bytes": 491452,
+   "triangles": 11889,
+   "bytes": 578864,
+   "file": "1913/landmarks/peoples-building-loan-building.glb"
+  },
+  {
+   "id": "pfeifer-brothers-department-store",
+   "name": "Pfeifer Bros. Dept. Store, Main at W 6th, north-west corner",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1899",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27161,
+   "lat": 34.74341,
+   "heading": 99.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16332,
+   "bytes": 767032,
    "file": "1913/landmarks/pfeifer-brothers-department-store.glb"
   },
   {
    "id": "philander-smith-college-2",
-   "name": "Philander Smith College: the Manual Training Building, as in 1913",
+   "name": "Philander Smith College: Budlong Hall (Old Main), as in 1913",
    "era": 1913,
    "stands_in": [
     1913
    ],
-   "built": "by 1913",
+   "built": "1883",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.28256,
-   "lat": 34.73999,
-   "heading": 189.3,
+   "lon": -92.28205,
+   "lat": 34.73988,
+   "heading": 99.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1168,
-   "bytes": 82820,
+   "triangles": 12118,
+   "bytes": 578568,
    "file": "1913/landmarks/philander-smith-college-2.glb"
   },
   {
@@ -2681,10 +2909,7 @@
    "name": "Pike-Fletcher-Terry House (1840), E 7th",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1840",
    "kind": "landmark",
@@ -2695,10 +2920,10 @@
    "lat": null,
    "heading": null,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": null,
    "osm": false,
-   "triangles": 979,
-   "bytes": 66384,
+   "triangles": 11031,
+   "bytes": 455396,
    "file": "1913/landmarks/pike-fletcher-terry-house.glb"
   },
   {
@@ -2724,6 +2949,28 @@
    "file": "1913/landmarks/primary-school-1913.glb"
   },
   {
+   "id": "public-library-1913",
+   "name": "Little Rock Public Library (the Carnegie library), Seventh and Louisiana Streets",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1910",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27303,
+   "lat": 34.74209,
+   "heading": 99.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12717,
+   "bytes": 546788,
+   "file": "1913/landmarks/public-library-1913.glb"
+  },
+  {
    "id": "pulaski-courthouse-1889",
    "name": "Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",
    "era": 1913,
@@ -2744,8 +2991,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 5889,
-   "bytes": 398636,
+   "triangles": 6661,
+   "bytes": 451848,
    "file": "1913/landmarks/pulaski-courthouse-1889.glb"
   },
   {
@@ -2791,6 +3038,28 @@
    "triangles": 289,
    "bytes": 22992,
    "file": "1913/landmarks/pulaski-heights-school-1913.glb"
+  },
+  {
+   "id": "ragland-house",
+   "name": "Ragland House (1891-92), Center",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1891-92",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27554,
+   "lat": 34.73315,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1704,
+   "bytes": 129176,
+   "file": "1913/landmarks/ragland-house.glb"
   },
   {
    "id": "rightsell-school-1913",
@@ -2908,25 +3177,44 @@
    "name": "The Southern Trust Building (George R. Mann, 1906-07), 2nd and Center",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1906-07",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27272,
+   "lon": -92.2727,
    "lat": 34.74719,
-   "heading": 8.8,
+   "heading": 8.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1472,
-   "bytes": 88392,
+   "triangles": 15990,
+   "bytes": 776116,
    "file": "1913/landmarks/southern-trust-building.glb"
+  },
+  {
+   "id": "st-andrews-cathedral",
+   "name": "St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 15 June 1913",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1878-81",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2723,
+   "lat": 34.74248,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 18134,
+   "bytes": 762980,
+   "file": "1913/landmarks/st-andrews-cathedral.glb"
   },
   {
    "id": "st-edward-church",
@@ -2949,8 +3237,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3350,
-   "bytes": 231084,
+   "triangles": 3686,
+   "bytes": 253628,
    "file": "1913/landmarks/st-edward-church.glb"
   },
   {
@@ -2999,6 +3287,28 @@
    "file": "1913/landmarks/state-blind-school-colored-1913.glb"
   },
   {
+   "id": "taylor-building",
+   "name": "Taylor Building, Main Street (c.1900)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "c.1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27111,
+   "lat": 34.74593,
+   "heading": 99.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11653,
+   "bytes": 586644,
+   "file": "1913/landmarks/taylor-building.glb"
+  },
+  {
    "id": "temple-bnai-israel-1913",
    "name": "Temple B'nai Israel, Capitol Avenue and Broadway",
    "era": 1913,
@@ -3022,27 +3332,24 @@
   },
   {
    "id": "terminal-hotel",
-   "name": "The Terminal Hotel (c.1905-09), Markham and Victory",
+   "name": "The Terminal Hotel, Markham and Victory",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "c.1905-09",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28562,
-   "lat": 34.74993,
-   "heading": 8.8,
+   "lon": -92.28557,
+   "lat": 34.74994,
+   "heading": 278.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 746,
-   "bytes": 48132,
+   "triangles": 11732,
+   "bytes": 577812,
    "file": "1913/landmarks/terminal-hotel.glb"
   },
   {
@@ -3071,28 +3378,48 @@
    "file": "1913/landmarks/terry-house.glb"
   },
   {
+   "id": "the-park-theatre-1913",
+   "name": "The Park Theatre (the Palace Theatre from its opening on 1 June 1914), Capitol Avenue at Spring Street",
+   "era": 1913,
+   "stands_in": [
+    1913,
+    1939
+   ],
+   "built": "1913-14",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27442,
+   "lat": 34.74492,
+   "heading": 189.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11486,
+   "bytes": 517660,
+   "file": "1913/landmarks/the-park-theatre-1913.glb"
+  },
+  {
    "id": "trapnall-hall",
    "name": "Trapnall Hall (1843), E Capitol",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1843",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26641,
-   "lat": 34.74305,
-   "heading": 188.8,
+   "lon": -92.26643,
+   "lat": 34.74312,
+   "heading": 8.8,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "aerial",
    "osm": false,
-   "triangles": 889,
-   "bytes": 59812,
+   "triangles": 15173,
+   "bytes": 669000,
    "file": "1913/landmarks/trapnall-hall.glb"
   },
   {
@@ -3116,8 +3443,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2649,
-   "bytes": 187456,
+   "triangles": 17455,
+   "bytes": 770812,
    "file": "1913/landmarks/trinity-cathedral.glb"
   },
   {
@@ -3191,24 +3518,21 @@
    "name": "The United States Court House and Post Office (1881, enlarged 1897 and 1908), 2nd and Spring, north-east corner",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1876-81",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27344,
-   "lat": 34.74781,
-   "heading": 275.7,
+   "lon": -92.27346,
+   "lat": 34.74765,
+   "heading": 185.7,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4978,
-   "bytes": 317132,
+   "triangles": 16063,
+   "bytes": 756260,
    "file": "1913/landmarks/united-states-court-house-and-post-office.glb"
   },
   {
@@ -3237,6 +3561,28 @@
    "file": "1913/landmarks/villa-marre.glb"
   },
   {
+   "id": "water-works-pumping-station-1888",
+   "name": "Old water works: Home Water Co. pumping station (1888), Lincoln Avenue at the river",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1888",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29732,
+   "lat": 34.75804,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1077,
+   "bytes": 87552,
+   "file": "1913/landmarks/water-works-pumping-station-1888.glb"
+  },
+  {
    "id": "woodruff-school-1913",
    "name": "William E. Woodruff School (1911), West 7th Street",
    "era": 1913,
@@ -3254,9 +3600,53 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1042,
-   "bytes": 65604,
+   "triangles": 1348,
+   "bytes": 84128,
    "file": "1913/landmarks/woodruff-school-1913.glb"
+  },
+  {
+   "id": "y-m-c-a-building",
+   "name": "The Y.M.C.A. Building, Capitol Avenue at Scott Street",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1904",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27021,
+   "lat": 34.74368,
+   "heading": 10.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 15443,
+   "bytes": 737128,
+   "file": "1913/landmarks/y-m-c-a-building.glb"
+  },
+  {
+   "id": "zeb-ward-building",
+   "name": "Zeb Ward Building, West Markham Street (1881)",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1881",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28128,
+   "lat": 34.74931,
+   "heading": 10.7,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12335,
+   "bytes": 515760,
+   "file": "1913/landmarks/zeb-ward-building.glb"
   },
   {
    "id": "baring-cross-bridge-1913",
@@ -4227,22 +4617,21 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1928-29",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27,
-   "lat": 34.74169,
-   "heading": 278.8,
+   "lon": -92.26996,
+   "lat": 34.74166,
+   "heading": 280.4,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 1448,
-   "bytes": 84712,
+   "triangles": 15311,
+   "bytes": 729516,
    "file": "1961/landmarks/albert-pike-hotel.glb"
   },
   {
@@ -4250,7 +4639,6 @@
    "name": "The Albert Pike Memorial Temple (Mann and Stern, 1922-24), Scott between 7th and 8th",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -4259,14 +4647,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27075,
-   "lat": 34.74144,
-   "heading": 277.2,
+   "lon": -92.2707,
+   "lat": 34.74157,
+   "heading": 99.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2062,
-   "bytes": 135364,
+   "triangles": 19656,
+   "bytes": 738320,
    "file": "1961/landmarks/albert-pike-memorial-temple.glb"
   },
   {
@@ -4274,22 +4662,46 @@
    "name": "Argenta High School (1913), W 4th at Willow: the 1924-42 North Little Rock Junior High on the site",
    "era": 1961,
    "stands_in": [
+    1939,
     1961
    ],
    "built": "1924",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.27211,
-   "lat": 34.75673,
-   "heading": 1.2,
+   "lon": -92.27188,
+   "lat": 34.7569,
+   "heading": 5.7,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3748,
-   "bytes": 242152,
+   "triangles": 12150,
+   "bytes": 584280,
    "file": "1961/landmarks/argenta-high-school.glb"
+  },
+  {
+   "id": "arkansas-gazette-building",
+   "name": "The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1908",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27151,
+   "lat": 34.74657,
+   "heading": 189.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16675,
+   "bytes": 752624,
+   "file": "1961/landmarks/arkansas-gazette-building.glb"
   },
   {
    "id": "arkansas-school-for-the-blind-1961",
@@ -4317,7 +4729,7 @@
   },
   {
    "id": "arkansas-theatre-1961",
-   "name": "Arkansas Theatre (the Kempner of 1910, Art Deco front of 1929), S Louisiana",
+   "name": "Arkansas Theatre (United Artists), S Louisiana",
    "era": 1961,
    "stands_in": [
     1939,
@@ -4329,15 +4741,38 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27274,
-   "lat": 34.74381,
-   "heading": 98.8,
+   "lon": -92.2725,
+   "lat": 34.74378,
+   "heading": 99.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 132,
-   "bytes": 16260,
+   "triangles": 10874,
+   "bytes": 588724,
    "file": "1961/landmarks/arkansas-theatre-1961.glb"
+  },
+  {
+   "id": "arkla-building-1961",
+   "name": "Arkla Building, Capitol Avenue at Center Street (1929)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1929",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27381,
+   "lat": 34.74475,
+   "heading": 190.5,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 1530,
+   "bytes": 120396,
+   "file": "1961/landmarks/arkla-building-1961.glb"
   },
   {
    "id": "arsenal-tower-building",
@@ -4353,14 +4788,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26534,
-   "lat": 34.73843,
+   "lon": -92.26533,
+   "lat": 34.73837,
    "heading": 0.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1410,
-   "bytes": 86384,
+   "triangles": 2426,
+   "bytes": 176324,
    "file": "1961/landmarks/arsenal-tower-building.glb"
   },
   {
@@ -4479,6 +4914,30 @@
    "file": "1961/landmarks/barton-coliseum.glb"
   },
   {
+   "id": "beal-burrow-dry-goods-building",
+   "name": "Beal-Burrow Dry Goods Building, East Markham Street (1920)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1920",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2699,
+   "lat": 34.74772,
+   "heading": 9.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10824,
+   "bytes": 539920,
+   "file": "1961/landmarks/beal-burrow-dry-goods-building.glb"
+  },
+  {
    "id": "beverly-apartments",
    "name": "Beverly Apartments (c.1925), E 7th",
    "era": 1961,
@@ -4498,8 +4957,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 270,
-   "bytes": 21356,
+   "triangles": 10891,
+   "bytes": 563316,
    "file": "1961/landmarks/beverly-apartments.glb"
   },
   {
@@ -4575,27 +5034,72 @@
    "file": "1961/landmarks/boyle-park-spring-house.glb"
   },
   {
-   "id": "broadmoor-shopping-center",
-   "name": "Broadmoor Shopping Center (1955-56), S University Avenue",
+   "id": "bracy-manning-house",
+   "name": "Bracy-Manning House (c.1898), E 6th",
    "era": 1961,
    "stands_in": [
+    1939,
     1961,
     1985
    ],
-   "built": "1955-56",
+   "built": "c.1898",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.34311,
-   "lat": 34.72501,
-   "heading": 115.0,
+   "lon": null,
+   "lat": null,
+   "heading": null,
    "elev_m": null,
-   "plan_source": "aerial-1960",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 306,
-   "bytes": 22956,
+   "triangles": 23770,
+   "bytes": 1125340,
+   "file": "1961/landmarks/bracy-manning-house.glb"
+  },
+  {
+   "id": "broadmoor-shopping-center",
+   "name": "Broadmoor Shopping Center, S University Avenue (grocery under a barrel vault)",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1956",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34324,
+   "lat": 34.72508,
+   "heading": 128.1,
+   "elev_m": null,
+   "plan_source": "aerial",
+   "osm": false,
+   "triangles": 18434,
+   "bytes": 668760,
    "file": "1961/landmarks/broadmoor-shopping-center.glb"
+  },
+  {
+   "id": "bush",
+   "name": "The J. E. Bush School (1891), 21st and Barber",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1891",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26248,
+   "lat": 34.72792,
+   "heading": 2.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 9061,
+   "bytes": 589712,
+   "file": "1961/landmarks/bush.glb"
   },
   {
    "id": "capitol-hill-school-1961",
@@ -4647,22 +5151,23 @@
    "name": "Little Rock College / Catholic High School, the 1911 building, S State",
    "era": 1961,
    "stands_in": [
+    1939,
     1961,
     1985
    ],
    "built": "1911",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.2823,
+   "lon": -92.28227,
    "lat": 34.7243,
    "heading": 272.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 764,
-   "bytes": 55072,
+   "triangles": 12630,
+   "bytes": 585640,
    "file": "1961/landmarks/catholic-high-school.glb"
   },
   {
@@ -4760,7 +5265,6 @@
    "name": "Little Rock Central Fire Station (Thompson and Harding, 1913), with the 1952 rear addition, as on 19 April 1961",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -4775,8 +5279,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2321,
-   "bytes": 147048,
+   "triangles": 2429,
+   "bytes": 153648,
    "file": "1961/landmarks/central-fire-station-1961.glb"
   },
   {
@@ -5044,8 +5548,7 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1882-92",
    "kind": "landmark",
@@ -5058,8 +5561,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 19062,
-   "bytes": 701184,
+   "triangles": 14222,
+   "bytes": 666864,
    "file": "1961/landmarks/ch-church-of-christ-1961.glb"
   },
   {
@@ -5277,26 +5780,26 @@
   },
   {
    "id": "ch-first-church-of-christ-scientist-1961",
-   "name": "First Church of Christ, Scientist, 20th and Louisiana (the concrete church of 1919)",
+   "name": "First Church of Christ, Scientist (1919-20, John Parks Almand), 20th and Louisiana; an Evangelical Methodist church in 1961",
    "era": 1961,
    "stands_in": [
     1939,
     1961,
     1985
    ],
-   "built": "1919",
+   "built": "1919-20",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.27526,
-   "lat": 34.72958,
-   "heading": 1.5,
+   "lon": -92.27529,
+   "lat": 34.72959,
+   "heading": 91.5,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2741,
-   "bytes": 172556,
+   "triangles": 1033,
+   "bytes": 86388,
    "file": "1961/landmarks/ch-first-church-of-christ-scientist-1961.glb"
   },
   {
@@ -5462,8 +5965,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 20681,
-   "bytes": 719064,
+   "triangles": 16112,
+   "bytes": 729048,
    "file": "1961/landmarks/ch-greek-orthodox-1961.glb"
   },
   {
@@ -5684,22 +6187,21 @@
    "name": "Pulaski Heights Baptist Church, Kavanaugh Boulevard at Cedar (the 1951 sanctuary)",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "1951",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.31743,
-   "lat": 34.75709,
-   "heading": 180.0,
+   "lon": -92.31735,
+   "lat": 34.75668,
+   "heading": 181.0,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 6275,
-   "bytes": 394780,
+   "triangles": 11382,
+   "bytes": 530696,
    "file": "1961/landmarks/ch-pulaski-heights-baptist-1961.glb"
   },
   {
@@ -5721,8 +6223,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 15842,
-   "bytes": 627876,
+   "triangles": 17530,
+   "bytes": 745568,
    "file": "1961/landmarks/ch-pulaski-heights-methodist-1961.glb"
   },
   {
@@ -5979,8 +6481,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 18392,
-   "bytes": 745912,
+   "triangles": 22779,
+   "bytes": 1455976,
    "file": "1961/landmarks/ch-winfield-1961.glb"
   },
   {
@@ -6019,14 +6521,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26956,
-   "lat": 34.74368,
+   "lon": -92.2696,
+   "lat": 34.74365,
    "heading": 278.8,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "city-outline",
    "osm": false,
-   "triangles": 815,
-   "bytes": 56964,
+   "triangles": 878,
+   "bytes": 72380,
    "file": "1961/landmarks/christ-church-1941.glb"
   },
   {
@@ -6076,27 +6578,50 @@
    "file": "1961/landmarks/commercial-national-bank-1961.glb"
   },
   {
-   "id": "cook-building-1961",
-   "name": "The Cook Building (1891), Main at W 5th, North Little Rock, south-west corner (the 1950 sheet's deeper block)",
+   "id": "concordia-hall",
+   "name": "Concordia Hall, East Markham Street",
    "era": 1961,
    "stands_in": [
     1939,
     1961,
     1985
    ],
-   "built": "1891",
+   "built": "1882",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.26792,
-   "lat": 34.75792,
-   "heading": 90.4,
+   "lon": -92.26628,
+   "lat": 34.74726,
+   "heading": 8.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 650,
-   "bytes": 48868,
+   "triangles": 11249,
+   "bytes": 561708,
+   "file": "1961/landmarks/concordia-hall.glb"
+  },
+  {
+   "id": "cook-building-1961",
+   "name": "The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1891",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26793,
+   "lat": 34.7579,
+   "heading": 91.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10838,
+   "bytes": 543584,
    "file": "1961/landmarks/cook-building-1961.glb"
   },
   {
@@ -6145,6 +6670,29 @@
    "file": "1961/landmarks/daisy-bates-house.glb"
   },
   {
+   "id": "democrat-printing-and-lithographing-company-building",
+   "name": "Democrat Printing and Lithographing Company Building (1924), East Second Street at Scott",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1924",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26956,
+   "lat": 34.74726,
+   "heading": 189.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11189,
+   "bytes": 549780,
+   "file": "1961/landmarks/democrat-printing-and-lithographing-company-building.glb"
+  },
+  {
    "id": "donaghey-building-2",
    "name": "The Donaghey Building (Hunter McDonnell, 1926), Main at E 7th, south-east corner",
    "era": 1961,
@@ -6164,8 +6712,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 7142,
-   "bytes": 467812,
+   "triangles": 7684,
+   "bytes": 502652,
    "file": "1961/landmarks/donaghey-building-2.glb"
   },
   {
@@ -6261,6 +6809,53 @@
    "file": "1961/landmarks/east-side-junior-high-1961.glb"
   },
   {
+   "id": "elks-club",
+   "name": "Woman's City Club (the former B.P.O.E. Elks Club), Fourth and Scott",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1911",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26943,
+   "lat": 34.74476,
+   "heading": 279.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11780,
+   "bytes": 550772,
+   "file": "1961/landmarks/elks-club.glb"
+  },
+  {
+   "id": "faucette-building",
+   "name": "Faucette Building, Main Street at East Fourth, North Little Rock (1890-91)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1891",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26747,
+   "lat": 34.75721,
+   "heading": 271.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11309,
+   "bytes": 551792,
+   "file": "1961/landmarks/faucette-building.glb"
+  },
+  {
    "id": "federal-building-1961",
    "name": "The Little Rock Federal Building (1959-61), W Capitol, being finished on 19 April 1961",
    "era": 1961,
@@ -6297,14 +6892,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27849,
-   "lat": 34.74294,
-   "heading": 276.4,
+   "lon": -92.27843,
+   "lat": 34.74292,
+   "heading": 279.9,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2796,
-   "bytes": 186360,
+   "triangles": 12810,
+   "bytes": 578696,
    "file": "1961/landmarks/first-baptist-church.glb"
   },
   {
@@ -6355,6 +6950,30 @@
    "file": "1961/landmarks/first-presbyterian-church-1921.glb"
   },
   {
+   "id": "fones-brothers-building",
+   "name": "Fones Brothers Hardware Company building, Second and Rock Streets (1920)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1920",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26728,
+   "lat": 34.74694,
+   "heading": 189.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14600,
+   "bytes": 737464,
+   "file": "1961/landmarks/fones-brothers-building.glb"
+  },
+  {
    "id": "fowler-house-1961",
    "name": "Absalom Fowler House (\"Magnolia\", 1839-40), E 6th",
    "era": 1961,
@@ -6379,27 +6998,72 @@
    "file": "1961/landmarks/fowler-house-1961.glb"
   },
   {
-   "id": "furniture-company-building",
-   "name": "The Galloway Building (Charles L. Thompson, 1912; the Furniture Company Building), Main at E 6th, south-east corner, with its 1922 front",
+   "id": "fulk-arkansas-democrat-building",
+   "name": "Fulk-Arkansas Democrat Building, Main Street (1916)",
    "era": 1961,
    "stands_in": [
     1939,
+    1961
+   ],
+   "built": "1916",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27104,
+   "lat": 34.74254,
+   "heading": 278.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11060,
+   "bytes": 571640,
+   "file": "1961/landmarks/fulk-arkansas-democrat-building.glb"
+  },
+  {
+   "id": "fulk-building",
+   "name": "Fulk Building, Third and Main Streets (1900)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27109,
+   "lat": 34.74603,
+   "heading": 99.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12009,
+   "bytes": 583324,
+   "file": "1961/landmarks/fulk-building.glb"
+  },
+  {
+   "id": "furniture-company-building",
+   "name": "The Galloway Building (the Furniture Company Building), Main at E 6th, south-east corner, as Pfeifer's Home Center with its faux-granite front",
+   "era": 1961,
+   "stands_in": [
     1961,
     1985
    ],
    "built": "1912",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.27099,
-   "lat": 34.74296,
-   "heading": 9.4,
+   "lon": -92.2712,
+   "lat": 34.74292,
+   "heading": 279.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2094,
-   "bytes": 137984,
+   "triangles": 11420,
+   "bytes": 561236,
    "file": "1961/landmarks/furniture-company-building.glb"
   },
   {
@@ -6426,6 +7090,29 @@
    "file": "1961/landmarks/garland-school-1961.glb"
   },
   {
+   "id": "george-r-mann-building",
+   "name": "Adkins Building (the George R. Mann Building of 1906), East Capitol Avenue",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1906",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27037,
+   "lat": 34.74395,
+   "heading": 9.4,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 11323,
+   "bytes": 482864,
+   "file": "1961/landmarks/george-r-mann-building.glb"
+  },
+  {
    "id": "grady-manning-hotel",
    "name": "Grady Manning Hotel (Hotel Ben McGehee, 1930), Main and Markham",
    "era": 1961,
@@ -6438,39 +7125,39 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27044,
-   "lat": 34.74838,
+   "lon": -92.27046,
+   "lat": 34.74839,
    "heading": 188.8,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 3706,
-   "bytes": 210272,
+   "triangles": 17280,
+   "bytes": 748960,
    "file": "1961/landmarks/grady-manning-hotel.glb"
   },
   {
-   "id": "gus-blass-co-department-store",
-   "name": "The Gus Blass Co. Department Store (1912-13), Main at W 4th, north-west corner",
+   "id": "hall-building",
+   "name": "Hall Building, West Capitol Avenue at Louisiana Street (1923)",
    "era": 1961,
    "stands_in": [
     1939,
     1961,
     1985
    ],
-   "built": "1912-13",
+   "built": "1923",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27122,
-   "lat": 34.74542,
-   "heading": 96.4,
+   "lon": -92.27261,
+   "lat": 34.74411,
+   "heading": 9.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 6612,
-   "bytes": 428968,
-   "file": "1961/landmarks/gus-blass-co-department-store.glb"
+   "triangles": 5564,
+   "bytes": 447952,
+   "file": "1961/landmarks/hall-building.glb"
   },
   {
    "id": "hall-high-school",
@@ -6496,6 +7183,29 @@
    "file": "1961/landmarks/hall-high-school.glb"
   },
   {
+   "id": "hanger-house",
+   "name": "Hanger House (1889), Scott",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1889",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27116,
+   "lat": 34.73854,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1809,
+   "bytes": 135368,
+   "file": "1961/landmarks/hanger-house.glb"
+  },
+  {
    "id": "hanks-dog-house",
    "name": "Hank's Dog House and Hank's Catering Service, W Roosevelt Road",
    "era": 1961,
@@ -6513,8 +7223,8 @@
    "elev_m": null,
    "plan_source": "aerial",
    "osm": false,
-   "triangles": 380,
-   "bytes": 31208,
+   "triangles": 1262,
+   "bytes": 94308,
    "file": "1961/landmarks/hanks-dog-house.glb"
   },
   {
@@ -6565,6 +7275,30 @@
    "file": "1961/landmarks/hinderliter-grog-shop-1961.glb"
   },
   {
+   "id": "holtzman-vinsonhaler-house",
+   "name": "Holtzman-Vinsonhaler House (c.1898; porch 1906), E 9th",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "c.1898",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": null,
+   "lat": null,
+   "heading": null,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14118,
+   "bytes": 620468,
+   "file": "1961/landmarks/holtzman-vinsonhaler-house.glb"
+  },
+  {
    "id": "horace-mann-high-school",
    "name": "Horace Mann High School (1956), East Roosevelt Road",
    "era": 1961,
@@ -6583,13 +7317,82 @@
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 1178,
-   "bytes": 75512,
+   "triangles": 12132,
+   "bytes": 594328,
    "file": "1961/landmarks/horace-mann-high-school.glb"
   },
   {
+   "id": "hornibrook-house",
+   "name": "Hornibrook House (1888), Louisiana",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1888",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27527,
+   "lat": 34.72802,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1943,
+   "bytes": 148964,
+   "file": "1961/landmarks/hornibrook-house.glb"
+  },
+  {
+   "id": "hotel-frederica",
+   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines, after the 1941 penthouse",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27814,
+   "lat": 34.74488,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "city-outline",
+   "osm": false,
+   "triangles": 1140,
+   "bytes": 85280,
+   "file": "1961/landmarks/hotel-frederica.glb"
+  },
+  {
+   "id": "interstate-life-building",
+   "name": "The Street Building (1895), Main, North Little Rock: the Interstate Life Building of 1961",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1895",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26796,
+   "lat": 34.75775,
+   "heading": 91.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11167,
+   "bytes": 570952,
+   "file": "1961/landmarks/interstate-life-building.glb"
+  },
+  {
    "id": "james-mitchell-school-1961",
-   "name": "James Mitchell School with its wings, 1961",
+   "name": "James Mitchell School, 1961 (main block with the 1915 portico block)",
    "era": 1961,
    "stands_in": [
     1939,
@@ -6601,15 +7404,39 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.29478,
-   "lat": 34.72599,
-   "heading": 272.4,
+   "lon": -92.29479,
+   "lat": 34.72592,
+   "heading": 0.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1152,
-   "bytes": 74976,
+   "triangles": 12586,
+   "bytes": 580228,
    "file": "1961/landmarks/james-mitchell-school-1961.glb"
+  },
+  {
+   "id": "jc-penney-north-little-rock-1961",
+   "name": "J. C. Penney Department Store, Main Street, North Little Rock",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "at this address by 1935",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26759,
+   "lat": 34.75637,
+   "heading": 270.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 962,
+   "bytes": 86324,
+   "file": "1961/landmarks/jc-penney-north-little-rock-1961.glb"
   },
   {
    "id": "jones-high-school-1961",
@@ -6644,18 +7471,42 @@
    ],
    "built": "1952",
    "kind": "landmark",
-   "method": "kit",
-   "confidence": "low",
+   "method": "modeled",
+   "confidence": null,
    "style": null,
-   "lon": -92.28138,
-   "lat": 34.73846,
-   "heading": 9.3,
+   "lon": -92.28178,
+   "lat": 34.73874,
+   "heading": 270.0,
    "elev_m": null,
-   "plan_source": "aerial-1960",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 420,
-   "bytes": 32816,
+   "triangles": 10891,
+   "bytes": 569544,
    "file": "1961/landmarks/kelly-hall.glb"
+  },
+  {
+   "id": "kempner-s-department-store",
+   "name": "Kempner's, Main Street (building of 1916)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1916",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27142,
+   "lat": 34.74452,
+   "heading": 99.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11331,
+   "bytes": 540348,
+   "file": "1961/landmarks/kempner-s-department-store.glb"
   },
   {
    "id": "kramer-school-1961",
@@ -6683,7 +7534,7 @@
   },
   {
    "id": "lafayette-hotel",
-   "name": "The Lafayette Hotel (George R. Mann, 1925), 6th and Louisiana",
+   "name": "The Lafayette Hotel (George D. Barnett, 1925), 6th and Louisiana",
    "era": 1961,
    "stands_in": [
     1939,
@@ -6697,12 +7548,12 @@
    "style": null,
    "lon": -92.27213,
    "lat": 34.74348,
-   "heading": 188.8,
+   "heading": 188.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1676,
-   "bytes": 105880,
+   "triangles": 15473,
+   "bytes": 721568,
    "file": "1961/landmarks/lafayette-hotel.glb"
   },
   {
@@ -6754,11 +7605,57 @@
    "file": "1961/landmarks/lassis-inn.glb"
   },
   {
+   "id": "lincoln-building",
+   "name": "Lincoln Building, South Main Street at Fifteenth (1905)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1905",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27275,
+   "lat": 34.73448,
+   "heading": 279.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11083,
+   "bytes": 552024,
+   "file": "1961/landmarks/lincoln-building.glb"
+  },
+  {
+   "id": "little-rock-boys-club",
+   "name": "Little Rock Boys Club, Eighth and Scott Streets (1930)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1930",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27026,
+   "lat": 34.74078,
+   "heading": 279.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11079,
+   "bytes": 578984,
+   "file": "1961/landmarks/little-rock-boys-club.glb"
+  },
+  {
    "id": "little-rock-city-hall-1961",
    "name": "Little Rock City Hall (Charles L. Thompson, 1907-08), dome gone (1956) and windows bricked in (1960), as on 19 April 1961",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -6773,16 +7670,40 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 5412,
-   "bytes": 337220,
+   "triangles": 5394,
+   "bytes": 335900,
    "file": "1961/landmarks/little-rock-city-hall-1961.glb"
+  },
+  {
+   "id": "little-rock-y-m-c-a",
+   "name": "Little Rock Y.M.C.A., Sixth Street at Broadway (1928)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1928",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27639,
+   "lat": 34.74409,
+   "heading": 96.9,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16826,
+   "bytes": 776884,
+   "file": "1961/landmarks/little-rock-y-m-c-a.glb"
   },
   {
    "id": "lru-fieldhouse-1961",
    "name": "Little Rock University: fieldhouse",
    "era": 1961,
    "stands_in": [
-    1961
+    1961,
+    1985
    ],
    "built": "1949-1952",
    "kind": "landmark",
@@ -6793,10 +7714,10 @@
    "lat": 34.72145,
    "heading": 270.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 60,
-   "bytes": 6760,
+   "triangles": 284,
+   "bytes": 23956,
    "file": "1961/landmarks/lru-fieldhouse-1961.glb"
   },
   {
@@ -6816,10 +7737,10 @@
    "lat": 34.72163,
    "heading": 270.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 152,
-   "bytes": 13112,
+   "triangles": 478,
+   "bytes": 35948,
    "file": "1961/landmarks/lru-larson-library-1961.glb"
   },
   {
@@ -6839,11 +7760,34 @@
    "lat": 34.72189,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "usgs-quad-1961",
    "osm": false,
-   "triangles": 568,
-   "bytes": 42260,
+   "triangles": 1052,
+   "bytes": 76144,
    "file": "1961/landmarks/lru-north-building-1961.glb"
+  },
+  {
+   "id": "lru-quonset-shed-1961",
+   "name": "Little Rock University: arched (Quonset) shed",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "by 1960",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33914,
+   "lat": 34.71983,
+   "heading": 1.6,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 48,
+   "bytes": 5348,
+   "file": "1961/landmarks/lru-quonset-shed-1961.glb"
   },
   {
    "id": "lru-science-building-1961",
@@ -6862,11 +7806,34 @@
    "lat": 34.7233,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 1880,
    "bytes": 134332,
    "file": "1961/landmarks/lru-science-building-1961.glb"
+  },
+  {
+   "id": "lru-service-building-1961",
+   "name": "Little Rock University: service building south of the campus road",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "by 1960",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33919,
+   "lat": 34.7202,
+   "heading": 1.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 234,
+   "bytes": 20552,
+   "file": "1961/landmarks/lru-service-building-1961.glb"
   },
   {
    "id": "lru-south-building-1961",
@@ -6885,10 +7852,10 @@
    "lat": 34.72107,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 502,
-   "bytes": 37564,
+   "triangles": 958,
+   "bytes": 69488,
    "file": "1961/landmarks/lru-south-building-1961.glb"
   },
   {
@@ -6908,10 +7875,10 @@
    "lat": 34.72226,
    "heading": 270.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 166,
-   "bytes": 14544,
+   "triangles": 1274,
+   "bytes": 92488,
    "file": "1961/landmarks/lru-student-union-1961.glb"
   },
   {
@@ -6930,7 +7897,7 @@
    "lat": 34.72257,
    "heading": 239.4,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 96,
    "bytes": 8992,
@@ -6952,7 +7919,7 @@
    "lat": 34.72233,
    "heading": 249.9,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 88,
    "bytes": 8400,
@@ -6974,7 +7941,7 @@
    "lat": 34.72198,
    "heading": 243.1,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "usgs-quad-1961",
    "osm": false,
    "triangles": 80,
    "bytes": 7868,
@@ -7027,8 +7994,31 @@
    "file": "1961/landmarks/lutheran-school-1961.glb"
   },
   {
+   "id": "m-m-cohn",
+   "name": "M. M. Cohn Company store, Main Street (1940)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1940",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27153,
+   "lat": 34.74381,
+   "heading": 98.9,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 11080,
+   "bytes": 584556,
+   "file": "1961/landmarks/m-m-cohn.glb"
+  },
+  {
    "id": "marion-hotel-1961",
-   "name": "The Marion Hotel (George R. Mann, 1905-07), with its 1918-19 Louisiana wing, as on 19 April 1961",
+   "name": "The Marion Hotel (George R. Mann, 1905-07), with its 1910 annex and 1918-19 Louisiana wing, as on 19 April 1961",
    "era": 1961,
    "stands_in": [
     1939,
@@ -7045,9 +8035,31 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 5178,
-   "bytes": 304464,
+   "triangles": 16650,
+   "bytes": 771000,
    "file": "1961/landmarks/marion-hotel-1961.glb"
+  },
+  {
+   "id": "mcdonald-wait-newton-house",
+   "name": "McDonald-Wait-Newton House (1869), Cantrell Road",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1869",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2854,
+   "lat": 34.75331,
+   "heading": 192.0,
+   "elev_m": null,
+   "plan_source": "usgs-quad-1961",
+   "osm": false,
+   "triangles": 1385,
+   "bytes": 103056,
+   "file": "1961/landmarks/mcdonald-wait-newton-house.glb"
   },
   {
    "id": "minute-man-broadway",
@@ -7143,27 +8155,73 @@
    "file": "1961/landmarks/missouri-pacific-hospital-wing-1960.glb"
   },
   {
-   "id": "mosaic-templars-temple",
-   "name": "Mosaic Templars of America National Grand Temple (1913) with the 1918 annex, as on 19 April 1961",
+   "id": "moore-building",
+   "name": "Moore Building, Center Street at West Sixth (1929)",
    "era": 1961,
    "stands_in": [
     1939,
     1961,
     1985
    ],
+   "built": "1929",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27333,
+   "lat": 34.74362,
+   "heading": 189.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11694,
+   "bytes": 531644,
+   "file": "1961/landmarks/moore-building.glb"
+  },
+  {
+   "id": "morris-hall",
+   "name": "Morris Hall, St. John's Seminary (the former Little Rock College), Pulaski Heights (1916)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1916",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33328,
+   "lat": 34.77568,
+   "heading": 181.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12240,
+   "bytes": 566016,
+   "file": "1961/landmarks/morris-hall.glb"
+  },
+  {
+   "id": "mosaic-templars-temple",
+   "name": "Mosaic Templars of America National Grand Temple (1913) with the 1918 annex, as on 19 April 1961",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
    "built": "1913",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27703,
-   "lat": 34.74078,
+   "lon": -92.27701,
+   "lat": 34.74085,
    "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
    "triangles": 840,
-   "bytes": 53132,
+   "bytes": 65376,
    "file": "1961/landmarks/mosaic-templars-temple.glb"
   },
   {
@@ -7209,8 +8267,8 @@
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 1910,
-   "bytes": 112212,
+   "triangles": 1668,
+   "bytes": 123676,
    "file": "1961/landmarks/mount-st-mary-academy-1950s.glb"
   },
   {
@@ -7250,14 +8308,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26613,
-   "lat": 34.73834,
+   "lon": -92.26612,
+   "lat": 34.73828,
    "heading": 0.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 216,
-   "bytes": 18072,
+   "triangles": 706,
+   "bytes": 53852,
    "file": "1961/landmarks/museum-of-fine-arts-1937.glb"
   },
   {
@@ -7274,14 +8332,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26806,
-   "lat": 34.77618,
-   "heading": 182.4,
+   "lon": -92.2681,
+   "lat": 34.77624,
+   "heading": 181.1,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 7254,
-   "bytes": 475612,
+   "triangles": 17767,
+   "bytes": 773280,
    "file": "1961/landmarks/north-little-rock-high-school.glb"
   },
   {
@@ -7289,7 +8347,6 @@
    "name": "The North Little Rock Post Office (1931-32), Main at E 5th, south-east corner",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -7299,13 +8356,13 @@
    "confidence": null,
    "style": null,
    "lon": -92.26734,
-   "lat": 34.75783,
-   "heading": 270.5,
+   "lat": 34.7578,
+   "heading": 272.6,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2385,
-   "bytes": 155116,
+   "triangles": 11454,
+   "bytes": 485880,
    "file": "1961/landmarks/north-little-rock-post-office.glb"
   },
   {
@@ -7322,14 +8379,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27262,
-   "lat": 34.74904,
+   "lon": -92.27258,
+   "lat": 34.74905,
    "heading": 189.5,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "city-outline",
    "osm": false,
-   "triangles": 1348,
-   "bytes": 78212,
+   "triangles": 2266,
+   "bytes": 163436,
    "file": "1961/landmarks/old-state-house.glb"
   },
   {
@@ -7380,24 +8437,24 @@
   },
   {
    "id": "park-plaza-1961",
-   "name": "Park Plaza Shopping Center (1960), W Markham at University",
+   "name": "Park Plaza Shopping Center (Richard Savage for Elbert Fausett, opened 1 Dec 1960), W Markham at University, as in April 1961",
    "era": 1961,
    "stands_in": [
     1961
    ],
-   "built": "1959-60",
+   "built": "1960",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.34302,
    "lat": 34.75345,
-   "heading": 180.0,
+   "heading": 182.8,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 2462,
-   "bytes": 145000,
+   "triangles": 14980,
+   "bytes": 760608,
    "file": "1961/landmarks/park-plaza-1961.glb"
   },
   {
@@ -7425,50 +8482,72 @@
    "file": "1961/landmarks/parnell-hall-1961.glb"
   },
   {
-   "id": "pfeifer-brothers-department-store",
-   "name": "Pfeifer Brothers Department Store, Main at W 6th, north-west corner",
+   "id": "peoples-building-loan-building",
+   "name": "Bathurst Building (Peoples Building & Loan Building), West Second Street (1903)",
    "era": 1961,
    "stands_in": [
     1939,
     1961,
     1985
    ],
-   "built": "1898",
+   "built": "1903",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.27161,
-   "lat": 34.7434,
-   "heading": 96.3,
+   "lon": -92.27245,
+   "lat": 34.74715,
+   "heading": 8.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3378,
-   "bytes": 225972,
+   "triangles": 11889,
+   "bytes": 578864,
+   "file": "1961/landmarks/peoples-building-loan-building.glb"
+  },
+  {
+   "id": "pfeifer-brothers-department-store",
+   "name": "Pfeifer's of Arkansas (Pfeifer Brothers Department Store), Main at W 6th, with its granite-panel false front",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1899",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27161,
+   "lat": 34.74341,
+   "heading": 99.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14004,
+   "bytes": 751820,
    "file": "1961/landmarks/pfeifer-brothers-department-store.glb"
   },
   {
    "id": "philander-smith-college-2",
-   "name": "Philander Smith College: Budlong Hall, as in 1961",
+   "name": "Philander Smith College: Budlong Hall (Old Main), as in 1939 and 1961",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1939,
+    1961
    ],
-   "built": "by 1950",
+   "built": "1883",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "medium",
+   "confidence": null,
    "style": null,
-   "lon": -92.28223,
-   "lat": 34.73997,
-   "heading": 279.5,
+   "lon": -92.28205,
+   "lat": 34.73988,
+   "heading": 99.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1918,
-   "bytes": 131996,
+   "triangles": 10921,
+   "bytes": 523100,
    "file": "1961/landmarks/philander-smith-college-2.glb"
   },
   {
@@ -7494,6 +8573,30 @@
    "file": "1961/landmarks/philander-smith-mens-dormitory-1961.glb"
   },
   {
+   "id": "pike-fletcher-terry-house",
+   "name": "Pike-Fletcher-Terry House (1840), E 7th",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1840",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": null,
+   "lat": null,
+   "heading": null,
+   "elev_m": null,
+   "plan_source": null,
+   "osm": false,
+   "triangles": 11385,
+   "bytes": 471156,
+   "file": "1961/landmarks/pike-fletcher-terry-house.glb"
+  },
+  {
    "id": "private-school-scott-street-1961",
    "name": "Private school, 25th and Scott (a converted house)",
    "era": 1961,
@@ -7516,6 +8619,29 @@
    "triangles": 740,
    "bytes": 51600,
    "file": "1961/landmarks/private-school-scott-street-1961.glb"
+  },
+  {
+   "id": "public-library",
+   "name": "Little Rock Public Library, Seventh and Louisiana Streets (the Carnegie library of 1910)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1910",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27303,
+   "lat": 34.74209,
+   "heading": 99.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12659,
+   "bytes": 552200,
+   "file": "1961/landmarks/public-library.glb"
   },
   {
    "id": "pulaski-courthouse-1914",
@@ -7609,9 +8735,33 @@
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 3546,
-   "bytes": 190732,
+   "triangles": 3622,
+   "bytes": 269148,
    "file": "1961/landmarks/quigley-stadium.glb"
+  },
+  {
+   "id": "ragland-house",
+   "name": "Ragland House (1891-92), Center",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1891-92",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27554,
+   "lat": 34.73315,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1626,
+   "bytes": 123652,
+   "file": "1961/landmarks/ragland-house.glb"
   },
   {
    "id": "ray-winder-field",
@@ -7699,23 +8849,68 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27452,
-   "lat": 34.74918,
+   "lon": -92.27448,
+   "lat": 34.74915,
    "heading": 188.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 610,
-   "bytes": 40672,
+   "triangles": 1086,
+   "bytes": 85772,
    "file": "1961/landmarks/robinson-auditorium.glb"
+  },
+  {
+   "id": "rose-building",
+   "name": "Rose Building, Main Street (c.1900)",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "c.1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27064,
+   "lat": 34.74573,
+   "heading": 279.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12882,
+   "bytes": 577364,
+   "file": "1961/landmarks/rose-building.glb"
+  },
+  {
+   "id": "rosenbaum-building",
+   "name": "Rosenbaum Building, East Markham Street (c. 1880, refronted 1905 by Charles L. Thompson)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "c. 1880",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26707,
+   "lat": 34.74742,
+   "heading": 9.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10954,
+   "bytes": 506060,
+   "file": "1961/landmarks/rosenbaum-building.glb"
   },
   {
    "id": "sam-peck-annex-1941",
    "name": "Hotel Sam Peck, the 1941 annex (Edward Durell Stone), S Gaines",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "1941",
    "kind": "landmark",
@@ -7728,8 +8923,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 304,
-   "bytes": 22696,
+   "triangles": 474,
+   "bytes": 38440,
    "file": "1961/landmarks/sam-peck-annex-1941.glb"
   },
   {
@@ -7743,7 +8938,7 @@
    "built": "1960",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
    "lon": -92.2782,
    "lat": 34.74442,
@@ -7751,8 +8946,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1258,
-   "bytes": 75808,
+   "triangles": 2326,
+   "bytes": 168312,
    "file": "1961/landmarks/sam-peck-motel-wing-1960.glb"
   },
   {
@@ -7800,6 +8995,29 @@
    "triangles": 636,
    "bytes": 42384,
    "file": "1961/landmarks/shorter-college-1961.glb"
+  },
+  {
+   "id": "southern-trust-building",
+   "name": "The Southern Trust Building (the Pyramid Life Building from 1938; George R. Mann, 1906-07), 2nd and Center",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1906-07",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2727,
+   "lat": 34.74719,
+   "heading": 8.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 15990,
+   "bytes": 776116,
+   "file": "1961/landmarks/southern-trust-building.glb"
   },
   {
    "id": "spanish-court-apartments-second-wing",
@@ -7868,8 +9086,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 6330,
-   "bytes": 422772,
+   "triangles": 18134,
+   "bytes": 762980,
    "file": "1961/landmarks/st-andrews-cathedral.glb"
   },
   {
@@ -7894,6 +9112,29 @@
    "triangles": 926,
    "bytes": 58276,
    "file": "1961/landmarks/st-pauls-methodist.glb"
+  },
+  {
+   "id": "st-peter-s-rock-baptist-church",
+   "name": "St. Peter's Rock Baptist Church, West Eighteenth Street (1941)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1941",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28857,
+   "lat": 34.73328,
+   "heading": 7.9,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 5656,
+   "bytes": 280064,
+   "file": "1961/landmarks/st-peter-s-rock-baptist-church.glb"
   },
   {
    "id": "st-vincent-convent-1961",
@@ -7956,15 +9197,38 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28041,
-   "lat": 34.7416,
+   "lon": -92.28043,
+   "lat": 34.74147,
    "heading": 188.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 704,
-   "bytes": 46520,
+   "triangles": 11033,
+   "bytes": 532476,
    "file": "1961/landmarks/taborian-hall.glb"
+  },
+  {
+   "id": "taylor-building",
+   "name": "Taylor Building, Main Street (c.1900)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "c.1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27111,
+   "lat": 34.74593,
+   "heading": 99.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11473,
+   "bytes": 585724,
+   "file": "1961/landmarks/taylor-building.glb"
   },
   {
    "id": "temple-bnai-israel-1961",
@@ -7990,6 +9254,74 @@
    "file": "1961/landmarks/temple-bnai-israel-1961.glb"
   },
   {
+   "id": "tent-awning-building",
+   "name": "Little Rock Tent & Awning Company building, East Third Street at Commerce (1927, enlarged 1940)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1927",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2663,
+   "lat": 34.74525,
+   "heading": 9.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10943,
+   "bytes": 571160,
+   "file": "1961/landmarks/tent-awning-building.glb"
+  },
+  {
+   "id": "terminal-hotel",
+   "name": "Terminal Hotel, Markham and Victory",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "c.1905-09",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28557,
+   "lat": 34.74994,
+   "heading": 278.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11542,
+   "bytes": 567540,
+   "file": "1961/landmarks/terminal-hotel.glb"
+  },
+  {
+   "id": "terminal-warehouse",
+   "name": "Terminal Warehouse, East Markham Street (1926)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1926",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26489,
+   "lat": 34.74762,
+   "heading": 191.1,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 16185,
+   "bytes": 778184,
+   "file": "1961/landmarks/terminal-warehouse.glb"
+  },
+  {
    "id": "territorial-restoration-houses",
    "name": "Arkansas Territorial Restoration: the Noland, Conway and Woodruff houses and the print shop (as restored 1939-41)",
    "era": 1961,
@@ -8009,32 +9341,123 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 987,
-   "bytes": 60860,
+   "triangles": 1519,
+   "bytes": 89780,
    "file": "1961/landmarks/territorial-restoration-houses.glb"
+  },
+  {
+   "id": "the-park-theatre",
+   "name": "The Capitol Theatre (the Pulaski Theatre of 1931 to 1954; the Palace of 1914), Capitol Avenue at Spring Street",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1914",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27442,
+   "lat": 34.74492,
+   "heading": 189.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11946,
+   "bytes": 542484,
+   "file": "1961/landmarks/the-park-theatre.glb"
   },
   {
    "id": "tower-building",
    "name": "The Tower Building (1960), 4th and Center, as finished in 1961",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "c.1958-1960",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27291,
-   "lat": 34.7457,
-   "heading": 188.9,
+   "lon": -92.27287,
+   "lat": 34.74587,
+   "heading": 191.3,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 7784,
-   "bytes": 430420,
+   "triangles": 13635,
+   "bytes": 737000,
    "file": "1961/landmarks/tower-building.glb"
+  },
+  {
+   "id": "trapnall-hall",
+   "name": "Trapnall Hall (1843), E Capitol",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1843",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26643,
+   "lat": 34.74312,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "aerial",
+   "osm": false,
+   "triangles": 15173,
+   "bytes": 669000,
+   "file": "1961/landmarks/trapnall-hall.glb"
+  },
+  {
+   "id": "trinity-hospital-1961",
+   "name": "Trinity Hospital (Maximilian F. Mayer, 1924), S Main at 20th",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1924",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27407,
+   "lat": 34.72943,
+   "heading": 2.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8832,
+   "bytes": 694644,
+   "file": "1961/landmarks/trinity-hospital-1961.glb"
+  },
+  {
+   "id": "tuf-nut-garment-manufacturing-company",
+   "name": "Tuf Nut Garment Manufacturing Company building, South Rock Street (1922, enlarged 1946)",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1922",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26749,
+   "lat": 34.74542,
+   "heading": 99.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11482,
+   "bytes": 568528,
+   "file": "1961/landmarks/tuf-nut-garment-manufacturing-company.glb"
   },
   {
    "id": "twin-city-bank-1961",
@@ -8108,6 +9531,29 @@
    "file": "1961/landmarks/uams.glb"
   },
   {
+   "id": "union-life-building",
+   "name": "Union Life Building (A.O.U.W. Building), Center Street (1911-17)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1911-1917",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27326,
+   "lat": 34.7469,
+   "heading": 99.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 2968,
+   "bytes": 233460,
+   "file": "1961/landmarks/union-life-building.glb"
+  },
+  {
    "id": "union-national-bank-1929",
    "name": "The Union Trust Company Building (1929; Union National Bank), 4th and Louisiana",
    "era": 1961,
@@ -8155,6 +9601,53 @@
    "file": "1961/landmarks/union-station-1921.glb"
   },
   {
+   "id": "united-states-court-house-and-post-office",
+   "name": "The United States Court House and Post Office (1881, enlarged 1897 and 1908), 2nd and Spring, north-east corner",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1876-81",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27346,
+   "lat": 34.74765,
+   "heading": 185.7,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16063,
+   "bytes": 756260,
+   "file": "1961/landmarks/united-states-court-house-and-post-office.glb"
+  },
+  {
+   "id": "us-post-office-courthouse",
+   "name": "U.S. Post Office and Courthouse, West Capitol Avenue (1931-32; east wing 1941)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1931-32",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2776,
+   "lat": 34.74553,
+   "heading": 189.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 4592,
+   "bytes": 357992,
+   "file": "1961/landmarks/us-post-office-courthouse.glb"
+  },
+  {
    "id": "veterans-training-school-1961",
    "name": "Veterans' Training School, 10th and Walnut, North Little Rock",
    "era": 1961,
@@ -8178,6 +9671,30 @@
    "file": "1961/landmarks/veterans-training-school-1961.glb"
   },
   {
+   "id": "wallace-building",
+   "name": "Wallace Building, Main and Markham Streets (1928)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1928",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27014,
+   "lat": 34.74781,
+   "heading": 279.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11796,
+   "bytes": 575064,
+   "file": "1961/landmarks/wallace-building.glb"
+  },
+  {
    "id": "war-memorial-stadium",
    "name": "War Memorial Stadium (1948), the 40,000-seat bowl as on 19 April 1961",
    "era": 1961,
@@ -8198,6 +9715,28 @@
    "triangles": 5213,
    "bytes": 310600,
    "file": "1961/landmarks/war-memorial-stadium.glb"
+  },
+  {
+   "id": "water-works-pumping-station-1888",
+   "name": "Old water works: Home Water Co. pumping station (1888), Lincoln Avenue at the river",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1888",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2973,
+   "lat": 34.75812,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "usgs-quad-1961",
+   "osm": false,
+   "triangles": 200,
+   "bytes": 17700,
+   "file": "1961/landmarks/water-works-pumping-station-1888.glb"
   },
   {
    "id": "west-side-junior-high-school",
@@ -8243,9 +9782,32 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1096,
-   "bytes": 69680,
+   "triangles": 1402,
+   "bytes": 87364,
    "file": "1961/landmarks/woodruff-school-1961.glb"
+  },
+  {
+   "id": "wooley-electric-supply-co-building",
+   "name": "Wooley Electric Supply Co. building (Holt Furniture Store), West Seventh Street (1918, remodelled 1940s)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1918",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28317,
+   "lat": 34.74361,
+   "heading": 7.6,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 6300,
+   "bytes": 297540,
+   "file": "1961/landmarks/wooley-electric-supply-co-building.glb"
   },
   {
    "id": "worthen-bank-1928",
@@ -8253,8 +9815,7 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1928",
    "kind": "landmark",
@@ -8268,15 +9829,62 @@
    "plan_source": "sanborn",
    "osm": false,
    "triangles": 1443,
-   "bytes": 98128,
+   "bytes": 98072,
    "file": "1961/landmarks/worthen-bank-1928.glb"
+  },
+  {
+   "id": "y-m-c-a-building",
+   "name": "The Arkansas Democrat Building (the Y.M.C.A. Building of 1904), Capitol Avenue at Scott Street",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1904",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27021,
+   "lat": 34.74368,
+   "heading": 10.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 15432,
+   "bytes": 742108,
+   "file": "1961/landmarks/y-m-c-a-building.glb"
+  },
+  {
+   "id": "zeb-ward-building",
+   "name": "Zeb Ward Building, West Markham Street (1881)",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1881",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28128,
+   "lat": 34.74931,
+   "heading": 10.7,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12335,
+   "bytes": 515760,
+   "file": "1961/landmarks/zeb-ward-building.glb"
   },
   {
    "id": "zoo-a03215",
    "name": "Zoo paddock shelter",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -8289,10 +9897,10 @@
    "lat": 34.74764,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 50,
-   "bytes": 5104,
+   "triangles": 186,
+   "bytes": 14632,
    "file": "1961/landmarks/zoo-a03215.glb"
   },
   {
@@ -8300,7 +9908,6 @@
    "name": "Zoo paddock shelter",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -8313,10 +9920,10 @@
    "lat": 34.74743,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 50,
-   "bytes": 5104,
+   "triangles": 186,
+   "bytes": 14632,
    "file": "1961/landmarks/zoo-a03394.glb"
   },
   {
@@ -8324,8 +9931,7 @@
    "name": "Zoo animal house",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "between 1943 and 1960",
    "kind": "landmark",
@@ -8336,7 +9942,7 @@
    "lat": 34.74707,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 22,
    "bytes": 2884,
@@ -8347,8 +9953,7 @@
    "name": "Zoo animal house",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "between 1943 and 1960",
    "kind": "landmark",
@@ -8359,7 +9964,7 @@
    "lat": 34.7471,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 22,
    "bytes": 2868,
@@ -8370,8 +9975,7 @@
    "name": "Zoo animal house",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "between 1943 and 1960",
    "kind": "landmark",
@@ -8382,7 +9986,7 @@
    "lat": 34.74719,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 22,
    "bytes": 2856,
@@ -8393,8 +9997,7 @@
    "name": "Zoo animal house",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "between 1943 and 1960",
    "kind": "landmark",
@@ -8405,7 +10008,7 @@
    "lat": 34.74702,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 22,
    "bytes": 2872,
@@ -8416,7 +10019,6 @@
    "name": "Zoo paddock shelter",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -8429,10 +10031,10 @@
    "lat": 34.74804,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 50,
-   "bytes": 5104,
+   "triangles": 150,
+   "bytes": 12112,
    "file": "1961/landmarks/zoo-a10810.glb"
   },
   {
@@ -8440,23 +10042,21 @@
    "name": "Little Rock Zoo: Big Cat House",
    "era": 1961,
    "stands_in": [
-    1939,
-    1961,
-    1985
+    1961
    ],
-   "built": "1933-1936",
+   "built": "1934",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.33297,
-   "lat": 34.74628,
-   "heading": 103.0,
+   "lon": -92.33295,
+   "lat": 34.74627,
+   "heading": 107.5,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "usgs-quad-1961",
    "osm": false,
-   "triangles": 366,
-   "bytes": 27248,
+   "triangles": 10608,
+   "bytes": 566348,
    "file": "1961/landmarks/zoo-cat-house.glb"
   },
   {
@@ -8477,7 +10077,7 @@
    "lat": 34.7462,
    "heading": 180.0,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "usgs-quad-1961",
    "osm": false,
    "triangles": 42,
    "bytes": 5452,
@@ -8488,9 +10088,7 @@
    "name": "Little Rock Zoo: Monkey House (the main building)",
    "era": 1961,
    "stands_in": [
-    1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1936",
    "kind": "landmark",
@@ -8499,37 +10097,13 @@
    "style": null,
    "lon": -92.33149,
    "lat": 34.74621,
-   "heading": 170.9,
+   "heading": 169.4,
    "elev_m": null,
-   "plan_source": "osm",
-   "osm": true,
-   "triangles": 608,
-   "bytes": 46220,
-   "file": "1961/landmarks/zoo-monkey-house.glb"
-  },
-  {
-   "id": "zoo-ring",
-   "name": "Zoo bear pit",
-   "era": 1961,
-   "stands_in": [
-    1939,
-    1961,
-    1985
-   ],
-   "built": "1930s",
-   "kind": "landmark",
-   "method": "modeled",
-   "confidence": null,
-   "style": null,
-   "lon": -92.33252,
-   "lat": 34.74756,
-   "heading": 180.0,
-   "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 364,
-   "bytes": 30552,
-   "file": "1961/landmarks/zoo-ring.glb"
+   "triangles": 11306,
+   "bytes": 584476,
+   "file": "1961/landmarks/zoo-monkey-house.glb"
   },
   {
    "id": "baring-cross-bridge",
@@ -8692,6 +10266,28 @@
    "file": "1985/landmarks/airport-terminal-1972.glb"
   },
   {
+   "id": "albert-pike-hotel",
+   "name": "The Albert Pike Hotel (Eugene Stern, 1928-29), 7th and Scott",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1928-29",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26996,
+   "lat": 34.74166,
+   "heading": 280.4,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 15179,
+   "bytes": 726300,
+   "file": "1985/landmarks/albert-pike-hotel.glb"
+  },
+  {
    "id": "allison-presbyterian-1965",
    "name": "Allison Presbyterian Church (1965), Wright Avenue",
    "era": 1985,
@@ -8729,10 +10325,10 @@
    "lat": 34.73834,
    "heading": 0.0,
    "elev_m": null,
-   "plan_source": "osm+city-outline",
-   "osm": true,
-   "triangles": 763,
-   "bytes": 58664,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 792,
+   "bytes": 52996,
    "file": "1985/landmarks/arkansas-arts-center-1985.glb"
   },
   {
@@ -8759,29 +10355,29 @@
   },
   {
    "id": "arkansas-department-of-health",
-   "name": "Arkansas Department of Health, W Markham",
+   "name": "State Health Department building (the Arkansas Department of Health), West Markham",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1970",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.32621,
    "lat": 34.75052,
-   "heading": 302.5,
+   "heading": 2.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 741,
-   "bytes": 56304,
+   "triangles": 261,
+   "bytes": 19976,
    "file": "1985/landmarks/arkansas-department-of-health.glb"
   },
   {
    "id": "arkansas-insurance-department",
-   "name": "Arkansas Insurance Department, W 3rd",
+   "name": "Office block of 1979 at W 3rd (today the Arkansas Insurance Department)",
    "era": 1985,
    "stands_in": [
     1985
@@ -8795,10 +10391,10 @@
    "lat": 34.74827,
    "heading": 189.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 112,
-   "bytes": 10308,
+   "triangles": 174,
+   "bytes": 15528,
    "file": "1985/landmarks/arkansas-insurance-department.glb"
   },
   {
@@ -8830,7 +10426,7 @@
    "stands_in": [
     1985
    ],
-   "built": "1970-Feb 1983",
+   "built": "1976-79",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -8841,8 +10437,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 42,
-   "bytes": 6124,
+   "triangles": 86,
+   "bytes": 8444,
    "file": "1985/landmarks/arkansas-skatium.glb"
   },
   {
@@ -8869,7 +10465,7 @@
   },
   {
    "id": "arkansas-teachers-association-hq",
-   "name": "Arkansas Teachers Association Headquarters, Wright Avenue",
+   "name": "Arkansas Teachers Association Headquarters building (1965), Wright Avenue",
    "era": 1985,
    "stands_in": [
     1985
@@ -8879,14 +10475,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28862,
-   "lat": 34.73245,
-   "heading": 2.1,
+   "lon": -92.28891,
+   "lat": 34.73239,
+   "heading": 92.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 88,
-   "bytes": 8604,
+   "triangles": 260,
+   "bytes": 19480,
    "file": "1985/landmarks/arkansas-teachers-association-hq.glb"
   },
   {
@@ -8907,8 +10503,8 @@
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 352,
-   "bytes": 27700,
+   "triangles": 454,
+   "bytes": 34920,
    "file": "1985/landmarks/arkla-building.glb"
   },
   {
@@ -8935,7 +10531,7 @@
   },
   {
    "id": "association-of-arkansas-counties",
-   "name": "Association of Arkansas Counties Building, S Victory",
+   "name": "Association of Arkansas Counties building, West 3rd Street at Victory",
    "era": 1985,
    "stands_in": [
     1985
@@ -8949,10 +10545,10 @@
    "lat": 34.7477,
    "heading": 189.8,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 306,
-   "bytes": 24852,
+   "triangles": 263,
+   "bytes": 19208,
    "file": "1985/landmarks/association-of-arkansas-counties.glb"
   },
   {
@@ -8971,10 +10567,10 @@
    "lat": 34.7439,
    "heading": 279.0,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 415,
-   "bytes": 32228,
+   "triangles": 263,
+   "bytes": 19912,
    "file": "1985/landmarks/atkins-building.glb"
   },
   {
@@ -9088,8 +10684,30 @@
    "file": "1985/landmarks/brady-elementary.glb"
   },
   {
+   "id": "broadmoor-shopping-center",
+   "name": "Broadmoor Shopping Center, S University Avenue (with the north-east wing)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1956",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34324,
+   "lat": 34.72508,
+   "heading": 128.1,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 20502,
+   "bytes": 771612,
+   "file": "1985/landmarks/broadmoor-shopping-center.glb"
+  },
+  {
    "id": "burns-park-tennis-center-nlr",
-   "name": "Burns Park Tennis Center NLR",
+   "name": "Indoor tennis hall, Burns Park, North Little Rock",
    "era": 1985,
    "stands_in": [
     1985
@@ -9103,10 +10721,10 @@
    "lat": 34.80245,
    "heading": 188.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 190,
-   "bytes": 16412,
+   "triangles": 94,
+   "bytes": 11212,
    "file": "1985/landmarks/burns-park-tennis-center-nlr.glb"
   },
   {
@@ -9121,14 +10739,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.29553,
-   "lat": 34.75731,
+   "lon": -92.29555,
+   "lat": 34.75729,
    "heading": 212.0,
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 334,
-   "bytes": 26188,
+   "triangles": 338,
+   "bytes": 26452,
    "file": "1985/landmarks/cajuns-wharf.glb"
   },
   {
@@ -9147,10 +10765,10 @@
    "lat": 34.74937,
    "heading": 9.2,
    "elev_m": null,
-   "plan_source": "osm+city-outline",
-   "osm": true,
-   "triangles": 882,
-   "bytes": 69004,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 938,
+   "bytes": 58344,
    "file": "1985/landmarks/camelot-hotel.glb"
   },
   {
@@ -9171,8 +10789,8 @@
    "elev_m": null,
    "plan_source": "osm+city-outline",
    "osm": true,
-   "triangles": 1400,
-   "bytes": 106052,
+   "triangles": 1440,
+   "bytes": 109764,
    "file": "1985/landmarks/capitol-tower-under-construction.glb"
   },
   {
@@ -9221,7 +10839,7 @@
   },
   {
    "id": "central-mortgage-co-office",
-   "name": "Central Mortgage Co office",
+   "name": "Two-story office building east of John Barrow Road",
    "era": 1985,
    "stands_in": [
     1985
@@ -9237,9 +10855,53 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 303,
-   "bytes": 24452,
+   "triangles": 216,
+   "bytes": 16528,
    "file": "1985/landmarks/central-mortgage-co-office.glb"
+  },
+  {
+   "id": "ch-church-of-christ-1961",
+   "name": "First Church of Christ, Scientist (the former Second Presbyterian), 4th and State Streets",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1882-92",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27961,
+   "lat": 34.74654,
+   "heading": 99.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14222,
+   "bytes": 507032,
+   "file": "1985/landmarks/ch-church-of-christ-1961.glb"
+  },
+  {
+   "id": "ch-pulaski-heights-baptist-1961",
+   "name": "Pulaski Heights Baptist Church, Kavanaugh Boulevard at Cedar (the sanctuary joined to its education wings)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1951",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.31735,
+   "lat": 34.75668,
+   "heading": 181.0,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 12334,
+   "bytes": 579848,
+   "file": "1985/landmarks/ch-pulaski-heights-baptist-1961.glb"
   },
   {
    "id": "chicot-elementary",
@@ -9389,10 +11051,10 @@
    "lat": 34.7446,
    "heading": 9.4,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 157,
-   "bytes": 13560,
+   "triangles": 156,
+   "bytes": 14084,
    "file": "1985/landmarks/commonwealth-savings-broadway.glb"
   },
   {
@@ -9402,7 +11064,7 @@
    "stands_in": [
     1985
    ],
-   "built": "1967",
+   "built": "1967-68",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -9413,8 +11075,8 @@
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 48,
-   "bytes": 5648,
+   "triangles": 484,
+   "bytes": 30944,
    "file": "1985/landmarks/continental-trailways-terminal.glb"
   },
   {
@@ -9477,11 +11139,33 @@
    "lat": 34.74024,
    "heading": 9.6,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 356,
-   "bytes": 27392,
+   "triangles": 698,
+   "bytes": 45052,
    "file": "1985/landmarks/cumberland-towers.glb"
+  },
+  {
+   "id": "democrat-printing-and-lithographing-company-building",
+   "name": "Democrat Printing and Lithographing Company Building (1924), East Second Street at Scott",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1924",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26956,
+   "lat": 34.74726,
+   "heading": 189.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11098,
+   "bytes": 546908,
+   "file": "1985/landmarks/democrat-printing-and-lithographing-company-building.glb"
   },
   {
    "id": "doctors-building",
@@ -9499,15 +11183,37 @@
    "lat": 34.74761,
    "heading": 272.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 386,
-   "bytes": 30072,
+   "triangles": 192,
+   "bytes": 14256,
    "file": "1985/landmarks/doctors-building.glb"
   },
   {
+   "id": "donaghey-building",
+   "name": "The Donaghey-Waldon Building (the Donaghey Building of 1911, refaced 1978), Main at E 7th, north-east corner",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1911",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27108,
+   "lat": 34.74235,
+   "heading": 279.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11328,
+   "bytes": 550224,
+   "file": "1985/landmarks/donaghey-building.glb"
+  },
+  {
    "id": "employment-security-department",
-   "name": "Employment Security Department",
+   "name": "One-story office building, South University Avenue",
    "era": 1985,
    "stands_in": [
     1985
@@ -9523,8 +11229,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 231,
-   "bytes": 19056,
+   "triangles": 196,
+   "bytes": 15164,
    "file": "1985/landmarks/employment-security-department.glb"
   },
   {
@@ -9587,10 +11293,10 @@
    "lat": 34.74425,
    "heading": 9.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 88,
-   "bytes": 8476,
+   "triangles": 616,
+   "bytes": 41696,
    "file": "1985/landmarks/federal-reserve-branch.glb"
   },
   {
@@ -9678,7 +11384,7 @@
    "plan_source": "city-outline",
    "osm": false,
    "triangles": 2318,
-   "bytes": 164608,
+   "bytes": 131888,
    "file": "1985/landmarks/first-commercial-building.glb"
   },
   {
@@ -9704,13 +11410,35 @@
    "file": "1985/landmarks/first-umc-nlr.glb"
   },
   {
-   "id": "freeway-medical-tower",
-   "name": "Freeway Medical Tower, W 10th",
+   "id": "former-arkla-building-1985",
+   "name": "The former Arkla building, Capitol Avenue at Center Street (1929), after the brick refacing of 1965-67 (as on 17 April 1985)",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1983",
+   "built": "1929",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": "medium",
+   "style": null,
+   "lon": -92.27381,
+   "lat": 34.74475,
+   "heading": 190.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 2681,
+   "bytes": 211564,
+   "file": "1985/landmarks/former-arkla-building-1985.glb"
+  },
+  {
+   "id": "freeway-medical-tower",
+   "name": "Freeway Medical Tower, West 10th Street",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1970-83",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -9719,10 +11447,10 @@
    "lat": 34.74415,
    "heading": 182.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": true,
-   "triangles": 333,
-   "bytes": 26468,
+   "triangles": 528,
+   "bytes": 35920,
    "file": "1985/landmarks/freeway-medical-tower.glb"
   },
   {
@@ -9748,6 +11476,50 @@
    "file": "1985/landmarks/fulbright-elementary.glb"
   },
   {
+   "id": "fulk-arkansas-democrat-building-1985",
+   "name": "Fulk-Arkansas Democrat Building, Main Street, under its slip-cover (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1916",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27104,
+   "lat": 34.74254,
+   "heading": 279.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 120,
+   "bytes": 12832,
+   "file": "1985/landmarks/fulk-arkansas-democrat-building-1985.glb"
+  },
+  {
+   "id": "fulk-arkansas-democrat-building",
+   "name": "Fulk-Arkansas Democrat Building, Main Street (1916; stucco slip-cover)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1916",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27104,
+   "lat": 34.74254,
+   "heading": 278.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7301,
+   "bytes": 400796,
+   "file": "1985/landmarks/fulk-arkansas-democrat-building.glb"
+  },
+  {
    "id": "full-counsel-christian-fellowship-nlr",
    "name": "Full Counsel Christian Fellowship NLR",
    "era": 1985,
@@ -9771,7 +11543,7 @@
   },
   {
    "id": "gabled-hall-3107-m2-unknown-use-bo23569",
-   "name": "Gabled hall 3107 m2 (unknown use)",
+   "name": "One-story hall on Sibley Hole Road",
    "era": 1985,
    "stands_in": [
     1985
@@ -9785,11 +11557,33 @@
    "lat": 34.67213,
    "heading": 225.5,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 140,
-   "bytes": 12380,
+   "triangles": 130,
+   "bytes": 11732,
    "file": "1985/landmarks/gabled-hall-3107-m2-unknown-use-bo23569.glb"
+  },
+  {
+   "id": "george-r-mann-building",
+   "name": "George R. Mann Building (the Adkins Building), East Capitol Avenue",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1906",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27037,
+   "lat": 34.74395,
+   "heading": 9.4,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 11205,
+   "bytes": 476576,
+   "file": "1985/landmarks/george-r-mann-building.glb"
   },
   {
    "id": "geyer-springs-church-of-christ",
@@ -9815,12 +11609,12 @@
   },
   {
    "id": "government-5436-m2-downtown-bo78808",
-   "name": "Government 5436 m2 downtown",
+   "name": "State office building, West 7th Street",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1970",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -9829,15 +11623,15 @@
    "lat": 34.74548,
    "heading": 182.1,
    "elev_m": null,
-   "plan_source": "city-outline",
-   "osm": false,
-   "triangles": 168,
-   "bytes": 14388,
+   "plan_source": "aerial-1983",
+   "osm": true,
+   "triangles": 166,
+   "bytes": 14176,
    "file": "1985/landmarks/government-5436-m2-downtown-bo78808.glb"
   },
   {
    "id": "government-5524-m2-bo12307",
-   "name": "Government 5524 m2",
+   "name": "Office building on Natural Resource Drive",
    "era": 1985,
    "stands_in": [
     1985
@@ -9853,40 +11647,40 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 334,
-   "bytes": 26960,
+   "triangles": 310,
+   "bytes": 21628,
    "file": "1985/landmarks/government-5524-m2-bo12307.glb"
   },
   {
    "id": "government-5735-m2-bo500066695",
-   "name": "Government 5735 m2",
+   "name": "Barrel-roofed hall by I-40, North Little Rock",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "by Feb 1983",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.2642,
    "lat": 34.77886,
-   "heading": 24.4,
+   "heading": 1.4,
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 296,
-   "bytes": 24320,
+   "triangles": 154,
+   "bytes": 13252,
    "file": "1985/landmarks/government-5735-m2-bo500066695.glb"
   },
   {
    "id": "government-7460-m2-bo78480",
-   "name": "Government 7460 m2",
+   "name": "Multi-Agency Complex (\"Big MAC\"), One Capitol Mall",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1970-Feb 1983",
+   "built": "about 1978-79",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -9895,10 +11689,10 @@
    "lat": 34.7473,
    "heading": 182.6,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 574,
-   "bytes": 44460,
+   "triangles": 346,
+   "bytes": 25016,
    "file": "1985/landmarks/government-7460-m2-bo78480.glb"
   },
   {
@@ -9946,6 +11740,50 @@
    "file": "1985/landmarks/greater-second-baptist.glb"
   },
   {
+   "id": "gus-blass-co-department-store",
+   "name": "The Gus Blass Co. Department Store building (1912-13), Main at W 4th, offices from 1974",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1912-13",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27121,
+   "lat": 34.74542,
+   "heading": 99.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14538,
+   "bytes": 712604,
+   "file": "1985/landmarks/gus-blass-co-department-store.glb"
+  },
+  {
+   "id": "hanger-house",
+   "name": "Hanger House (1889), Scott",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1889",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27116,
+   "lat": 34.73854,
+   "heading": 98.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1809,
+   "bytes": 135368,
+   "file": "1985/landmarks/hanger-house.glb"
+  },
+  {
    "id": "henderson-school",
    "name": "Henderson school (by 1970)",
    "era": 1985,
@@ -9983,10 +11821,10 @@
    "lat": 34.67196,
    "heading": 181.4,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 832,
-   "bytes": 61876,
+   "triangles": 2156,
+   "bytes": 124952,
    "file": "1985/landmarks/highway-department-headquarters.glb"
   },
   {
@@ -10005,10 +11843,10 @@
    "lat": 34.75455,
    "heading": 0.5,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 630,
-   "bytes": 47052,
+   "triangles": 745,
+   "bytes": 46988,
    "file": "1985/landmarks/hilton-inn-riverfront-nlr.glb"
   },
   {
@@ -10035,12 +11873,12 @@
   },
   {
    "id": "hotel-clarion-med-ctr-midtown-bo55514",
-   "name": "Hotel near S University (today the Clarion; its 1985 name not known)",
+   "name": "Motor hotel, South University Avenue",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1970-Feb 1983",
+   "built": "1978",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -10049,15 +11887,37 @@
    "lat": 34.74385,
    "heading": 1.6,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 937,
-   "bytes": 68712,
+   "triangles": 837,
+   "bytes": 52076,
    "file": "1985/landmarks/hotel-clarion-med-ctr-midtown-bo55514.glb"
   },
   {
+   "id": "hotel-frederica",
+   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines, after the 1984 restoration",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27814,
+   "lat": 34.74488,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "city-outline",
+   "osm": false,
+   "triangles": 872,
+   "bytes": 65456,
+   "file": "1985/landmarks/hotel-frederica.glb"
+  },
+  {
    "id": "hotel-nlr-white-roof-bo242167273",
-   "name": "Hotel, North Little Rock (white roof; its 1985 name not known)",
+   "name": "Two-story gabled building on McCain Park Drive, North Little Rock",
    "era": 1985,
    "stands_in": [
     1985
@@ -10071,10 +11931,10 @@
    "lat": 34.79431,
    "heading": 1.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 344,
-   "bytes": 26404,
+   "triangles": 220,
+   "bytes": 14784,
    "file": "1985/landmarks/hotel-nlr-white-roof-bo242167273.glb"
   },
   {
@@ -10123,7 +11983,7 @@
   },
   {
    "id": "institutional-nlr-bo225177098",
-   "name": "Institutional NLR",
+   "name": "One-story H-plan building on Arkansas Avenue, Camp Robinson",
    "era": 1985,
    "stands_in": [
     1985
@@ -10139,8 +11999,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 240,
-   "bytes": 20156,
+   "triangles": 208,
+   "bytes": 15356,
    "file": "1985/landmarks/institutional-nlr-bo225177098.glb"
   },
   {
@@ -10203,10 +12063,10 @@
    "lat": 34.74514,
    "heading": 182.8,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 451,
-   "bytes": 35516,
+   "triangles": 1382,
+   "bytes": 82280,
    "file": "1985/landmarks/justice-building-1985.glb"
   },
   {
@@ -10321,7 +12181,7 @@
   },
   {
    "id": "little-rock-diagnostic-clinic",
-   "name": "Little Rock Diagnostic Clinic",
+   "name": "Three-story office block off Lile Avenue",
    "era": 1985,
    "stands_in": [
     1985
@@ -10335,37 +12195,37 @@
    "lat": 34.74542,
    "heading": 91.8,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 504,
-   "bytes": 39284,
+   "triangles": 178,
+   "bytes": 16524,
    "file": "1985/landmarks/little-rock-diagnostic-clinic.glb"
   },
   {
    "id": "little-rock-motor-vehicle-office",
-   "name": "Little Rock Motor Vehicle Office (earlier a store/center)",
+   "name": "Strip shopping center on Geyer Springs Road",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1970",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.34124,
    "lat": 34.67661,
-   "heading": 261.3,
+   "heading": 351.3,
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 711,
-   "bytes": 54692,
+   "triangles": 1106,
+   "bytes": 67408,
    "file": "1985/landmarks/little-rock-motor-vehicle-office.glb"
   },
   {
    "id": "little-rock-public-schools-office",
-   "name": "Little Rock Public Schools administration, W Markham",
+   "name": "Little Rock Public Schools administration building, West Markham",
    "era": 1985,
    "stands_in": [
     1985
@@ -10379,11 +12239,33 @@
    "lat": 34.74966,
    "heading": 279.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 56,
-   "bytes": 6232,
+   "triangles": 88,
+   "bytes": 9076,
    "file": "1985/landmarks/little-rock-public-schools-office.glb"
+  },
+  {
+   "id": "little-rock-y-m-c-a",
+   "name": "Little Rock Y.M.C.A., Sixth Street at Broadway (1928)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1928",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27639,
+   "lat": 34.74409,
+   "heading": 96.9,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16826,
+   "bytes": 776956,
+   "file": "1985/landmarks/little-rock-y-m-c-a.glb"
   },
   {
    "id": "mabelvale-elementary",
@@ -10423,10 +12305,10 @@
    "lat": 34.74179,
    "heading": 99.5,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 100,
-   "bytes": 9416,
+   "triangles": 468,
+   "bytes": 30744,
    "file": "1985/landmarks/main-library-1964.glb"
   },
   {
@@ -10469,8 +12351,8 @@
    "elev_m": null,
    "plan_source": "osm+city-outline",
    "osm": true,
-   "triangles": 963,
-   "bytes": 69956,
+   "triangles": 1401,
+   "bytes": 86056,
    "file": "1985/landmarks/mccain-mall.glb"
   },
   {
@@ -10518,6 +12400,28 @@
    "file": "1985/landmarks/mcdermott-elementary.glb"
   },
   {
+   "id": "mcdonald-wait-newton-house",
+   "name": "McDonald-Wait-Newton House (1869), Cantrell Road",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1869",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2854,
+   "lat": 34.75331,
+   "heading": 192.0,
+   "elev_m": null,
+   "plan_source": "usgs-quad-1961",
+   "osm": false,
+   "triangles": 1957,
+   "bytes": 148540,
+   "file": "1985/landmarks/mcdonald-wait-newton-house.glb"
+  },
+  {
    "id": "memorial-hospital-nlr",
    "name": "Memorial Hospital, North Little Rock (Arkansas Baptist)",
    "era": 1985,
@@ -10529,14 +12433,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.22312,
-   "lat": 34.78371,
-   "heading": 343.5,
+   "lon": -92.28327,
+   "lat": 34.77708,
+   "heading": 181.5,
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 1421,
-   "bytes": 105872,
+   "triangles": 1410,
+   "bytes": 102776,
    "file": "1985/landmarks/memorial-hospital-nlr.glb"
   },
   {
@@ -10563,12 +12467,12 @@
   },
   {
    "id": "metropolitan-career-technical-center-building",
-   "name": "Metropolitan Career Technical Center building (big box by 1970; its 1985 name not known)",
+   "name": "Metropolitan Vocational Center",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1970",
+   "built": "1964",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -10579,8 +12483,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 796,
-   "bytes": 62380,
+   "triangles": 100,
+   "bytes": 10948,
    "file": "1985/landmarks/metropolitan-career-technical-center-building.glb"
   },
   {
@@ -10606,6 +12510,28 @@
    "file": "1985/landmarks/mills-school.glb"
   },
   {
+   "id": "mosaic-templars-temple",
+   "name": "Mosaic Templars of America National Grand Temple (1913), the 1918 annex gone (burned 1984), as on 17 April 1985",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27701,
+   "lat": 34.74085,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 802,
+   "bytes": 62656,
+   "file": "1985/landmarks/mosaic-templars-temple.glb"
+  },
+  {
    "id": "national-investors-life-building",
    "name": "National Investors Life Building, S Broadway",
    "era": 1985,
@@ -10621,10 +12547,10 @@
    "lat": 34.74744,
    "heading": 279.4,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 88,
-   "bytes": 8492,
+   "triangles": 130,
+   "bytes": 13184,
    "file": "1985/landmarks/national-investors-life-building.glb"
   },
   {
@@ -10651,12 +12577,12 @@
   },
   {
    "id": "nlr-community-center",
-   "name": "NLR Community Center",
+   "name": "North Little Rock Community Center, Pershing Boulevard",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "by Feb 1983",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -10665,10 +12591,10 @@
    "lat": 34.77984,
    "heading": 182.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 287,
-   "bytes": 23160,
+   "triangles": 136,
+   "bytes": 12308,
    "file": "1985/landmarks/nlr-community-center.glb"
   },
   {
@@ -10805,7 +12731,7 @@
   },
   {
    "id": "office-10585-m2-white-roof-bo53504",
-   "name": "Office 10585 m2 (white roof)",
+   "name": "Two-story office block off Westpark Drive",
    "era": 1985,
    "stands_in": [
     1985
@@ -10821,13 +12747,13 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 96,
-   "bytes": 9156,
+   "triangles": 136,
+   "bytes": 11160,
    "file": "1985/landmarks/office-10585-m2-white-roof-bo53504.glb"
   },
   {
    "id": "office-4899-m2-on-wooded-lot-bo3287",
-   "name": "Office 4899 m2 on wooded lot",
+   "name": "Three-story office building off North Rodney Parham Road",
    "era": 1985,
    "stands_in": [
     1985
@@ -10843,13 +12769,13 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 275,
-   "bytes": 22080,
+   "triangles": 86,
+   "bytes": 9128,
    "file": "1985/landmarks/office-4899-m2-on-wooded-lot-bo3287.glb"
   },
   {
    "id": "office-7074-m2-bo53577",
-   "name": "Office 7074 m2",
+   "name": "Two-story office building on Westpark Drive",
    "era": 1985,
    "stands_in": [
     1985
@@ -10865,8 +12791,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 138,
-   "bytes": 12144,
+   "triangles": 122,
+   "bytes": 9640,
    "file": "1985/landmarks/office-7074-m2-bo53577.glb"
   },
   {
@@ -10885,10 +12811,10 @@
    "lat": 34.74823,
    "heading": 99.4,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 164,
-   "bytes": 14212,
+   "triangles": 306,
+   "bytes": 22680,
    "file": "1985/landmarks/one-spring-street-building.glb"
   },
   {
@@ -10937,24 +12863,24 @@
   },
   {
    "id": "park-plaza-1985",
-   "name": "Park Plaza Shopping Center with the 1965 Blass store (as on 17 April 1985)",
+   "name": "Park Plaza Shopping Center, W Markham at University, as in April 1985: the 1960 open-air center with the west department store (Blass 1965, Dillard's from 1974) and the rebuilt east end",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1959-60",
+   "built": "1960",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.34302,
    "lat": 34.75345,
-   "heading": 180.0,
+   "heading": 182.8,
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 3246,
-   "bytes": 233768,
+   "triangles": 14313,
+   "bytes": 721120,
    "file": "1985/landmarks/park-plaza-1985.glb"
   },
   {
@@ -10973,10 +12899,10 @@
    "lat": 34.74436,
    "heading": 9.5,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 383,
-   "bytes": 30176,
+   "triangles": 152,
+   "bytes": 12768,
    "file": "1985/landmarks/parkin-building.glb"
   },
   {
@@ -11017,10 +12943,10 @@
    "lat": 34.73703,
    "heading": 189.5,
    "elev_m": null,
-   "plan_source": "osm+city-outline",
-   "osm": true,
-   "triangles": 314,
-   "bytes": 24572,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 386,
+   "bytes": 27928,
    "file": "1985/landmarks/parkview-towers.glb"
   },
   {
@@ -11112,6 +13038,28 @@
    "file": "1985/landmarks/pcssd-building.glb"
   },
   {
+   "id": "pfeifer-brothers-store-1985",
+   "name": "Dillard's (the Pfeifer Brothers store), Main at W 6th, as on 17 April 1985",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1898",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": "low",
+   "style": null,
+   "lon": -92.27161,
+   "lat": 34.7434,
+   "heading": 96.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1732,
+   "bytes": 136760,
+   "file": "1985/landmarks/pfeifer-brothers-store-1985.glb"
+  },
+  {
    "id": "pike-view-elementary-nlr",
    "name": "Pike View Elementary NLR",
    "era": 1985,
@@ -11171,10 +13119,10 @@
    "lat": 34.75561,
    "heading": 1.8,
    "elev_m": null,
-   "plan_source": "osm",
-   "osm": true,
-   "triangles": 207,
-   "bytes": 17132,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 246,
+   "bytes": 17900,
    "file": "1985/landmarks/plaza-west-building.glb"
   },
   {
@@ -11198,6 +13146,94 @@
    "triangles": 4129,
    "bytes": 333664,
    "file": "1985/landmarks/pleasant-valley-church-of-christ.glb"
+  },
+  {
+   "id": "port-of-little-rock-crane",
+   "name": "Port of Little Rock, the crane on the public dock (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "in place by February 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.17732,
+   "lat": 34.71955,
+   "heading": 21.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 372,
+   "bytes": 22148,
+   "file": "1985/landmarks/port-of-little-rock-crane.glb"
+  },
+  {
+   "id": "port-of-little-rock-dock",
+   "name": "Port of Little Rock, the public dock (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "c.1968",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.17691,
+   "lat": 34.71947,
+   "heading": 21.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 792,
+   "bytes": 43472,
+   "file": "1985/landmarks/port-of-little-rock-dock.glb"
+  },
+  {
+   "id": "port-of-little-rock-warehouse",
+   "name": "Port of Little Rock, the transit warehouse at the river terminal (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "c.1968-1970",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.177,
+   "lat": 34.71926,
+   "heading": 21.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 600,
+   "bytes": 36720,
+   "file": "1985/landmarks/port-of-little-rock-warehouse.glb"
+  },
+  {
+   "id": "professional-services-building-1965",
+   "name": "Professional Services Building (1965), Wright Avenue",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1965",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28862,
+   "lat": 34.73245,
+   "heading": 272.1,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 378,
+   "bytes": 27072,
+   "file": "1985/landmarks/professional-services-building-1965.glb"
   },
   {
    "id": "professor-bowl-west",
@@ -11289,7 +13325,7 @@
   },
   {
    "id": "quapaw-quarter-nursing-center",
-   "name": "Quapaw Quarter Nursing Center, S Cumberland",
+   "name": "Quapaw Quarter Nursing Center, South Cumberland Street",
    "era": 1985,
    "stands_in": [
     1985
@@ -11303,10 +13339,10 @@
    "lat": 34.73371,
    "heading": 8.9,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 315,
-   "bytes": 25636,
+   "triangles": 487,
+   "bytes": 31152,
    "file": "1985/landmarks/quapaw-quarter-nursing-center.glb"
   },
   {
@@ -11325,15 +13361,15 @@
    "lat": 34.74016,
    "heading": 271.3,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 912,
-   "bytes": 67704,
+   "triangles": 1330,
+   "bytes": 77992,
    "file": "1985/landmarks/quapaw-towers.glb"
   },
   {
    "id": "red-carpet-inn",
-   "name": "Red Carpet Inn, Vance",
+   "name": "Little Rock Job Corps Center, Vance (built 1974 as the Red Carpet Inn)",
    "era": 1985,
    "stands_in": [
     1985
@@ -11347,10 +13383,10 @@
    "lat": 34.72884,
    "heading": 241.2,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 404,
-   "bytes": 31192,
+   "triangles": 31210,
+   "bytes": 1497048,
    "file": "1985/landmarks/red-carpet-inn.glb"
   },
   {
@@ -11420,8 +13456,30 @@
    "file": "1985/landmarks/romine-school.glb"
   },
   {
+   "id": "rose-building",
+   "name": "Rose Building, Main Street (c.1900)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "c.1900",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27064,
+   "lat": 34.74573,
+   "heading": 279.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12868,
+   "bytes": 575852,
+   "file": "1985/landmarks/rose-building.glb"
+  },
+  {
    "id": "salvation-army-markham",
-   "name": "Salvation Army, W Markham",
+   "name": "Salvation Army, West Markham",
    "era": 1985,
    "stands_in": [
     1985
@@ -11437,9 +13495,31 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 180,
-   "bytes": 15552,
+   "triangles": 158,
+   "bytes": 12396,
    "file": "1985/landmarks/salvation-army-markham.glb"
+  },
+  {
+   "id": "sam-peck-annex-1941",
+   "name": "Hotel Sam Peck, the 1941 annex (Edward Durell Stone), S Gaines",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1941",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27817,
+   "lat": 34.74469,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 474,
+   "bytes": 37588,
+   "file": "1985/landmarks/sam-peck-annex-1941.glb"
   },
   {
    "id": "school-3029-m2",
@@ -11596,6 +13676,28 @@
    "file": "1985/landmarks/south-city-church.glb"
   },
   {
+   "id": "southern-trust-building",
+   "name": "Pyramid Place, the former Southern Trust Building (George R. Mann, 1906-07), 2nd and Center",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1906-07",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2727,
+   "lat": 34.74719,
+   "heading": 8.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16078,
+   "bytes": 779480,
+   "file": "1985/landmarks/southern-trust-building.glb"
+  },
+  {
    "id": "southwestern-bell-headquarters",
    "name": "Southwestern Bell Telephone Headquarters",
    "era": 1985,
@@ -11685,24 +13787,24 @@
   },
   {
    "id": "statehouse-convention-center",
-   "name": "Statehouse Convention Center, the 1980 hall (as on 17 April 1985)",
+   "name": "Statehouse Convention Center, Markham at Main (the hall of 1980-82)",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1980",
+   "built": "1980-82",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.2708,
    "lat": 34.74875,
-   "heading": 180.0,
+   "heading": 189.2,
    "elev_m": null,
-   "plan_source": "osm",
-   "osm": true,
-   "triangles": 444,
-   "bytes": 35764,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 270,
+   "bytes": 21428,
    "file": "1985/landmarks/statehouse-convention-center.glb"
   },
   {
@@ -11765,11 +13867,33 @@
    "lat": 34.78652,
    "heading": 1.1,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 303,
-   "bytes": 24492,
+   "triangles": 162,
+   "bytes": 14448,
    "file": "1985/landmarks/temple-bnai-israel-1975.glb"
+  },
+  {
+   "id": "terminal-hotel",
+   "name": "Station House apartments (the former Terminal Hotel), Markham and Victory",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "c.1905-09",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28557,
+   "lat": 34.74994,
+   "heading": 278.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11442,
+   "bytes": 560396,
+   "file": "1985/landmarks/terminal-hotel.glb"
   },
   {
    "id": "terry-elementary",
@@ -11794,6 +13918,50 @@
    "file": "1985/landmarks/terry-elementary.glb"
   },
   {
+   "id": "tower-building-1985",
+   "name": "The Tower Building (1960), 4th and Center, after the 1982-83 renovation (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "c.1958-1960",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27291,
+   "lat": 34.7457,
+   "heading": 188.9,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 6290,
+   "bytes": 445252,
+   "file": "1985/landmarks/tower-building-1985.glb"
+  },
+  {
+   "id": "tuf-nut-garment-manufacturing-company",
+   "name": "Tuf Nut Garment Manufacturing Company building, South Rock Street (1922, enlarged 1946; Dailey's office furniture, with the 1966 office strip)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1922",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26749,
+   "lat": 34.74542,
+   "heading": 99.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11754,
+   "bytes": 583740,
+   "file": "1985/landmarks/tuf-nut-garment-manufacturing-company.glb"
+  },
+  {
    "id": "ua-cinema-150",
    "name": "UA Cinema 150, S University",
    "era": 1985,
@@ -11811,30 +13979,74 @@
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 117,
-   "bytes": 10956,
+   "triangles": 958,
+   "bytes": 58096,
    "file": "1985/landmarks/ua-cinema-150.glb"
   },
   {
-   "id": "ualr-donaghey-student-center",
-   "name": "UALR Donaghey Student Center",
+   "id": "ualr-administration-north",
+   "name": "UALR Administration North",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1970-1983",
+   "built": "1960-70",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.33858,
-   "lat": 34.72199,
-   "heading": 29.9,
+   "lon": -92.33985,
+   "lat": 34.72266,
+   "heading": 271.8,
    "elev_m": null,
-   "plan_source": "osm+city-outline",
-   "osm": true,
-   "triangles": 893,
-   "bytes": 67728,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 378,
+   "bytes": 29048,
+   "file": "1985/landmarks/ualr-administration-north.glb"
+  },
+  {
+   "id": "ualr-classroom-block-1960s",
+   "name": "UALR classroom block south of the old library",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1960-70",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34041,
+   "lat": 34.7212,
+   "heading": 271.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 362,
+   "bytes": 27984,
+   "file": "1985/landmarks/ualr-classroom-block-1960s.glb"
+  },
+  {
+   "id": "ualr-donaghey-student-center",
+   "name": "UALR Donaghey Student Center (the 1983 polygonal block)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1970-83",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33925,
+   "lat": 34.72235,
+   "heading": 270.0,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 545,
+   "bytes": 43920,
    "file": "1985/landmarks/ualr-donaghey-student-center.glb"
   },
   {
@@ -11844,41 +14056,41 @@
    "stands_in": [
     1985
    ],
-   "built": "1970-1983",
+   "built": "1977",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.33962,
-   "lat": 34.72486,
-   "heading": 90.8,
+   "lat": 34.72488,
+   "heading": 180.7,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 246,
-   "bytes": 20196,
+   "triangles": 688,
+   "bytes": 55140,
    "file": "1985/landmarks/ualr-fine-arts.glb"
   },
   {
    "id": "ualr-fribourgh-hall",
-   "name": "UALR Fribourgh Hall",
+   "name": "UALR Fribourgh Hall (Natural Sciences Building)",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1970-1983",
+   "built": "1975",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.34069,
-   "lat": 34.72363,
-   "heading": 181.4,
+   "lon": -92.34065,
+   "lat": 34.72365,
+   "heading": 181.3,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 244,
-   "bytes": 19876,
+   "triangles": 1132,
+   "bytes": 84908,
    "file": "1985/landmarks/ualr-fribourgh-hall.glb"
   },
   {
@@ -11894,35 +14106,277 @@
    "confidence": null,
    "style": null,
    "lon": -92.33973,
-   "lat": 34.72326,
-   "heading": 91.4,
+   "lat": 34.72323,
+   "heading": 1.5,
    "elev_m": null,
-   "plan_source": "osm+city-outline",
-   "osm": true,
-   "triangles": 215,
-   "bytes": 17772,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 1690,
+   "bytes": 124104,
    "file": "1985/landmarks/ualr-ottenheimer-library.glb"
   },
   {
-   "id": "uams-campus-1985",
-   "name": "UAMS: the additions of 1969-84 (as on 17 April 1985)",
+   "id": "ualr-performing-arts",
+   "name": "UALR performing arts building",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1969-1984",
+   "built": "1970-83",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33993,
+   "lat": 34.72099,
+   "heading": 1.6,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 106,
+   "bytes": 10180,
+   "file": "1985/landmarks/ualr-performing-arts.glb"
+  },
+  {
+   "id": "ualr-physics-building",
+   "name": "UALR Physics Building",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1967",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34038,
+   "lat": 34.72326,
+   "heading": 181.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 221,
+   "bytes": 18452,
+   "file": "1985/landmarks/ualr-physics-building.glb"
+  },
+  {
+   "id": "ualr-plant-building-a",
+   "name": "UALR plant building A (today Facilities)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34,
+   "lat": 34.71989,
+   "heading": 1.8,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 36,
+   "bytes": 4160,
+   "file": "1985/landmarks/ualr-plant-building-a.glb"
+  },
+  {
+   "id": "ualr-plant-shed-b",
+   "name": "UALR plant shed B",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33727,
+   "lat": 34.72008,
+   "heading": 350.4,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 14,
+   "bytes": 2312,
+   "file": "1985/landmarks/ualr-plant-shed-b.glb"
+  },
+  {
+   "id": "ualr-plant-sheds",
+   "name": "UALR plant sheds (L-shaped)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33818,
+   "lat": 34.72005,
+   "heading": 2.0,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 48,
+   "bytes": 4844,
+   "file": "1985/landmarks/ualr-plant-sheds.glb"
+  },
+  {
+   "id": "ualr-print-shop",
+   "name": "UALR print shop",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33792,
+   "lat": 34.71941,
+   "heading": 271.3,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 14,
+   "bytes": 2308,
+   "file": "1985/landmarks/ualr-print-shop.glb"
+  },
+  {
+   "id": "ualr-ross-hall",
+   "name": "UALR Ross Hall",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1970-83",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34148,
+   "lat": 34.72146,
+   "heading": 91.4,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 1531,
+   "bytes": 111720,
+   "file": "1985/landmarks/ualr-ross-hall.glb"
+  },
+  {
+   "id": "ualr-science-annex",
+   "name": "UALR small building north of the Science court",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1960-70",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.34131,
+   "lat": 34.72357,
+   "heading": 180.0,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 36,
+   "bytes": 4152,
+   "file": "1985/landmarks/ualr-science-annex.glb"
+  },
+  {
+   "id": "ualr-stabler-hall",
+   "name": "UALR Stabler Hall (the East Building, raised)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1966",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33952,
+   "lat": 34.72163,
+   "heading": 271.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 1576,
+   "bytes": 113188,
+   "file": "1985/landmarks/ualr-stabler-hall.glb"
+  },
+  {
+   "id": "ualr-tennis-courts",
+   "name": "UALR tennis courts",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1970-83",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33814,
+   "lat": 34.72103,
+   "heading": 181.1,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 82,
+   "bytes": 7244,
+   "file": "1985/landmarks/ualr-tennis-courts.glb"
+  },
+  {
+   "id": "ualr-university-theatre",
+   "name": "UALR University Theatre",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1960-70",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33951,
+   "lat": 34.72109,
+   "heading": 6.6,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 510,
+   "bytes": 42612,
+   "file": "1985/landmarks/ualr-university-theatre.glb"
+  },
+  {
+   "id": "uams-campus-1985",
+   "name": "UAMS Ambulatory Care Center, with its covered way to the hospital (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1979",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.3197,
    "lat": 34.74794,
-   "heading": 180.0,
+   "heading": 181.8,
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 224,
-   "bytes": 18160,
+   "triangles": 310,
+   "bytes": 22152,
    "file": "1985/landmarks/uams-campus-1985.glb"
   },
   {
@@ -11941,11 +14395,77 @@
    "lat": 34.74988,
    "heading": 271.8,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 1441,
-   "bytes": 105324,
+   "triangles": 618,
+   "bytes": 45992,
    "file": "1985/landmarks/uams-education-ii.glb"
+  },
+  {
+   "id": "uams-hospital-south-addition",
+   "name": "University Hospital: the south addition of the 1970s (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by Feb 1983",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.31999,
+   "lat": 34.74862,
+   "heading": 180.0,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 62,
+   "bytes": 7344,
+   "file": "1985/landmarks/uams-hospital-south-addition.glb"
+  },
+  {
+   "id": "uams-parking-deck-1982",
+   "name": "UAMS parking deck of 1982 (800 cars)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1982",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.31973,
+   "lat": 34.75031,
+   "heading": 1.8,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 178,
+   "bytes": 14248,
+   "file": "1985/landmarks/uams-parking-deck-1982.glb"
+  },
+  {
+   "id": "uams-south-building-1960s",
+   "name": "UAMS: the low building south of the hospital, 1960s (as on 17 April 1985)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1970",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.32023,
+   "lat": 34.74809,
+   "heading": 181.8,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 138,
+   "bytes": 12108,
+   "file": "1985/landmarks/uams-south-building-1960s.glb"
   },
   {
    "id": "union-national-bank-building",
@@ -11963,10 +14483,10 @@
    "lat": 34.74459,
    "heading": 189.0,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 994,
-   "bytes": 71612,
+   "triangles": 1360,
+   "bytes": 81256,
    "file": "1985/landmarks/union-national-bank-building.glb"
   },
   {
@@ -11987,8 +14507,8 @@
    "elev_m": null,
    "plan_source": "city-outline",
    "osm": false,
-   "triangles": 176,
-   "bytes": 14160,
+   "triangles": 508,
+   "bytes": 31140,
    "file": "1985/landmarks/union-national-bank-parking-deck.glb"
   },
   {
@@ -12015,24 +14535,24 @@
   },
   {
    "id": "university-plaza-ualr",
-   "name": "University Plaza shopping center (later UALR), S University",
+   "name": "University Plaza shopping center, South University Avenue",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1961-1970",
+   "built": "by 1970",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
    "lon": -92.3402,
    "lat": 34.71919,
-   "heading": 270.8,
+   "heading": 180.8,
    "elev_m": null,
-   "plan_source": "city-outline",
-   "osm": false,
-   "triangles": 367,
-   "bytes": 30756,
+   "plan_source": "aerial-1983",
+   "osm": true,
+   "triangles": 1076,
+   "bytes": 66112,
    "file": "1985/landmarks/university-plaza-ualr.glb"
   },
   {
@@ -12042,7 +14562,7 @@
    "stands_in": [
     1985
    ],
-   "built": "1967",
+   "built": "1967 by the listings",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -12051,10 +14571,10 @@
    "lat": 34.74224,
    "heading": 271.8,
    "elev_m": null,
-   "plan_source": "osm",
-   "osm": true,
-   "triangles": 946,
-   "bytes": 69028,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 838,
+   "bytes": 53624,
    "file": "1985/landmarks/university-tower.glb"
   },
   {
@@ -12146,6 +14666,28 @@
    "file": "1985/landmarks/western-hills-elementary.glb"
   },
   {
+   "id": "worthen-bank-1928",
+   "name": "The Worthen Bank Building (George R. Mann, 1928), Main at 4th",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1928",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27057,
+   "lat": 34.74496,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 1535,
+   "bytes": 102404,
+   "file": "1985/landmarks/worthen-bank-1928.glb"
+  },
+  {
    "id": "worthen-bank-building",
    "name": "Worthen Bank Building",
    "era": 1985,
@@ -12157,15 +14699,59 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.2731,
-   "lat": 34.74474,
-   "heading": 189.1,
+   "lon": -92.27309,
+   "lat": 34.74473,
+   "heading": 189.4,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": null,
    "osm": false,
-   "triangles": 2172,
-   "bytes": 155000,
+   "triangles": 15980,
+   "bytes": 738268,
    "file": "1985/landmarks/worthen-bank-building.glb"
+  },
+  {
+   "id": "zoo-cat-house",
+   "name": "Little Rock Zoo: Big Cat House",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1934",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33295,
+   "lat": 34.74627,
+   "heading": 107.5,
+   "elev_m": null,
+   "plan_source": "usgs-quad-1961",
+   "osm": false,
+   "triangles": 10830,
+   "bytes": 575972,
+   "file": "1985/landmarks/zoo-cat-house.glb"
+  },
+  {
+   "id": "zoo-monkey-house",
+   "name": "Little Rock Zoo: Reptile House and Tropical Bird House (the Monkey House of 1936)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1936",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33149,
+   "lat": 34.74621,
+   "heading": 169.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10623,
+   "bytes": 556880,
+   "file": "1985/landmarks/zoo-monkey-house.glb"
   },
   {
    "id": "baring-cross-bridge-1985",
