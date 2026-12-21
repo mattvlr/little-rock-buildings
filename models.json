@@ -1,5 +1,5 @@
 {
- "count": 685,
+ "count": 688,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -1993,10 +1993,7 @@
    "name": "Curran Hall (1842-43), E Capitol",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "1842-43",
    "kind": "landmark",
@@ -2009,8 +2006,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 932,
-   "bytes": 64672,
+   "triangles": 12176,
+   "bytes": 625308,
    "file": "1913/landmarks/curran-hall.glb"
   },
   {
@@ -2922,7 +2919,7 @@
    "lat": null,
    "heading": null,
    "elev_m": null,
-   "plan_source": null,
+   "plan_source": "sanborn",
    "osm": false,
    "triangles": 11031,
    "bytes": 455396,
@@ -3418,7 +3415,7 @@
    "lat": 34.74312,
    "heading": 8.8,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "sanborn",
    "osm": false,
    "triangles": 15173,
    "bytes": 669000,
@@ -4058,14 +4055,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27325,
+   "lon": -92.27326,
    "lat": 34.7469,
    "heading": 99.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3208,
-   "bytes": 252592,
+   "triangles": 51864,
+   "bytes": 2270880,
    "file": "1939/landmarks/professional-building-1939.glb"
   },
   {
@@ -5669,7 +5666,7 @@
    "lat": 34.72508,
    "heading": 128.1,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 18434,
    "bytes": 668760,
@@ -7241,6 +7238,29 @@
    "triangles": 1096,
    "bytes": 69380,
    "file": "1961/landmarks/country-club-clubhouse-1961.glb"
+  },
+  {
+   "id": "curran-hall",
+   "name": "Curran Hall (1842-43), E Capitol",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1842-43",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26458,
+   "lat": 34.74287,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12748,
+   "bytes": 654592,
+   "file": "1961/landmarks/curran-hall.glb"
   },
   {
    "id": "daisy-bates-house",
@@ -9186,7 +9206,7 @@
    "lat": null,
    "heading": null,
    "elev_m": null,
-   "plan_source": null,
+   "plan_source": "sanborn",
    "osm": false,
    "triangles": 11385,
    "bytes": 471156,
@@ -9361,26 +9381,25 @@
   },
   {
    "id": "ray-winder-field",
-   "name": "Ray Winder Field (Travelers Field, 1932), Fair Park",
+   "name": "Travelers Field (Ray Winder Field from 1966), Fair Park",
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1931-32",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.3275,
-   "lat": 34.74528,
-   "heading": 180.0,
+   "lon": -92.32811,
+   "lat": 34.74568,
+   "heading": 288.5,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 966,
-   "bytes": 60468,
+   "triangles": 86893,
+   "bytes": 4642848,
    "file": "1961/landmarks/ray-winder-field.glb"
   },
   {
@@ -10003,7 +10022,7 @@
    "lat": 34.74312,
    "heading": 8.8,
    "elev_m": null,
-   "plan_source": "aerial",
+   "plan_source": "sanborn",
    "osm": false,
    "triangles": 15173,
    "bytes": 669000,
@@ -10145,8 +10164,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2968,
-   "bytes": 233460,
+   "triangles": 55668,
+   "bytes": 2463892,
    "file": "1961/landmarks/union-life-building.glb"
   },
   {
@@ -11295,7 +11314,7 @@
    "lat": 34.72508,
    "heading": 128.1,
    "elev_m": null,
-   "plan_source": "aerial-1983",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 20502,
    "bytes": 771612,
@@ -11740,6 +11759,28 @@
    "triangles": 698,
    "bytes": 45052,
    "file": "1985/landmarks/cumberland-towers.glb"
+  },
+  {
+   "id": "curran-hall",
+   "name": "Curran Hall (1842-43), E Capitol",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1842-43",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26458,
+   "lat": 34.74287,
+   "heading": 8.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14918,
+   "bytes": 757560,
+   "file": "1985/landmarks/curran-hall.glb"
   },
   {
    "id": "democrat-printing-and-lithographing-company-building",
@@ -13962,6 +14003,28 @@
    "triangles": 1330,
    "bytes": 77992,
    "file": "1985/landmarks/quapaw-towers.glb"
+  },
+  {
+   "id": "ray-winder-field",
+   "name": "Ray Winder Field (Travelers Field, 1932), Fair Park",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1931-32",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.32811,
+   "lat": 34.74568,
+   "heading": 288.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 86617,
+   "bytes": 4627944,
+   "file": "1985/landmarks/ray-winder-field.glb"
   },
   {
    "id": "red-carpet-inn",

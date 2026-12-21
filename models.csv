@@ -88,7 +88,7 @@ clendenin-school-1913,"Clendenin Public School (Argenta), 13th and Maple",1913,1
 concordia-hall,"Concordia Hall, East Markham Street",1913,1913,1882,landmark,modeled,,,-92.26628,34.74726,8.2,,sanborn,,9533,476856,1913/landmarks/concordia-hall.glb
 cook-building-1913,"The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",1913,1913,1891,landmark,modeled,,,-92.26793,34.75790,91.8,,sanborn,,11717,569504,1913/landmarks/cook-building-1913.glb
 country-club-clubhouse-1913,Country Club of Little Rock: the clubhouse,1913,1913,by 1913,landmark,modeled,,,-92.32160,34.77170,180,,,,677,50288,1913/landmarks/country-club-clubhouse-1913.glb
-curran-hall,"Curran Hall (1842-43), E Capitol",1913,1913;1939;1961;1985,1842-43,landmark,modeled,,,-92.26458,34.74287,8.8,,sanborn,,932,64672,1913/landmarks/curran-hall.glb
+curran-hall,"Curran Hall (1842-43), E Capitol",1913,1913,1842-43,landmark,modeled,,,-92.26458,34.74287,8.8,,sanborn,,12176,625308,1913/landmarks/curran-hall.glb
 donaghey-building,"The Geo. W. Donaghey Building (1911), Main at E 7th, north-east corner",1913,1913;1939;1961,1911,landmark,modeled,,,-92.27108,34.74235,279.4,,sanborn,,11703,587164,1913/landmarks/donaghey-building.glb
 east-end-school-1913,"East End Public School, 7th and Reichardt",1913,1913,by 1913,landmark,kit,low,,-92.24835,34.74123,0.1,,sanborn,,1944,134260,1913/landmarks/east-end-school-1913.glb
 elks-club,"B.P.O.E. Elks Club (Lodge No. 29), Fourth and Scott",1913,1913,1911,landmark,modeled,,,-92.26943,34.74476,279.6,,sanborn,,11586,540616,1913/landmarks/elks-club.glb
@@ -129,7 +129,7 @@ peoples-building-loan-building,"Gans Building (Peoples Building & Loan Building)
 pfeifer-brothers-department-store,"Pfeifer Bros. Dept. Store, Main at W 6th, north-west corner",1913,1913,1899,landmark,modeled,,,-92.27161,34.74341,99.1,,sanborn,,16332,767032,1913/landmarks/pfeifer-brothers-department-store.glb
 philander-smith-college-2,"Philander Smith College: Budlong Hall (Old Main), as in 1913",1913,1913,1883,landmark,modeled,,,-92.28205,34.73988,99.3,,sanborn,,12118,578568,1913/landmarks/philander-smith-college-2.glb
 philander-smith-epworth-hall-1913,"Philander Smith College, Epworth Hall (1883), 11th and Izard",1913,1913,1883,landmark,modeled,,,-92.28111,34.74079,279.3,,sanborn,,1682,104624,1913/landmarks/philander-smith-epworth-hall-1913.glb
-pike-fletcher-terry-house,"Pike-Fletcher-Terry House (1840), E 7th",1913,1913,1840,landmark,modeled,,,,,,,,,11031,455396,1913/landmarks/pike-fletcher-terry-house.glb
+pike-fletcher-terry-house,"Pike-Fletcher-Terry House (1840), E 7th",1913,1913,1840,landmark,modeled,,,,,,,sanborn,,11031,455396,1913/landmarks/pike-fletcher-terry-house.glb
 primary-school-1913,"Primary School beside the H. W. Gibbs School, 17th and Ringo",1913,1913,by 1913,landmark,modeled,,,-92.28642,34.73289,279.4,,sanborn,,626,45112,1913/landmarks/primary-school-1913.glb
 public-library-1913,"Little Rock Public Library (the Carnegie library), Seventh and Louisiana Streets",1913,1913,1910,landmark,modeled,,,-92.27303,34.74209,99.6,,sanborn,,12717,546788,1913/landmarks/public-library-1913.glb
 pulaski-courthouse-1889,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",1913,1913;1939;1961;1985,1887-89,landmark,modeled,,,-92.27439,34.74788,188.8,,sanborn,,6661,451848,1913/landmarks/pulaski-courthouse-1889.glb
@@ -151,7 +151,7 @@ temple-bnai-israel-1913,"Temple B'nai Israel, Capitol Avenue and Broadway",1913,
 terminal-hotel,"The Terminal Hotel, Markham and Victory",1913,1913,c.1905-09,landmark,modeled,,,-92.28557,34.74994,278,,sanborn,,11732,577812,1913/landmarks/terminal-hotel.glb
 terry-house,"William L. Terry House (early 1880s), Scott",1913,1913;1939;1961;1985,early 1880s,landmark,modeled,,,,,,,sanborn,,1091,72744,1913/landmarks/terry-house.glb
 the-park-theatre-1913,"The Park Theatre (the Palace Theatre from its opening on 1 June 1914), Capitol Avenue at Spring Street",1913,1913;1939,1913-14,landmark,modeled,,,-92.27442,34.74492,189.5,,sanborn,,11486,517660,1913/landmarks/the-park-theatre-1913.glb
-trapnall-hall,"Trapnall Hall (1843), E Capitol",1913,1913,1843,landmark,modeled,,,-92.26643,34.74312,8.8,,aerial,,15173,669000,1913/landmarks/trapnall-hall.glb
+trapnall-hall,"Trapnall Hall (1843), E Capitol",1913,1913,1843,landmark,modeled,,,-92.26643,34.74312,8.8,,sanborn,,15173,669000,1913/landmarks/trapnall-hall.glb
 trinity-cathedral,"Trinity Episcopal Cathedral (1884-92), 17th and Spring",1913,1913;1939;1961;1985,1884-92,landmark,modeled,,,-92.27670,34.73315,278.8,,sanborn,,17455,770812,1913/landmarks/trinity-cathedral.glb
 twin-city-bank-1913,"The Twin City Bank, 2nd and Main, Argenta (1913 state)",1913,1913,by 1913,landmark,kit,low,,-92.26813,34.75522,90,,sanborn,,336,30260,1913/landmarks/twin-city-bank-1913.glb
 ua-medical-department-1913,"University of Arkansas, Medical Department, 2nd and Sherman",1913,1913,by 1890,landmark,modeled,low,,-92.26428,34.74639,189.2,,sanborn,,624,43524,1913/landmarks/ua-medical-department-1913.glb
@@ -180,7 +180,7 @@ mcdonald-wait-newton-house,"McDonald-Wait-Newton House (1869), Cantrell Road",19
 morris-hall-1939,"Morris Hall, St. John's Seminary (the former Little Rock College), Pulaski Heights (1916)",1939,1939,1916,landmark,modeled,,,-92.33328,34.77568,181.8,,sanborn,,11563,532888,1939/landmarks/morris-hall-1939.glb
 north-little-rock-post-office,"The North Little Rock Post Office (1931-32), Main at E 5th, south-east corner",1939,1939,1931-32,landmark,modeled,,,-92.26734,34.75780,272.6,,sanborn,,11454,485880,1939/landmarks/north-little-rock-post-office.glb
 pfeifer-brothers-department-store,"Pfeifer Bros. Dept. Store, Main at W 6th, with its marble Sixth Street storefront",1939,1939,1899,landmark,modeled,,,-92.27161,34.74341,99.1,,sanborn,,16332,769516,1939/landmarks/pfeifer-brothers-department-store.glb
-professional-building-1939,"Professional Building (A.O.U.W. Building; later the Union Life Building), Center Street (1911-17), as in 1939",1939,1939,1911-1917,landmark,modeled,,,-92.27325,34.74690,99,,sanborn,,3208,252592,1939/landmarks/professional-building-1939.glb
+professional-building-1939,"Professional Building (A.O.U.W. Building; later the Union Life Building), Center Street (1911-17), as in 1939",1939,1939,1911-1917,landmark,modeled,,,-92.27326,34.74690,99,,sanborn,,51864,2270880,1939/landmarks/professional-building-1939.glb
 rose-building,"Rose Building, Main Street (c.1900)",1939,1939,c.1900,landmark,modeled,,,-92.27064,34.74573,279.3,,sanborn,,12868,575852,1939/landmarks/rose-building.glb
 taylor-building,"Taylor Building, Main Street (c.1900)",1939,1939,c.1900,landmark,modeled,,,-92.27111,34.74593,99.1,,sanborn,,11653,586644,1939/landmarks/taylor-building.glb
 tent-awning-building,"Little Rock Tent & Awning Company building (the Tuf Nut garment factory), East Third Street at Commerce, the 1927 two-story block before the 1940 wing",1939,1939,1927,landmark,modeled,,,-92.26630,34.74525,9.2,,sanborn,,5051,265108,1939/landmarks/tent-awning-building.glb
@@ -250,7 +250,7 @@ boyle-park-pavilion-2,"Boyle Park, CCC stone pavilion (1935-37)",1961,1939;1961;
 boyle-park-pavilion-3,"Boyle Park, CCC stone pavilion (1935-37)",1961,1939;1961;1985,1935-37,landmark,modeled,low,,-92.35662,34.72590,250,,aerial,,458,30760,1961/landmarks/boyle-park-pavilion-3.glb
 boyle-park-spring-house,"Boyle Park, CCC spring house (1935-37)",1961,1939;1961;1985,1935-37,landmark,modeled,low,,-92.35683,34.72479,270,,,,408,27924,1961/landmarks/boyle-park-spring-house.glb
 bracy-manning-house,"Bracy-Manning House (c.1898), E 6th",1961,1939;1961;1985,c.1898,landmark,modeled,,,,,,,sanborn,,23770,1125340,1961/landmarks/bracy-manning-house.glb
-broadmoor-shopping-center,"Broadmoor Shopping Center, S University Avenue (grocery under a barrel vault)",1961,1961,1956,landmark,modeled,,,-92.34324,34.72508,128.1,,aerial,,18434,668760,1961/landmarks/broadmoor-shopping-center.glb
+broadmoor-shopping-center,"Broadmoor Shopping Center, S University Avenue (grocery under a barrel vault)",1961,1961,1956,landmark,modeled,,,-92.34324,34.72508,128.1,,aerial-1960,,18434,668760,1961/landmarks/broadmoor-shopping-center.glb
 bush,"The J. E. Bush School (1891), 21st and Barber",1961,1961,1891,landmark,modeled,,,-92.26248,34.72792,2,,sanborn,,9061,589712,1961/landmarks/bush.glb
 capitol-hill-school-1961,"Capitol Hill School, 11th and Wolfe, as refaced",1961,1961,by 1892,landmark,modeled,,,-92.29322,34.74080,182.3,,sanborn,,700,49228,1961/landmarks/capitol-hill-school-1961.glb
 catholic-high-school-1961,"Catholic High School for Boys, Lee Avenue (1960-61)",1961,1961;1985,1960-61,landmark,kit,low,,-92.34382,34.75671,0,,aerial-1960,,592,43204,1961/landmarks/catholic-high-school-1961.glb
@@ -318,6 +318,7 @@ commercial-national-bank-1961,"The Bankers Trust Company Building (1914; the Com
 concordia-hall,"Concordia Hall, East Markham Street",1961,1939;1961;1985,1882,landmark,modeled,,,-92.26628,34.74726,8.2,,sanborn,,11249,561708,1961/landmarks/concordia-hall.glb
 cook-building-1961,"The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",1961,1961;1985,1891,landmark,modeled,,,-92.26793,34.75790,91.8,,sanborn,,10838,543584,1961/landmarks/cook-building-1961.glb
 country-club-clubhouse-1961,"Country Club of Little Rock, the clubhouse as in 1961",1961,1961,by 1960,landmark,modeled,low,,-92.32190,34.77260,270,,aerial-1960,,1096,69380,1961/landmarks/country-club-clubhouse-1961.glb
+curran-hall,"Curran Hall (1842-43), E Capitol",1961,1939;1961,1842-43,landmark,modeled,,,-92.26458,34.74287,8.8,,sanborn,,12748,654592,1961/landmarks/curran-hall.glb
 daisy-bates-house,"Daisy and L. C. Bates House (1955), W 28th",1961,1961;1985,1955,landmark,modeled,,,,,,,aerial-1960,,208,19500,1961/landmarks/daisy-bates-house.glb
 democrat-printing-and-lithographing-company-building,"Democrat Printing and Lithographing Company Building (1924), East Second Street at Scott",1961,1939;1961,1924,landmark,modeled,,,-92.26956,34.74726,189.3,,sanborn,,11189,549780,1961/landmarks/democrat-printing-and-lithographing-company-building.glb
 donaghey-building-2,"The Donaghey Building (Hunter McDonnell, 1926), Main at E 7th, south-east corner",1961,1939;1961;1985,1925-26,landmark,modeled,,,-92.27117,34.74191,276.4,,sanborn,,7684,502652,1961/landmarks/donaghey-building-2.glb
@@ -401,7 +402,7 @@ peoples-building-loan-building,"Bathurst Building (Peoples Building & Loan Build
 pfeifer-brothers-department-store,"Pfeifer's of Arkansas (Pfeifer Brothers Department Store), Main at W 6th, with its granite-panel false front",1961,1961,1899,landmark,modeled,,,-92.27161,34.74341,99.1,,sanborn,,14004,751820,1961/landmarks/pfeifer-brothers-department-store.glb
 philander-smith-college-2,"Philander Smith College: Budlong Hall (Old Main), as in 1939 and 1961",1961,1939;1961,1883,landmark,modeled,,,-92.28205,34.73988,99.3,,sanborn,,10921,523100,1961/landmarks/philander-smith-college-2.glb
 philander-smith-mens-dormitory-1961,"Philander Smith College, Senior Men's Dormitory, 11th and Chester",1961,1961,by 1950,landmark,modeled,,,-92.28193,34.74075,188.8,,sanborn,,642,45560,1961/landmarks/philander-smith-mens-dormitory-1961.glb
-pike-fletcher-terry-house,"Pike-Fletcher-Terry House (1840), E 7th",1961,1939;1961;1985,1840,landmark,modeled,,,,,,,,,11385,471156,1961/landmarks/pike-fletcher-terry-house.glb
+pike-fletcher-terry-house,"Pike-Fletcher-Terry House (1840), E 7th",1961,1939;1961;1985,1840,landmark,modeled,,,,,,,sanborn,,11385,471156,1961/landmarks/pike-fletcher-terry-house.glb
 private-school-scott-street-1961,"Private school, 25th and Scott (a converted house)",1961,1939;1961;1985,by 1913 as a dwelling,landmark,modeled,low,,-92.26999,34.73952,189.3,,sanborn,,740,51600,1961/landmarks/private-school-scott-street-1961.glb
 public-library,"Little Rock Public Library, Seventh and Louisiana Streets (the Carnegie library of 1910)",1961,1939;1961,1910,landmark,modeled,,,-92.27303,34.74209,99.6,,sanborn,,12659,552200,1961/landmarks/public-library.glb
 pulaski-courthouse-1914,"Pulaski County Courthouse, the 1913-14 building (George R. Mann), as on 19 April 1961",1961,1939;1961;1985,1913-14,landmark,modeled,,,-92.27434,34.74830,8.8,,sanborn,,7508,456308,1961/landmarks/pulaski-courthouse-1914.glb
@@ -409,7 +410,7 @@ pulaski-heights-masonic-lodge-673,"Pulaski Heights Masonic Lodge No. 673, F. & A
 pulaski-heights-school-1961,Pulaski Heights School (1926) with its 1936 auditorium,1961,1939;1961;1985,1926,landmark,modeled,,,-92.31584,34.75411,92,,sanborn,,3503,212192,1961/landmarks/pulaski-heights-school-1961.glb
 quigley-stadium,Quigley Stadium,1961,1939;1961;1985,1936-37,landmark,modeled,,,-92.30174,34.73689,0,,aerial-1960,,3622,269148,1961/landmarks/quigley-stadium.glb
 ragland-house,"Ragland House (1891-92), Center",1961,1939;1961;1985,1891-92,landmark,modeled,,,-92.27554,34.73315,278.8,,sanborn,,1626,123652,1961/landmarks/ragland-house.glb
-ray-winder-field,"Ray Winder Field (Travelers Field, 1932), Fair Park",1961,1939;1961;1985,1931-32,landmark,modeled,,,-92.32750,34.74528,180,,aerial,,966,60468,1961/landmarks/ray-winder-field.glb
+ray-winder-field,"Travelers Field (Ray Winder Field from 1966), Fair Park",1961,1939;1961,1931-32,landmark,modeled,,,-92.32811,34.74568,288.5,,sanborn,,86893,4642848,1961/landmarks/ray-winder-field.glb
 rightsell-school-1961,Rightsell Public School in 1961,1961,1939;1961;1985,1880,landmark,modeled,,,-92.28399,34.73056,181.7,,sanborn,,1250,80056,1961/landmarks/rightsell-school-1961.glb
 robert-e-lee-school-1961,Robert E. Lee School with its 1930 auditorium,1961,1939;1961;1985,1906,landmark,modeled,,,-92.31624,34.74006,2.9,,sanborn,,1556,98324,1961/landmarks/robert-e-lee-school-1961.glb
 robinson-auditorium,"Joseph Taylor Robinson Memorial Auditorium (1939-40), W Markham",1961,1939;1961;1985,1939-40,landmark,modeled,,,-92.27448,34.74915,188.8,,sanborn,,1086,85772,1961/landmarks/robinson-auditorium.glb
@@ -436,13 +437,13 @@ terminal-warehouse,"Terminal Warehouse, East Markham Street (1926)",1961,1961;19
 territorial-restoration-houses,"Arkansas Territorial Restoration: the Noland, Conway and Woodruff houses and the print shop (as restored 1939-41)",1961,1939;1961;1985,c.1820s-40s houses,landmark,modeled,,,-92.26826,34.74634,98.8,,sanborn,,1519,89780,1961/landmarks/territorial-restoration-houses.glb
 the-park-theatre,"The Capitol Theatre (the Pulaski Theatre of 1931 to 1954; the Palace of 1914), Capitol Avenue at Spring Street",1961,1961,1914,landmark,modeled,,,-92.27442,34.74492,189.5,,sanborn,,11946,542484,1961/landmarks/the-park-theatre.glb
 tower-building,"The Tower Building (1960), 4th and Center, as finished in 1961",1961,1961,c.1958-1960,landmark,modeled,,,-92.27287,34.74587,191.3,,aerial-1960,,13635,737000,1961/landmarks/tower-building.glb
-trapnall-hall,"Trapnall Hall (1843), E Capitol",1961,1939;1961;1985,1843,landmark,modeled,,,-92.26643,34.74312,8.8,,aerial,,15173,669000,1961/landmarks/trapnall-hall.glb
+trapnall-hall,"Trapnall Hall (1843), E Capitol",1961,1939;1961;1985,1843,landmark,modeled,,,-92.26643,34.74312,8.8,,sanborn,,15173,669000,1961/landmarks/trapnall-hall.glb
 trinity-hospital-1961,"Trinity Hospital (Maximilian F. Mayer, 1924), S Main at 20th",1961,1939;1961;1985,1924,landmark,modeled,,,-92.27407,34.72943,2.4,,sanborn,,8832,694644,1961/landmarks/trinity-hospital-1961.glb
 tuf-nut-garment-manufacturing-company,"Tuf Nut Garment Manufacturing Company building, South Rock Street (1922, enlarged 1946)",1961,1961,1922,landmark,modeled,,,-92.26749,34.74542,99.3,,sanborn,,11482,568528,1961/landmarks/tuf-nut-garment-manufacturing-company.glb
 twin-city-bank-1961,"The Twin City Bank, 2nd and Main, North Little Rock (1961 state)",1961,1939;1961;1985,by 1913,landmark,modeled,low,,-92.26810,34.75525,90,,sanborn,,638,47012,1961/landmarks/twin-city-bank-1961.glb
 u-m-rose-school-1961,"U. M. Rose School (1915), 12th and Wolfe",1961,1939;1961;1985,1915,landmark,modeled,,,-92.28156,34.73794,9.2,,sanborn,,3477,213552,1961/landmarks/u-m-rose-school-1961.glb
 uams,"University of Arkansas Medical Center (hospital 1955-56, educational wing 1957, Barton 1960), as on 19 April 1961",1961,1961;1985,1951-1960,landmark,modeled,,,-92.31999,34.74853,180,,aerial-1960,,6252,349744,1961/landmarks/uams.glb
-union-life-building,"Union Life Building (A.O.U.W. Building), Center Street (1911-17)",1961,1961;1985,1911-1917,landmark,modeled,,,-92.27326,34.74690,99,,sanborn,,2968,233460,1961/landmarks/union-life-building.glb
+union-life-building,"Union Life Building (A.O.U.W. Building), Center Street (1911-17)",1961,1961;1985,1911-1917,landmark,modeled,,,-92.27326,34.74690,99,,sanborn,,55668,2463892,1961/landmarks/union-life-building.glb
 union-national-bank-1929,"The Union Trust Company Building (1929; Union National Bank), 4th and Louisiana",1961,1939;1961,1929,landmark,modeled,,,-92.27185,34.74557,188.8,,sanborn,,1296,91348,1961/landmarks/union-national-bank-1929.glb
 union-station-1921,"Union Station (Missouri Pacific, 1921), as on 19 April 1961",1961,1939;1961;1985,1921,landmark,modeled,,,-92.28702,34.75035,159.5,,aerial-1960,,7487,495860,1961/landmarks/union-station-1921.glb
 united-states-court-house-and-post-office,"The United States Court House and Post Office (1881, enlarged 1897 and 1908), 2nd and Spring, north-east corner",1961,1939;1961;1985,1876-81,landmark,modeled,,,-92.27346,34.74765,185.7,,sanborn,,16063,756260,1961/landmarks/united-states-court-house-and-post-office.glb
@@ -493,7 +494,7 @@ baseline-elementary,Baseline Elementary (rebuilt),1985,1985,1970-Feb 1983,landma
 bethel-ame-1970,"Bethel A.M.E. Church (1970), W 16th",1985,1985,1970,landmark,modeled,,,-92.28224,34.73427,272.5,,city-outline,,3123,254428,1985/landmarks/bethel-ame-1970.glb
 black-eyed-pea-rebsamen,"The Black-eyed Pea, Rebsamen Park Road (as on 17 April 1985)",1985,1985,a building converted in 1980,landmark,modeled,,,-92.31031,34.76211,90,,aerial-1983,,98,9696,1985/landmarks/black-eyed-pea-rebsamen.glb
 brady-elementary,"Brady Elementary (part 1960, more 1970)",1985,1985,before 1961,landmark,modeled,,,-92.36313,34.75236,1.4,,city-outline,,2094,170120,1985/landmarks/brady-elementary.glb
-broadmoor-shopping-center,"Broadmoor Shopping Center, S University Avenue (with the north-east wing)",1985,1985,1956,landmark,modeled,,,-92.34324,34.72508,128.1,,aerial-1983,,20502,771612,1985/landmarks/broadmoor-shopping-center.glb
+broadmoor-shopping-center,"Broadmoor Shopping Center, S University Avenue (with the north-east wing)",1985,1985,1956,landmark,modeled,,,-92.34324,34.72508,128.1,,aerial-1960,,20502,771612,1985/landmarks/broadmoor-shopping-center.glb
 burns-park-tennis-center-nlr,"Indoor tennis hall, Burns Park, North Little Rock",1985,1985,1970-Feb 1983,landmark,modeled,,,-92.30384,34.80245,188.1,,aerial-1983,,94,11212,1985/landmarks/burns-park-tennis-center-nlr.glb
 cajuns-wharf,"Cajun's Wharf and the riverside warehouses, Cantrell Road (as on 17 April 1985)",1985,1985,warehouses after 1970,landmark,modeled,,,-92.29555,34.75729,212,,aerial-1983,,338,26452,1985/landmarks/cajuns-wharf.glb
 camelot-hotel,Camelot Hotel,1985,1985,1972,landmark,modeled,,,-92.27383,34.74937,9.2,,aerial-1983,,938,58344,1985/landmarks/camelot-hotel.glb
@@ -514,6 +515,7 @@ continental-trailways-terminal,"Continental Trailways Bus Terminal (Continental 
 country-club-clubhouse-1985,"Country Club of Little Rock, the clubhouse of about 1968 (as on 17 April 1985)",1985,1985,about 1968,landmark,modeled,,,-92.32185,34.77257,180,,city-outline,,1753,128612,1985/landmarks/country-club-clubhouse-1985.glb
 crestwood-elementary-nlr,Crestwood Elementary NLR,1985,1985,by Feb 1983,landmark,modeled,,,-92.24421,34.80380,157.1,,city-outline,,3556,280684,1985/landmarks/crestwood-elementary-nlr.glb
 cumberland-towers,Cumberland Towers,1985,1985,1974,landmark,modeled,,,-92.26887,34.74024,9.6,,,,698,45052,1985/landmarks/cumberland-towers.glb
+curran-hall,"Curran Hall (1842-43), E Capitol",1985,1985,1842-43,landmark,modeled,,,-92.26458,34.74287,8.8,,sanborn,,14918,757560,1985/landmarks/curran-hall.glb
 democrat-printing-and-lithographing-company-building,"Democrat Printing and Lithographing Company Building (1924), East Second Street at Scott",1985,1985,1924,landmark,modeled,,,-92.26956,34.74726,189.3,,sanborn,,11098,546908,1985/landmarks/democrat-printing-and-lithographing-company-building.glb
 doctors-building,"The Doctors Building, S. University Ave.",1985,1985,1962,landmark,modeled,,,-92.34282,34.74761,272.2,,aerial-1983,,192,14256,1985/landmarks/doctors-building.glb
 donaghey-building,"The Donaghey-Waldon Building (the Donaghey Building of 1911, refaced 1978), Main at E 7th, north-east corner",1985,1985,1911,landmark,modeled,,,-92.27108,34.74235,279.4,,sanborn,,11328,550224,1985/landmarks/donaghey-building.glb
@@ -615,6 +617,7 @@ pulaski-academy,Pulaski Academy,1985,1985,1970-Feb 1983,landmark,modeled,,,-92.4
 pulaski-tech-building-a-nlr,Pulaski Tech Building A NLR,1985,1985,1970-Feb 1983,landmark,modeled,,,-92.30064,34.78308,38.1,,city-outline,,3180,256344,1985/landmarks/pulaski-tech-building-a-nlr.glb
 quapaw-quarter-nursing-center,"Quapaw Quarter Nursing Center, South Cumberland Street",1985,1985,1975,landmark,modeled,,,-92.27127,34.73371,8.9,,aerial-1983,,487,31152,1985/landmarks/quapaw-quarter-nursing-center.glb
 quapaw-towers,Quapaw Towers,1985,1985,1967,landmark,modeled,,,-92.26397,34.74016,271.3,,,,1330,77992,1985/landmarks/quapaw-towers.glb
+ray-winder-field,"Ray Winder Field (Travelers Field, 1932), Fair Park",1985,1985,1931-32,landmark,modeled,,,-92.32811,34.74568,288.5,,sanborn,,86617,4627944,1985/landmarks/ray-winder-field.glb
 red-carpet-inn,"Little Rock Job Corps Center, Vance (built 1974 as the Red Carpet Inn)",1985,1985,1974,landmark,modeled,,,-92.26553,34.72884,241.2,,aerial-1983,,31210,1497048,1985/landmarks/red-carpet-inn.glb
 ridge-road-middle-school-nlr,Ridge Road Middle School NLR,1985,1985,by Feb 1983,landmark,modeled,,,-92.26518,34.79653,348.2,,city-outline,,3084,243012,1985/landmarks/ridge-road-middle-school-nlr.glb
 rockefeller-school,Rockefeller school,1985,1985,1970-Feb 1983,landmark,modeled,,,-92.26520,34.73223,181.3,,city-outline,,1310,105100,1985/landmarks/rockefeller-school.glb
