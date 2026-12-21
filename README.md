@@ -1,6 +1,6 @@
 # Little Rock buildings
 
-3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1961 and 1985. 658 models, all glTF.
+3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 685 models, all glTF.
 
 I'm building a city sim of Little Rock through the years. These are the buildings I've made for it so far. They seemed worth putting out on their own.
 
@@ -12,19 +12,19 @@ I'm building a city sim of Little Rock through the years. These are the building
 |---|---|---|
 | `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 163 |
 | `1913/structures` | the three railroad bridges and a footbridge | 4 |
+| `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 27 |
 | `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 236 |
 | `1961/structures` | four river bridges and the piers of the old footbridge | 5 |
 | `1961/houses` | a sample of houses, with a few garages, sheds and stores | 38 |
 | `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 206 |
 | `1985/structures` | five river bridges and Murray Lock and Dam | 6 |
 
-Each year is really one day: 15 June 1913, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.
+Each year is really one day: 15 June 1913, 8 November 1939, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.
 
 A few things to know:
 
 - The same building can be in here more than once if it changed. Union Station is here twice, the 1907 one that burned and the 1921 one that replaced it.
-- A building that didn't change is only in here once, in the first year it shows up.
-- There's no 1939 folder. My 1939 city uses the 1913 and 1961 models that were standing then. The `stands_in` column in the catalog says which years each model is good for.
+- A building that didn't change is only in here once, in the first year it shows up. The `stands_in` column in the catalog says which of my four years each model is good for. My 1939 city is mostly 1913 and 1961 models that were standing then, and the `1939` folder only holds the ones I made for it.
 - The sim has a couple thousand more houses. Most of them come from the same house kit, so I only put a sample here.
 
 ## How they were made
@@ -41,16 +41,16 @@ Some models are solid and some are guesses. If I couldn't find a picture of a bu
 
 Models marked `kit` in the `method` column weren't done one at a time. A kit builds a house (or a small bank, school, church or store) of a given type on the real footprint. The footprint and the number of stories are real. The porch, roof and windows are the kit's.
 
-They're not super detailed. Flat colors, no textures.
+Some are simple, but the newest are much more detailed. All of them are flat colors, no textures.
 
 ## The files
 
-- glTF 2.0 binary (`.glb`), one building per file, nothing external. The biggest file is under 1 MB and the whole set is about 100 MB.
+- glTF 2.0 binary (`.glb`), one building per file, nothing external. The biggest file is about 1.5 MB and the whole set is about 190 MB.
 - Units are meters. Y is up.
 - On a building, the front faces +Z. The origin is in the middle of the footprint, with the first floor at y = 0. Foundations go below zero so a building can sit on a slope.
 - Bridges are different. The origin is a point on the bridge, not always the middle, and y = 0 is that bridge's own reference height, not the ground or the water. Piers go well below it.
-- No textures, no images, no UVs. Color comes from each material's base color, or from vertex colors on 190 of the models.
-- Positions, normals and indexed triangles. Half the models are under 2,200 triangles. The biggest is about 21,000.
+- No textures, no images, no UVs. Color comes from each material's base color, or from vertex colors on 189 of the models.
+- Positions, normals and indexed triangles. Half the models are under 3,100 triangles. The newest landmarks run 10,000 to 30,000, and the biggest is about 31,000.
 - One level of detail. No LODs.
 - The three lift bridges in `1985/structures` have a morph target called `raised` that lifts the span.
 
@@ -66,7 +66,7 @@ Any glTF viewer works. Drag a file onto [gltf-viewer.donmccurdy.com](https://glt
 |---|---|
 | `id` | the file name without `.glb` |
 | `name` | what the building is |
-| `era` | the year folder it's in: 1913, 1961 or 1985 |
+| `era` | the year folder it's in: 1913, 1939, 1961 or 1985 |
 | `stands_in` | which of my four years (1913, 1939, 1961, 1985) the model is used in |
 | `built` | when it was built, if I know |
 | `kind` | `landmark`, `structure`, `house`, `outbuilding` or `shop` |
@@ -83,13 +83,35 @@ Any glTF viewer works. Drag a file onto [gltf-viewer.donmccurdy.com](https://glt
 
 ## Previews
 
-`previews/` has contact sheets rendered straight from the models. One sheet per year, one for the houses, and every single model in `previews/all/`.
+`previews/` has contact sheets rendered straight from the models, with the building's name under each one.
 
-![Little Rock, 1913](previews/1913.png)
+- `previews/sheets/` has the big sheets, one set per year and one for the houses. Every model is on one, in large tiles, about 30 to a sheet. The Gallery below links them all.
+- `previews/1913.png`, `1939.png`, `1961.png`, `1985.png` and `houses.png` are one-picture overviews of a year.
+- `previews/all/` has every model again on smaller sheets, 48 to a sheet.
 
-![Little Rock, 1985](previews/1985.png)
+## Gallery
 
-![Houses](previews/houses.png)
+<!-- gallery -->
+**1913**, 167 models. Sheets: [1](previews/sheets/1913-01.png) · [2](previews/sheets/1913-02.png) · [3](previews/sheets/1913-03.png) · [4](previews/sheets/1913-04.png) · [5](previews/sheets/1913-05.png) · [6](previews/sheets/1913-06.png)
+
+![1913, sheet 1](previews/sheets/1913-01.png)
+
+**1939**, 27 models. Sheets: [1](previews/sheets/1939-01.png)
+
+![1939, sheet 1](previews/sheets/1939-01.png)
+
+**1961**, 241 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png)
+
+![1961, sheet 1](previews/sheets/1961-01.png)
+
+**1985**, 212 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png)
+
+![1985, sheet 1](previews/sheets/1985-01.png)
+
+**Houses (the sample)**, 38 models. Sheets: [1](previews/sheets/houses-01.png) · [2](previews/sheets/houses-02.png)
+
+![Houses (the sample), sheet 1](previews/sheets/houses-01.png)
+<!-- /gallery -->
 
 ## License
 
@@ -104,4 +126,4 @@ What the models were worked out from:
 - USDA NHAP aerial photography from 1983, from the Arkansas GIS Office
 - USGS topographic maps and 3DEP lidar, and Pulaski Area GIS lidar
 - National Register of Historic Places nominations and the Encyclopedia of Arkansas, for dates and descriptions
-- OpenStreetMap, for 21 of the models (the ones with `yes` in the `osm` column). © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
+- OpenStreetMap, for 14 of the models (the ones with `yes` in the `osm` column). © OpenStreetMap contributors, available under the [Open Database License](https://www.openstreetmap.org/copyright).
