@@ -1,5 +1,5 @@
 {
- "count": 688,
+ "count": 699,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -158,6 +158,28 @@
    "triangles": 1828,
    "bytes": 114988,
    "file": "1913/landmarks/arkansas-school-for-the-blind-1913.glb"
+  },
+  {
+   "id": "arsenal-tower-building",
+   "name": "The Arsenal Tower Building (1840), Aesthetic Club rooms and the city's first public library, MacArthur Park",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "1840",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26533,
+   "lat": 34.73837,
+   "heading": 0.0,
+   "elev_m": null,
+   "plan_source": "aerial",
+   "osm": false,
+   "triangles": 51070,
+   "bytes": 1998844,
+   "file": "1913/landmarks/arsenal-tower-building.glb"
   },
   {
    "id": "bank-1913-b09397",
@@ -571,8 +593,7 @@
    "name": "Little Rock Central Fire Station (Thompson and Harding, 1913), as new in June 1913",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
    "built": "1913",
    "kind": "landmark",
@@ -585,8 +606,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2395,
-   "bytes": 151040,
+   "triangles": 44910,
+   "bytes": 1585376,
    "file": "1913/landmarks/central-fire-station-1913.glb"
   },
   {
@@ -746,7 +767,7 @@
   },
   {
    "id": "ch-bullock-chapel-1913",
-   "name": "Bullock's Chapel C.M.E. Church, 17th and Cross",
+   "name": "Bullock's Chapel C.M.E. Church (frame), 17th and Cross",
    "era": 1913,
    "stands_in": [
     1913
@@ -756,14 +777,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28672,
-   "lat": 34.73437,
+   "lon": -92.28661,
+   "lat": 34.73436,
    "heading": 99.5,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2740,
-   "bytes": 127348,
+   "triangles": 13875,
+   "bytes": 710312,
    "file": "1913/landmarks/ch-bullock-chapel-1913.glb"
   },
   {
@@ -961,8 +982,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2016,
-   "bytes": 93704,
+   "triangles": 31921,
+   "bytes": 1721680,
    "file": "1913/landmarks/ch-cottrell-chapel-1913.glb"
   },
   {
@@ -989,7 +1010,7 @@
   },
   {
    "id": "ch-duncan-chapel-1913",
-   "name": "Duncan Chapel M.E. Church, 27th and Rock (the frame chapel)",
+   "name": "Rock St. A.M.E. Church (frame chapel), East 27th",
    "era": 1913,
    "stands_in": [
     1913
@@ -999,19 +1020,19 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27057,
-   "lat": 34.72282,
-   "heading": 181.0,
+   "lon": -92.27051,
+   "lat": 34.72275,
+   "heading": 181.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2236,
-   "bytes": 102328,
+   "triangles": 10968,
+   "bytes": 590536,
    "file": "1913/landmarks/ch-duncan-chapel-1913.glb"
   },
   {
    "id": "ch-dye-memorial-1913",
-   "name": "Dye Memorial M.E. Church, North Poplar, North Little Rock",
+   "name": "Dye Memorial M.E. Church, Argenta (North Little Rock), as in June 1913",
    "era": 1913,
    "stands_in": [
     1913
@@ -1027,8 +1048,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4262,
-   "bytes": 164868,
+   "triangles": 23958,
+   "bytes": 1070652,
    "file": "1913/landmarks/ch-dye-memorial-1913.glb"
   },
   {
@@ -1235,7 +1256,7 @@
   },
   {
    "id": "ch-first-methodist-nlr-1913",
-   "name": "First M.E. Church, South, North Maple, North Little Rock",
+   "name": "First M.E. Church, South, North Maple, North Little Rock (June 1913)",
    "era": 1913,
    "stands_in": [
     1913
@@ -1251,8 +1272,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4852,
-   "bytes": 195688,
+   "triangles": 21801,
+   "bytes": 1003856,
    "file": "1913/landmarks/ch-first-methodist-nlr-1913.glb"
   },
   {
@@ -1480,7 +1501,7 @@
   },
   {
    "id": "ch-miles-chapel-1913",
-   "name": "Miles Chapel C.M.E. Church, Rector and Capitol",
+   "name": "Miles Chapel C.M.E. Church, Rector and E. 5th (Capitol)",
    "era": 1913,
    "stands_in": [
     1913
@@ -1496,8 +1517,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 4520,
-   "bytes": 170816,
+   "triangles": 20762,
+   "bytes": 997620,
    "file": "1913/landmarks/ch-miles-chapel-1913.glb"
   },
   {
@@ -1748,7 +1769,7 @@
   },
   {
    "id": "ch-twenty-eighth-street-methodist-1913",
-   "name": "28th Street M.E. Church (South), 28th and Wolfe (1909)",
+   "name": "28th Street M.E. Church, 28th and Wolfe (organised 1909): the frame church of 1913",
    "era": 1913,
    "stands_in": [
     1913
@@ -1759,13 +1780,13 @@
    "confidence": null,
    "style": null,
    "lon": -92.29299,
-   "lat": 34.72183,
+   "lat": 34.7219,
    "heading": 2.5,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2716,
-   "bytes": 135656,
+   "triangles": 17794,
+   "bytes": 749080,
    "file": "1913/landmarks/ch-twenty-eighth-street-methodist-1913.glb"
   },
   {
@@ -2149,12 +2170,12 @@
   },
   {
    "id": "first-presbyterian-1913",
-   "name": "First Presbyterian Church, the 1880s building at 5th and Scott, as in 1913",
+   "name": "First Presbyterian Church, brick, with a corner tower and spire, at 5th and Scott, as in June 1913",
    "era": 1913,
    "stands_in": [
     1913
    ],
-   "built": "by 1890",
+   "built": "1869",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -2165,8 +2186,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1709,
-   "bytes": 120868,
+   "triangles": 23073,
+   "bytes": 1059616,
    "file": "1913/landmarks/first-presbyterian-1913.glb"
   },
   {
@@ -2262,8 +2283,7 @@
    "name": "Gem Theatre, W 3rd Street (c.1908), as in 1913",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
    "built": "c.1908",
    "kind": "landmark",
@@ -2276,8 +2296,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 768,
-   "bytes": 55308,
+   "triangles": 19271,
+   "bytes": 880416,
    "file": "1913/landmarks/gem-theatre-1913.glb"
   },
   {
@@ -2366,8 +2386,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 966,
-   "bytes": 67184,
+   "triangles": 19726,
+   "bytes": 954152,
    "file": "1913/landmarks/hinderliter-grog-shop-1913.glb"
   },
   {
@@ -2419,22 +2439,21 @@
    "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
    "built": "1913",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27814,
-   "lat": 34.74488,
-   "heading": 8.8,
+   "lon": -92.27813,
+   "lat": 34.74489,
+   "heading": 9.3,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1088,
-   "bytes": 81204,
+   "triangles": 21207,
+   "bytes": 887524,
    "file": "1913/landmarks/hotel-frederica.glb"
   },
   {
@@ -2527,7 +2546,7 @@
   },
   {
    "id": "kramer-school-1913",
-   "name": "Fred Kramer School (1895), Sherman, with its tower, as in 1913",
+   "name": "Fred Kramer School (1895), Sherman, with its entrance tower, as in 1913",
    "era": 1913,
    "stands_in": [
     1913
@@ -2537,14 +2556,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26491,
-   "lat": 34.74095,
-   "heading": 8.8,
+   "lon": -92.26522,
+   "lat": 34.74093,
+   "heading": 272.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 3070,
-   "bytes": 219036,
+   "triangles": 45617,
+   "bytes": 1998852,
    "file": "1913/landmarks/kramer-school-1913.glb"
   },
   {
@@ -2660,16 +2679,15 @@
   },
   {
    "id": "masonic-temple-bank-1913",
-   "name": "The Masonic Temple (c.1891; bank, business college and lodge), 5th and Main",
+   "name": "The Masonic Temple (1892; bank, business college and lodge), 5th and Main",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
-   "built": "c.1891",
+   "built": "1892",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
    "lon": -92.27076,
    "lat": 34.74429,
@@ -2677,8 +2695,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2100,
-   "bytes": 141540,
+   "triangles": 58213,
+   "bytes": 2445328,
    "file": "1913/landmarks/masonic-temple-bank-1913.glb"
   },
   {
@@ -2738,14 +2756,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27701,
-   "lat": 34.74085,
+   "lon": -92.27705,
+   "lat": 34.74084,
    "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 142,
-   "bytes": 11524,
+   "triangles": 13087,
+   "bytes": 708016,
    "file": "1913/landmarks/mosaic-templars-temple-site-1913.glb"
   },
   {
@@ -3134,19 +3152,19 @@
    "stands_in": [
     1913
    ],
-   "built": "about 1907-08",
+   "built": "about 1908-10",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27012,
-   "lat": 34.74121,
+   "lon": -92.27015,
+   "lat": 34.74107,
    "heading": 189.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2804,
-   "bytes": 186712,
+   "triangles": 62776,
+   "bytes": 2480904,
    "file": "1913/landmarks/second-baptist-church-1913.glb"
   },
   {
@@ -3356,10 +3374,7 @@
    "name": "William L. Terry House (early 1880s), Scott",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939,
-    1961,
-    1985
+    1913
    ],
    "built": "early 1880s",
    "kind": "landmark",
@@ -3372,8 +3387,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1091,
-   "bytes": 72744,
+   "triangles": 49502,
+   "bytes": 1881304,
    "file": "1913/landmarks/terry-house.glb"
   },
   {
@@ -3802,6 +3817,94 @@
    "file": "1939/landmarks/bush.glb"
   },
   {
+   "id": "central-fire-station-1939",
+   "name": "Little Rock Central Fire Station (Thompson and Harding, 1913), with the rear steel-frame training tower, as on 8 November 1939",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.276,
+   "lat": 34.74919,
+   "heading": 188.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 46082,
+   "bytes": 1644396,
+   "file": "1939/landmarks/central-fire-station-1939.glb"
+  },
+  {
+   "id": "ch-duncan-chapel-1939",
+   "name": "Duncan Chapel M.E. Church, East 27th",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27051,
+   "lat": 34.72275,
+   "heading": 181.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 15887,
+   "bytes": 828312,
+   "file": "1939/landmarks/ch-duncan-chapel-1939.glb"
+  },
+  {
+   "id": "ch-first-methodist-nlr-1939",
+   "name": "First M.E. Church, South (First Methodist Church), North Maple, North Little Rock (Nov 1939)",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26873,
+   "lat": 34.75647,
+   "heading": 270.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 21669,
+   "bytes": 998048,
+   "file": "1939/landmarks/ch-first-methodist-nlr-1939.glb"
+  },
+  {
+   "id": "ch-forest-park-methodist-1939",
+   "name": "Forest Park Methodist Church, Pierce and Cantrell",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1912-14",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33809,
+   "lat": 34.76817,
+   "heading": 271.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 28717,
+   "bytes": 1521736,
+   "file": "1939/landmarks/ch-forest-park-methodist-1939.glb"
+  },
+  {
    "id": "cook-building-1961",
    "name": "The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",
    "era": 1939,
@@ -3890,6 +3993,28 @@
    "file": "1939/landmarks/furniture-company-building.glb"
   },
   {
+   "id": "hotel-frederica",
+   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27813,
+   "lat": 34.74489,
+   "heading": 9.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 21207,
+   "bytes": 887524,
+   "file": "1939/landmarks/hotel-frederica.glb"
+  },
+  {
    "id": "interstate-life-building",
    "name": "The Street Building (1895), Main, North Little Rock (a hall upstairs)",
    "era": 1939,
@@ -3910,6 +4035,50 @@
    "triangles": 10926,
    "bytes": 568692,
    "file": "1939/landmarks/interstate-life-building.glb"
+  },
+  {
+   "id": "kramer-school-1939",
+   "name": "Fred Kramer School (1895), Sherman, with its entrance tower and the 1936 auditorium, 1939",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1895",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26522,
+   "lat": 34.74093,
+   "heading": 272.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 46697,
+   "bytes": 2043068,
+   "file": "1939/landmarks/kramer-school-1939.glb"
+  },
+  {
+   "id": "lassis-inn",
+   "name": "Lassis Inn, E 27th Street",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "moved here 1931",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26841,
+   "lat": 34.72274,
+   "heading": 183.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7161,
+   "bytes": 378516,
+   "file": "1939/landmarks/lassis-inn.glb"
   },
   {
    "id": "lincoln-building",
@@ -4174,6 +4343,28 @@
    "triangles": 16137,
    "bytes": 778068,
    "file": "1939/landmarks/terminal-warehouse.glb"
+  },
+  {
+   "id": "terry-house",
+   "name": "William L. Terry House (early 1880s), Scott",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "early 1880s",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": null,
+   "lat": null,
+   "heading": null,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 49502,
+   "bytes": 1881304,
+   "file": "1939/landmarks/terry-house.glb"
   },
   {
    "id": "tuf-nut-garment-manufacturing-company",
@@ -5369,12 +5560,11 @@
   },
   {
    "id": "arsenal-tower-building",
-   "name": "The Arsenal Tower Building (1840), the Museum of Natural History in 1961",
+   "name": "The Arsenal Tower Building (1840), the Museum of Natural History and Antiquities, MacArthur Park",
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1840",
    "kind": "landmark",
@@ -5387,8 +5577,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2426,
-   "bytes": 176324,
+   "triangles": 51070,
+   "bytes": 1998844,
    "file": "1961/landmarks/arsenal-tower-building.glb"
   },
   {
@@ -5872,8 +6062,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2429,
-   "bytes": 153648,
+   "triangles": 51760,
+   "bytes": 1908136,
    "file": "1961/landmarks/central-fire-station-1961.glb"
   },
   {
@@ -5912,14 +6102,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.29925,
-   "lat": 34.73734,
-   "heading": 91.8,
+   "lon": -92.29923,
+   "lat": 34.73763,
+   "heading": 2.2,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 2368,
-   "bytes": 124512,
+   "triangles": 19083,
+   "bytes": 991256,
    "file": "1961/landmarks/central-high-fieldhouse.glb"
   },
   {
@@ -6041,26 +6231,25 @@
   },
   {
    "id": "ch-bullock-temple-1961",
-   "name": "Bullock Temple C.M.E. Church, 17th and Cross",
+   "name": "Bullock Temple C.M.E. Church (brick, two towers), 17th and Cross",
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "after the fire of 1915",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28672,
-   "lat": 34.73437,
+   "lon": -92.28661,
+   "lat": 34.73436,
    "heading": 99.5,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 5578,
-   "bytes": 202756,
+   "triangles": 22587,
+   "bytes": 1159600,
    "file": "1961/landmarks/ch-bullock-temple-1961.glb"
   },
   {
@@ -6233,23 +6422,22 @@
    "name": "Duncan Chapel M.E. Church, East 27th",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
-   "built": "between 1913 and 1939",
+   "built": "1939 or earlier",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27057,
-   "lat": 34.72282,
-   "heading": 181.0,
+   "lon": -92.27051,
+   "lat": 34.72275,
+   "heading": 181.4,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1134,
-   "bytes": 60740,
+   "triangles": 21359,
+   "bytes": 1120900,
    "file": "1961/landmarks/ch-duncan-chapel-1961.glb"
   },
   {
@@ -6420,30 +6608,6 @@
    "file": "1961/landmarks/ch-first-methodist-1961.glb"
   },
   {
-   "id": "ch-first-methodist-nlr-1961",
-   "name": "First Methodist Church, North Maple, North Little Rock",
-   "era": 1961,
-   "stands_in": [
-    1939,
-    1961,
-    1985
-   ],
-   "built": "1913",
-   "kind": "landmark",
-   "method": "modeled",
-   "confidence": null,
-   "style": null,
-   "lon": -92.26873,
-   "lat": 34.75647,
-   "heading": 270.8,
-   "elev_m": null,
-   "plan_source": "sanborn",
-   "osm": false,
-   "triangles": 4832,
-   "bytes": 194716,
-   "file": "1961/landmarks/ch-first-methodist-nlr-1961.glb"
-  },
-  {
    "id": "ch-first-presbyterian-argenta-1961",
    "name": "First Presbyterian Church, 4th and Maple, North Little Rock (the brick church of 1913)",
    "era": 1961,
@@ -6469,10 +6633,9 @@
   },
   {
    "id": "ch-forest-park-methodist-1961",
-   "name": "The former Forest Park Methodist Church, Pierce and Cantrell (a Masonic lodge from 1951)",
+   "name": "Masonic lodge (the former Forest Park Methodist Church), Pierce and Cantrell",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -6487,8 +6650,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2216,
-   "bytes": 115672,
+   "triangles": 27781,
+   "bytes": 1477104,
    "file": "1961/landmarks/ch-forest-park-methodist-1961.glb"
   },
   {
@@ -7007,6 +7170,30 @@
    "file": "1961/landmarks/ch-st-johns-baptist-1961.glb"
   },
   {
+   "id": "ch-twenty-eighth-street-methodist-1961",
+   "name": "28th Street M.E. Church (South), 28th and Wolfe, with its west wing",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1909",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29299,
+   "lat": 34.7219,
+   "heading": 2.5,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 32217,
+   "bytes": 1343088,
+   "file": "1961/landmarks/ch-twenty-eighth-street-methodist-1961.glb"
+  },
+  {
    "id": "ch-ward-chapel-1961",
    "name": "Ward Chapel A.M.E. Church, Hanger",
    "era": 1961,
@@ -7281,8 +7468,8 @@
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 208,
-   "bytes": 19500,
+   "triangles": 15513,
+   "bytes": 788356,
    "file": "1961/landmarks/daisy-bates-house.glb"
   },
   {
@@ -7886,8 +8073,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1322,
-   "bytes": 86736,
+   "triangles": 16879,
+   "bytes": 834652,
    "file": "1961/landmarks/hinderliter-grog-shop-1961.glb"
   },
   {
@@ -7963,7 +8150,7 @@
   },
   {
    "id": "hotel-frederica",
-   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines, after the 1941 penthouse",
+   "name": "Hotel Frederica (1913), the Sam Peck from 1943, Capitol and Gaines, with the 1941 penthouse and annex",
    "era": 1961,
    "stands_in": [
     1961
@@ -7973,14 +8160,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27814,
-   "lat": 34.74488,
-   "heading": 8.8,
+   "lon": -92.27813,
+   "lat": 34.74489,
+   "heading": 9.3,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1140,
-   "bytes": 85280,
+   "triangles": 18313,
+   "bytes": 768104,
    "file": "1961/landmarks/hotel-frederica.glb"
   },
   {
@@ -8129,7 +8316,6 @@
    "name": "Fred Kramer School (1895), Sherman, without its tower and with the 1936 auditorium, 1961",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -8138,14 +8324,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26491,
-   "lat": 34.74095,
-   "heading": 8.8,
+   "lon": -92.26522,
+   "lat": 34.74093,
+   "heading": 272.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2350,
-   "bytes": 166820,
+   "triangles": 34799,
+   "bytes": 1565064,
    "file": "1961/landmarks/kramer-school-1961.glb"
   },
   {
@@ -8201,23 +8387,22 @@
    "name": "Lassis Inn, E 27th Street",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
    "built": "moved here 1931",
    "kind": "landmark",
    "method": "modeled",
-   "confidence": "low",
+   "confidence": null,
    "style": null,
-   "lon": -92.26836,
-   "lat": 34.72268,
-   "heading": 188.8,
+   "lon": -92.26841,
+   "lat": 34.72274,
+   "heading": 183.1,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 126,
-   "bytes": 13104,
+   "triangles": 14218,
+   "bytes": 744372,
    "file": "1961/landmarks/lassis-inn.glb"
   },
   {
@@ -8682,8 +8867,7 @@
    "name": "Wes Hall's Minute Man (1948), Broadway",
    "era": 1961,
    "stands_in": [
-    1961,
-    1985
+    1961
    ],
    "built": "1948",
    "kind": "landmark",
@@ -8830,14 +9014,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27701,
-   "lat": 34.74085,
+   "lon": -92.27705,
+   "lat": 34.74084,
    "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 840,
-   "bytes": 65376,
+   "triangles": 27955,
+   "bytes": 1444940,
    "file": "1961/landmarks/mosaic-templars-temple.glb"
   },
   {
@@ -8846,8 +9030,7 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1907-1908",
    "kind": "landmark",
@@ -8866,25 +9049,25 @@
   },
   {
    "id": "mount-st-mary-academy-1950s",
-   "name": "Mount St. Mary Academy, the 1950s classroom block",
+   "name": "Mount St. Mary Academy, the classroom block of 1953-54 (Marian Hall)",
    "era": 1961,
    "stands_in": [
     1961,
     1985
    ],
-   "built": "1950-1960",
+   "built": "1953-54",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.32924,
-   "lat": 34.76058,
-   "heading": 205.0,
+   "lon": -92.32925,
+   "lat": 34.76065,
+   "heading": 196.5,
    "elev_m": null,
    "plan_source": "aerial-1960",
    "osm": false,
-   "triangles": 1668,
-   "bytes": 123676,
+   "triangles": 14115,
+   "bytes": 689928,
    "file": "1961/landmarks/mount-st-mary-academy-1950s.glb"
   },
   {
@@ -8896,24 +9079,24 @@
     1961,
     1985
    ],
-   "built": "1913-1950",
+   "built": "1929",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.3301,
-   "lat": 34.76074,
+   "lon": -92.33036,
+   "lat": 34.7607,
    "heading": 246.6,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1932,
-   "bytes": 133680,
+   "triangles": 26257,
+   "bytes": 1197576,
    "file": "1961/landmarks/mount-st-mary-gymnasium.glb"
   },
   {
    "id": "museum-of-fine-arts-1937",
-   "name": "The Museum of Fine Arts (1937), MacArthur Park",
+   "name": "The Museum of Fine Arts (1937), MacArthur Park (the Arkansas Arts Center from 1960)",
    "era": 1961,
    "stands_in": [
     1939,
@@ -8924,14 +9107,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26612,
-   "lat": 34.73828,
-   "heading": 0.0,
+   "lon": -92.26614,
+   "lat": 34.73837,
+   "heading": 5.0,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 706,
-   "bytes": 53852,
+   "triangles": 13114,
+   "bytes": 660084,
    "file": "1961/landmarks/museum-of-fine-arts-1937.glb"
   },
   {
@@ -9456,22 +9639,21 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1939-40",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27448,
-   "lat": 34.74915,
-   "heading": 188.8,
+   "lon": -92.27446,
+   "lat": 34.74925,
+   "heading": 188.9,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 1086,
-   "bytes": 85772,
+   "triangles": 32369,
+   "bytes": 1427408,
    "file": "1961/landmarks/robinson-auditorium.glb"
   },
   {
@@ -9573,19 +9755,19 @@
     1939,
     1961
    ],
-   "built": "about 1907-08",
+   "built": "about 1908-10",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27012,
-   "lat": 34.74121,
+   "lon": -92.27015,
+   "lat": 34.74107,
    "heading": 189.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 2748,
-   "bytes": 181696,
+   "triangles": 39499,
+   "bytes": 1469820,
    "file": "1961/landmarks/second-baptist-church-1961.glb"
   },
   {
@@ -9959,6 +10141,29 @@
    "triangles": 1519,
    "bytes": 89780,
    "file": "1961/landmarks/territorial-restoration-houses.glb"
+  },
+  {
+   "id": "terry-house",
+   "name": "William L. Terry House (early 1880s), Scott",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "early 1880s",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": null,
+   "lat": null,
+   "heading": null,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 37806,
+   "bytes": 1480576,
+   "file": "1961/landmarks/terry-house.glb"
   },
   {
    "id": "the-park-theatre",
@@ -10926,24 +11131,24 @@
   },
   {
    "id": "arkansas-arts-center-1985",
-   "name": "Arkansas Arts Center, MacArthur Park (as on 17 April 1985)",
+   "name": "Arkansas Arts Center (the 1937 museum enclosed by the 1963, 1975 and 1982 additions), as on 17 April 1985",
    "era": 1985,
    "stands_in": [
     1985
    ],
-   "built": "1937 museum",
+   "built": "1937",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.26613,
-   "lat": 34.73834,
-   "heading": 0.0,
+   "lon": -92.26614,
+   "lat": 34.73837,
+   "heading": 5.0,
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 792,
-   "bytes": 52996,
+   "triangles": 23961,
+   "bytes": 1285244,
    "file": "1985/landmarks/arkansas-arts-center-1985.glb"
   },
   {
@@ -11121,6 +11326,28 @@
    "triangles": 454,
    "bytes": 34920,
    "file": "1985/landmarks/arkla-building.glb"
+  },
+  {
+   "id": "arsenal-tower-building",
+   "name": "The Arsenal Tower Building (1840), the Arkansas Museum of Science and History, MacArthur Park",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1840",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26533,
+   "lat": 34.73837,
+   "heading": 0.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 52546,
+   "bytes": 2077784,
+   "file": "1985/landmarks/arsenal-tower-building.glb"
   },
   {
    "id": "asbury-umc",
@@ -12113,28 +12340,6 @@
    "file": "1985/landmarks/fulbright-elementary.glb"
   },
   {
-   "id": "fulk-arkansas-democrat-building-1985",
-   "name": "Fulk-Arkansas Democrat Building, Main Street, under its slip-cover (as on 17 April 1985)",
-   "era": 1985,
-   "stands_in": [
-    1985
-   ],
-   "built": "1916",
-   "kind": "landmark",
-   "method": "modeled",
-   "confidence": null,
-   "style": null,
-   "lon": -92.27104,
-   "lat": 34.74254,
-   "heading": 279.3,
-   "elev_m": null,
-   "plan_source": "sanborn",
-   "osm": false,
-   "triangles": 120,
-   "bytes": 12832,
-   "file": "1985/landmarks/fulk-arkansas-democrat-building-1985.glb"
-  },
-  {
    "id": "fulk-arkansas-democrat-building",
    "name": "Fulk-Arkansas Democrat Building, Main Street (1916; stucco slip-cover)",
    "era": 1985,
@@ -12542,14 +12747,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27814,
-   "lat": 34.74488,
-   "heading": 8.8,
+   "lon": -92.27813,
+   "lat": 34.74489,
+   "heading": 9.3,
    "elev_m": null,
-   "plan_source": "city-outline",
+   "plan_source": "sanborn",
    "osm": false,
-   "triangles": 872,
-   "bytes": 65456,
+   "triangles": 18201,
+   "bytes": 753608,
    "file": "1985/landmarks/hotel-frederica.glb"
   },
   {
@@ -13158,14 +13363,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27701,
-   "lat": 34.74085,
+   "lon": -92.27705,
+   "lat": 34.74084,
    "heading": 8.8,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 802,
-   "bytes": 62656,
+   "triangles": 24701,
+   "bytes": 1277660,
    "file": "1985/landmarks/mosaic-templars-temple.glb"
   },
   {
@@ -14069,6 +14274,28 @@
    "triangles": 3084,
    "bytes": 243012,
    "file": "1985/landmarks/ridge-road-middle-school-nlr.glb"
+  },
+  {
+   "id": "robinson-auditorium",
+   "name": "Joseph Taylor Robinson Memorial Auditorium (1939-40), W Markham",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1939-40",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27446,
+   "lat": 34.74925,
+   "heading": 188.9,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 31591,
+   "bytes": 1408860,
+   "file": "1985/landmarks/robinson-auditorium.glb"
   },
   {
    "id": "rockefeller-school",

@@ -1,6 +1,6 @@
 # Little Rock buildings
 
-3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 688 models, all glTF.
+3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 699 models, all glTF.
 
 I'm building a city sim of Little Rock through the years. These are the buildings I've made for it so far. They seemed worth putting out on their own.
 
@@ -10,13 +10,13 @@ I'm building a city sim of Little Rock through the years. These are the building
 
 | Folder | What | Models |
 |---|---|---|
-| `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 163 |
+| `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 164 |
 | `1913/structures` | the three railroad bridges and a footbridge | 4 |
-| `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 27 |
-| `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 237 |
+| `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 35 |
+| `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 238 |
 | `1961/structures` | four river bridges and the piers of the old footbridge | 5 |
 | `1961/houses` | a sample of houses, with a few garages, sheds and stores | 38 |
-| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 208 |
+| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 209 |
 | `1985/structures` | five river bridges and Murray Lock and Dam | 6 |
 
 Each year is really one day: 15 June 1913, 8 November 1939, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.
@@ -92,19 +92,19 @@ Any glTF viewer works. Drag a file onto [gltf-viewer.donmccurdy.com](https://glt
 ## Gallery
 
 <!-- gallery -->
-**1913**, 167 models. Sheets: [1](previews/sheets/1913-01.png) · [2](previews/sheets/1913-02.png) · [3](previews/sheets/1913-03.png) · [4](previews/sheets/1913-04.png) · [5](previews/sheets/1913-05.png) · [6](previews/sheets/1913-06.png)
+**1913**, 168 models. Sheets: [1](previews/sheets/1913-01.png) · [2](previews/sheets/1913-02.png) · [3](previews/sheets/1913-03.png) · [4](previews/sheets/1913-04.png) · [5](previews/sheets/1913-05.png) · [6](previews/sheets/1913-06.png)
 
 ![1913, sheet 1](previews/sheets/1913-01.png)
 
-**1939**, 27 models. Sheets: [1](previews/sheets/1939-01.png)
+**1939**, 35 models. Sheets: [1](previews/sheets/1939-01.png) · [2](previews/sheets/1939-02.png)
 
 ![1939, sheet 1](previews/sheets/1939-01.png)
 
-**1961**, 242 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png)
+**1961**, 243 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png)
 
 ![1961, sheet 1](previews/sheets/1961-01.png)
 
-**1985**, 214 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png)
+**1985**, 215 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png)
 
 ![1985, sheet 1](previews/sheets/1985-01.png)
 
