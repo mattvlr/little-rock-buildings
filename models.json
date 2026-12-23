@@ -1,5 +1,5 @@
 {
- "count": 1381,
+ "count": 1422,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -862,6 +862,28 @@
    "triangles": 12004,
    "bytes": 592992,
    "file": "1913/landmarks/bechle-apartment-building.glb"
+  },
+  {
+   "id": "bethel-ame-church-argenta-1913",
+   "name": "Bethel A.M.E. Church",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26172,
+   "lat": 34.75922,
+   "heading": 91.4,
+   "elev_m": null,
+   "plan_source": null,
+   "osm": false,
+   "triangles": 6072,
+   "bytes": 315304,
+   "file": "1913/landmarks/bethel-ame-church-argenta-1913.glb"
   },
   {
    "id": "bethlehem-baptist-church",
@@ -2619,6 +2641,28 @@
    "file": "1913/landmarks/city-electric-plant.glb"
   },
   {
+   "id": "city-stables-1913",
+   "name": "City Stables, Little Rock (1913): a frame stable 78 by 125 ft, a raised middle range with clerestory lights between two stall ranges",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26293,
+   "lat": 34.73067,
+   "heading": 1.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 20600,
+   "bytes": 1068592,
+   "file": "1913/landmarks/city-stables-1913.glb"
+  },
+  {
    "id": "clendenin-school-1913",
    "name": "Clendenin Public School (Argenta), 13th and Maple",
    "era": 1913,
@@ -2859,6 +2903,28 @@
    "triangles": 22465,
    "bytes": 1179888,
    "file": "1913/landmarks/darragh-co-grain-elevator.glb"
+  },
+  {
+   "id": "david-russell-stave-works-1913",
+   "name": "David Russell Stave Company works",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25149,
+   "lat": 34.74119,
+   "heading": 270.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 35870,
+   "bytes": 1641852,
+   "file": "1913/landmarks/david-russell-stave-works-1913.glb"
   },
   {
    "id": "deane-house",
@@ -4205,6 +4271,28 @@
    "triangles": 11220,
    "bytes": 573484,
    "file": "1913/landmarks/james-mitchell-school-1913.glb"
+  },
+  {
+   "id": "jewish-chapel-hebrew-cemetery",
+   "name": "Jewish Chapel at the Hebrew cemetery",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26005,
+   "lat": 34.73048,
+   "heading": 89.1,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8671,
+   "bytes": 445868,
+   "file": "1913/landmarks/jewish-chapel-hebrew-cemetery.glb"
   },
   {
    "id": "joppa-mattress-co",
@@ -5727,6 +5815,28 @@
    "file": "1913/landmarks/pike-fletcher-terry-house.glb"
   },
   {
+   "id": "pilgrim-valley-baptist-church",
+   "name": "Pilgrim Valley Baptist Church, West 6th Street, Little Rock",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "by 1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29721,
+   "lat": 34.74581,
+   "heading": 182.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 15387,
+   "bytes": 821592,
+   "file": "1913/landmarks/pilgrim-valley-baptist-church.glb"
+  },
+  {
    "id": "plunkett-jarrell-grocery-co-warehouse",
    "name": "Plunkett-Jarrell Grocery Co. Warehouse, East Markham Street",
    "era": 1913,
@@ -6693,6 +6803,28 @@
    "triangles": 16702,
    "bytes": 755980,
    "file": "1913/landmarks/st-elmo-flats.glb"
+  },
+  {
+   "id": "st-james-episcopal-church-1913",
+   "name": "St. James Episcopal Church",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28474,
+   "lat": 34.71894,
+   "heading": 272.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 14353,
+   "bytes": 664840,
+   "file": "1913/landmarks/st-james-episcopal-church-1913.glb"
   },
   {
    "id": "st-louis-compress-no-2",
@@ -8393,6 +8525,28 @@
    "file": "1939/landmarks/beech-street-cotton-warehouses.glb"
   },
   {
+   "id": "bethel-ame-church-argenta-1939",
+   "name": "Bethel A.M.E. Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26172,
+   "lat": 34.75922,
+   "heading": 91.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12666,
+   "bytes": 638972,
+   "file": "1939/landmarks/bethel-ame-church-argenta-1939.glb"
+  },
+  {
    "id": "bishop-hiram-a-boaz-house",
    "name": "Bishop Hiram A. Boaz House",
    "era": 1939,
@@ -8567,6 +8721,28 @@
    "triangles": 12588,
    "bytes": 623128,
    "file": "1939/landmarks/capitol-theater.glb"
+  },
+  {
+   "id": "central-baptist-church-nlr",
+   "name": "Central Baptist Church (brick-veneered frame church) and its frame Sunday school",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "by 1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26789,
+   "lat": 34.76946,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6790,
+   "bytes": 338056,
+   "file": "1939/landmarks/central-baptist-church-nlr.glb"
   },
   {
    "id": "central-fire-station-1939",
@@ -9163,6 +9339,28 @@
    "file": "1939/landmarks/eastern-star-baptist-church.glb"
   },
   {
+   "id": "eighth-street-baptist-church-nlr",
+   "name": "Eighth Street Baptist Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25426,
+   "lat": 34.76083,
+   "heading": 273.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11082,
+   "bytes": 550568,
+   "file": "1939/landmarks/eighth-street-baptist-church-nlr.glb"
+  },
+  {
    "id": "elec-supply-warehouse-water-st",
    "name": "Electric Supply Warehouse",
    "era": 1939,
@@ -9383,6 +9581,28 @@
    "file": "1939/landmarks/first-baptist-church-oak-street.glb"
   },
   {
+   "id": "first-baptist-seventh-street-mission",
+   "name": "Trinity Baptist Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "by 1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30383,
+   "lat": 34.7452,
+   "heading": 2.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7708,
+   "bytes": 385868,
+   "file": "1939/landmarks/first-baptist-seventh-street-mission.glb"
+  },
+  {
    "id": "first-lutheran-church",
    "name": "First Lutheran Church (First German Evangelical Lutheran, 1888)",
    "era": 1939,
@@ -9403,6 +9623,28 @@
    "triangles": 22460,
    "bytes": 1004108,
    "file": "1939/landmarks/first-lutheran-church.glb"
+  },
+  {
+   "id": "first-pentecostal-church",
+   "name": "Pentecostal Church (the former St. Paul's Episcopal Chapel), Victory Street",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28648,
+   "lat": 34.74606,
+   "heading": 278.9,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 13397,
+   "bytes": 639940,
+   "file": "1939/landmarks/first-pentecostal-church.glb"
   },
   {
    "id": "fort-roots-service-row",
@@ -10175,6 +10417,28 @@
    "file": "1939/landmarks/m-m-cohn-co-building-1913.glb"
   },
   {
+   "id": "macedonia-baptist-church-east-24th",
+   "name": "Macedonia Baptist Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2682,
+   "lat": 34.72573,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6786,
+   "bytes": 323476,
+   "file": "1939/landmarks/macedonia-baptist-church-east-24th.glb"
+  },
+  {
    "id": "macedonia-baptist-church-frame",
    "name": "Macedonia Baptist Church",
    "era": 1939,
@@ -10195,6 +10459,28 @@
    "triangles": 19294,
    "bytes": 995232,
    "file": "1939/landmarks/macedonia-baptist-church-frame.glb"
+  },
+  {
+   "id": "magnolia-service-station",
+   "name": "Magnolia Service Station, West 7th Street (a brick filling station of about 1937)",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1937",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.3075,
+   "lat": 34.74528,
+   "heading": 2.3,
+   "elev_m": null,
+   "plan_source": "aerial",
+   "osm": false,
+   "triangles": 11700,
+   "bytes": 572212,
+   "file": "1939/landmarks/magnolia-service-station.glb"
   },
   {
    "id": "main-and-ninth-southwest-corner-store",
@@ -11207,6 +11493,28 @@
    "triangles": 45467,
    "bytes": 2324152,
    "file": "1939/landmarks/southwestern-telegraph-and-telephone-company-building.glb"
+  },
+  {
+   "id": "st-andrews-ame-church",
+   "name": "St. Andrew's A.M.E. Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28317,
+   "lat": 34.71619,
+   "heading": 0.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8728,
+   "bytes": 466428,
+   "file": "1939/landmarks/st-andrews-ame-church.glb"
   },
   {
    "id": "st-bartholomew-catholic-school-church",
@@ -12952,6 +13260,29 @@
    "file": "1961/landmarks/allen-drug-store.glb"
   },
   {
+   "id": "allen-temple-ame-church",
+   "name": "Allen Temple A.M.E. Church, West 17th and South Oak Streets",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "by 1950",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.31591,
+   "lat": 34.7357,
+   "heading": 92.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6392,
+   "bytes": 321044,
+   "file": "1961/landmarks/allen-temple-ame-church.glb"
+  },
+  {
    "id": "americana-furniture-factory",
    "name": "Americana Furniture Inc. furniture factory",
    "era": 1961,
@@ -14576,6 +14907,29 @@
    "file": "1961/landmarks/center-theater-1961.glb"
   },
   {
+   "id": "central-baptist-church-nlr",
+   "name": "Central Baptist Church and Sunday School",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1950-1960",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26789,
+   "lat": 34.76946,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7396,
+   "bytes": 328804,
+   "file": "1961/landmarks/central-baptist-church-nlr.glb"
+  },
+  {
    "id": "central-baptist-church",
    "name": "Central Baptist Church, W Markham (the one-story church of the 1950 sheet)",
    "era": 1961,
@@ -15973,6 +16327,95 @@
    "file": "1961/landmarks/christ-church-1941.glb"
   },
   {
+   "id": "church-of-christ-west-21st-howard",
+   "name": "Church of Christ",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2984,
+   "lat": 34.7295,
+   "heading": 272.2,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 8971,
+   "bytes": 460732,
+   "file": "1961/landmarks/church-of-christ-west-21st-howard.glb"
+  },
+  {
+   "id": "church-of-god-1121",
+   "name": "Church of God",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30438,
+   "lat": 34.74012,
+   "heading": 272.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 9325,
+   "bytes": 476292,
+   "file": "1961/landmarks/church-of-god-1121.glb"
+  },
+  {
+   "id": "church-of-god-short-17th-nlr",
+   "name": "Church of God",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "between 1939 and 1950",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27917,
+   "lat": 34.77152,
+   "heading": 181.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12801,
+   "bytes": 637584,
+   "file": "1961/landmarks/church-of-god-short-17th-nlr.glb"
+  },
+  {
+   "id": "church-of-god-west-29th",
+   "name": "Church of God",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.32213,
+   "lat": 34.72534,
+   "heading": 182.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6526,
+   "bytes": 338472,
+   "file": "1961/landmarks/church-of-god-west-29th.glb"
+  },
+  {
    "id": "city-ice-fuel-ice-plant",
    "name": "City Ice & Fuel Company artificial ice plant",
    "era": 1961,
@@ -16614,6 +17057,29 @@
    "file": "1961/landmarks/donaghey-building-2.glb"
   },
   {
+   "id": "dunbar-community-center",
+   "name": "Dunbar Community Center",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1954",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28426,
+   "lat": 34.73442,
+   "heading": 98.2,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 13187,
+   "bytes": 590516,
+   "file": "1961/landmarks/dunbar-community-center.glb"
+  },
+  {
    "id": "dunbar-high-school",
    "name": "Dunbar Junior High School (1929), Wright Avenue",
    "era": 1961,
@@ -16840,6 +17306,28 @@
    "triangles": 10000,
    "bytes": 458280,
    "file": "1961/landmarks/eastern-star-baptist-church-1961.glb"
+  },
+  {
+   "id": "eighth-street-baptist-church-nlr",
+   "name": "Eighth Street Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25426,
+   "lat": 34.76083,
+   "heading": 273.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7336,
+   "bytes": 355044,
+   "file": "1961/landmarks/eighth-street-baptist-church-nlr.glb"
   },
   {
    "id": "elks-club-north-little-rock",
@@ -17090,6 +17578,30 @@
    "file": "1961/landmarks/fire-department-hose-company-no-6.glb"
   },
   {
+   "id": "fire-station-no-10-kavanaugh",
+   "name": "Fire Department Engine Company No. 10",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33198,
+   "lat": 34.77024,
+   "heading": 181.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7792,
+   "bytes": 397368,
+   "file": "1961/landmarks/fire-station-no-10-kavanaugh.glb"
+  },
+  {
    "id": "fire-station-no-2",
    "name": "Fire Station No. 2",
    "era": 1961,
@@ -17184,6 +17696,28 @@
    "file": "1961/landmarks/first-baptist-church.glb"
   },
   {
+   "id": "first-baptist-seventh-street-mission",
+   "name": "First Baptist Church's 7th Street Mission",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "by 1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30383,
+   "lat": 34.7452,
+   "heading": 2.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12140,
+   "bytes": 601140,
+   "file": "1961/landmarks/first-baptist-seventh-street-mission.glb"
+  },
+  {
    "id": "first-christian-church-2",
    "name": "Mt. Sinai Christian Church, Willow at W 23rd, North Little Rock",
    "era": 1961,
@@ -17251,6 +17785,28 @@
    "triangles": 24534,
    "bytes": 1090356,
    "file": "1961/landmarks/first-lutheran-church.glb"
+  },
+  {
+   "id": "first-pentecostal-church",
+   "name": "1st Pentecostal Church, Victory Street",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28648,
+   "lat": 34.74606,
+   "heading": 278.9,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7419,
+   "bytes": 346892,
+   "file": "1961/landmarks/first-pentecostal-church.glb"
   },
   {
    "id": "first-presbyterian-church-1921",
@@ -18113,6 +18669,30 @@
    "triangles": 28662,
    "bytes": 1324352,
    "file": "1961/landmarks/government-engineering-dept.glb"
+  },
+  {
+   "id": "grace-presbyterian-church",
+   "name": "Grace Presbyterian Church",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29294,
+   "lat": 34.7261,
+   "heading": 2.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8037,
+   "bytes": 396756,
+   "file": "1961/landmarks/grace-presbyterian-church.glb"
   },
   {
    "id": "grady-manning-hotel",
@@ -19822,6 +20402,29 @@
    "file": "1961/landmarks/m-m-cohn.glb"
   },
   {
+   "id": "macedonia-baptist-church-east-24th",
+   "name": "Macedonia Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2682,
+   "lat": 34.72573,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7388,
+   "bytes": 351208,
+   "file": "1961/landmarks/macedonia-baptist-church-east-24th.glb"
+  },
+  {
    "id": "macedonia-baptist-church",
    "name": "Macedonia Baptist Church",
    "era": 1961,
@@ -19867,6 +20470,29 @@
    "triangles": 30320,
    "bytes": 1059324,
    "file": "1961/landmarks/magnolia-gas-station.glb"
+  },
+  {
+   "id": "magnolia-service-station",
+   "name": "Magnolia Service Station, West 7th Street (a brick filling station of about 1937)",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1937",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.3075,
+   "lat": 34.74528,
+   "heading": 2.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 10132,
+   "bytes": 520520,
+   "file": "1961/landmarks/magnolia-service-station.glb"
   },
   {
    "id": "main-and-new-theaters",
@@ -20608,6 +21234,29 @@
    "file": "1961/landmarks/municipal-garage-and-testing-station.glb"
   },
   {
+   "id": "murphy-jeffries-building",
+   "name": "Murphy-Jeffries Building",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1925",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28981,
+   "lat": 34.72069,
+   "heading": 273.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12438,
+   "bytes": 639908,
+   "file": "1961/landmarks/murphy-jeffries-building.glb"
+  },
+  {
    "id": "museum-of-fine-arts-1937",
    "name": "The Museum of Fine Arts (1937), MacArthur Park (the Arkansas Arts Center from 1960)",
    "era": 1961,
@@ -20859,6 +21508,30 @@
    "file": "1961/landmarks/north-little-rock-water-co-auxiliary-plant-1961.glb"
   },
   {
+   "id": "nursery-school-oak-street",
+   "name": "Nursery School, Oak Street",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "before 1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.31612,
+   "lat": 34.7311,
+   "heading": 272.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12315,
+   "bytes": 635748,
+   "file": "1961/landmarks/nursery-school-oak-street.glb"
+  },
+  {
    "id": "old-mill",
    "name": "The Old Mill (Pugh's Mill)",
    "era": 1961,
@@ -21061,6 +21734,28 @@
    "triangles": 56115,
    "bytes": 2346060,
    "file": "1961/landmarks/park-hill-fire-station-and-water-company-complex.glb"
+  },
+  {
+   "id": "park-hill-theatre",
+   "name": "Park Hill Theatre (\"Movies\" on the 1950 sheet) with its shops",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1941",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26021,
+   "lat": 34.7863,
+   "heading": 271.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7512,
+   "bytes": 390228,
+   "file": "1961/landmarks/park-hill-theatre.glb"
   },
   {
    "id": "park-plaza-1961",
@@ -21312,6 +22007,29 @@
    "triangles": 11385,
    "bytes": 471156,
    "file": "1961/landmarks/pike-fletcher-terry-house.glb"
+  },
+  {
+   "id": "pilgrim-valley-baptist-church",
+   "name": "Pilgrim Valley Baptist Church, West 6th Street, Little Rock",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29721,
+   "lat": 34.74581,
+   "heading": 182.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8565,
+   "bytes": 457524,
+   "file": "1961/landmarks/pilgrim-valley-baptist-church.glb"
   },
   {
    "id": "plaza-towers-apartments",
@@ -21869,6 +22587,29 @@
    "triangles": 1250,
    "bytes": 80056,
    "file": "1961/landmarks/rightsell-school-1961.glb"
+  },
+  {
+   "id": "riverside-baptist-church",
+   "name": "Riverside Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28734,
+   "lat": 34.75427,
+   "heading": 182.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6672,
+   "bytes": 354036,
+   "file": "1961/landmarks/riverside-baptist-church.glb"
   },
   {
    "id": "robert-e-lee-school-1961",
@@ -22695,6 +23436,29 @@
    "triangles": 4004,
    "bytes": 224296,
    "file": "1961/landmarks/spanish-court-apartments.glb"
+  },
+  {
+   "id": "st-andrews-ame-church",
+   "name": "St. Andrew's A.M.E. Church",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28317,
+   "lat": 34.71619,
+   "heading": 0.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12104,
+   "bytes": 637688,
+   "file": "1961/landmarks/st-andrews-ame-church.glb"
   },
   {
    "id": "st-andrews-cathedral",
@@ -26068,6 +26832,72 @@
    "file": "1985/landmarks/christ-the-king-catholic.glb"
   },
   {
+   "id": "church-of-christ-west-21st-howard",
+   "name": "Church of Christ",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2984,
+   "lat": 34.7295,
+   "heading": 272.2,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 12359,
+   "bytes": 621372,
+   "file": "1985/landmarks/church-of-christ-west-21st-howard.glb"
+  },
+  {
+   "id": "church-of-god-1121",
+   "name": "Church of God",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30438,
+   "lat": 34.74012,
+   "heading": 272.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8205,
+   "bytes": 413084,
+   "file": "1985/landmarks/church-of-god-1121.glb"
+  },
+  {
+   "id": "church-of-god-west-29th",
+   "name": "Church of God",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.32213,
+   "lat": 34.72534,
+   "heading": 182.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 11374,
+   "bytes": 589216,
+   "file": "1985/landmarks/church-of-god-west-29th.glb"
+  },
+  {
    "id": "church-unnamed-bo212125020",
    "name": "Church, unnamed",
    "era": 1985,
@@ -26684,6 +27514,28 @@
    "file": "1985/landmarks/first-baptist-church-pleasant-valley-dr.glb"
   },
   {
+   "id": "first-baptist-seventh-street-mission",
+   "name": "First Baptist Church's 7th Street Mission",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "by 1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30383,
+   "lat": 34.7452,
+   "heading": 2.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 16128,
+   "bytes": 810840,
+   "file": "1985/landmarks/first-baptist-seventh-street-mission.glb"
+  },
+  {
    "id": "first-baptist-sherwood",
    "name": "First Baptist Sherwood",
    "era": 1985,
@@ -27232,6 +28084,28 @@
    "triangles": 2156,
    "bytes": 124952,
    "file": "1985/landmarks/highway-department-headquarters.glb"
+  },
+  {
+   "id": "hillcrest-hall",
+   "name": "Hillcrest Hall (Bible Church of Little Rock), Kavanaugh Boulevard and Lee Avenue",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1961",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30988,
+   "lat": 34.75538,
+   "heading": 44.5,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 6611,
+   "bytes": 299364,
+   "file": "1985/landmarks/hillcrest-hall.glb"
   },
   {
    "id": "hilton-inn-riverfront-nlr",
@@ -28070,6 +28944,28 @@
    "file": "1985/landmarks/mosaic-templars-temple.glb"
   },
   {
+   "id": "murphy-jeffries-building",
+   "name": "Murphy-Jeffries Building",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1925",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28981,
+   "lat": 34.72069,
+   "heading": 273.0,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 12498,
+   "bytes": 644580,
+   "file": "1985/landmarks/murphy-jeffries-building.glb"
+  },
+  {
    "id": "national-investors-life-building",
    "name": "National Investors Life Building, S Broadway",
    "era": 1985,
@@ -28530,6 +29426,28 @@
    "triangles": 55397,
    "bytes": 2298324,
    "file": "1985/landmarks/park-hill-fire-station-and-water-company-complex.glb"
+  },
+  {
+   "id": "park-hill-theatre",
+   "name": "Park Hill Theatre (\"Movies\" on the 1950 sheet) with its shops",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1941",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.26021,
+   "lat": 34.7863,
+   "heading": 271.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6759,
+   "bytes": 350600,
+   "file": "1985/landmarks/park-hill-theatre.glb"
   },
   {
    "id": "park-plaza-1985",
