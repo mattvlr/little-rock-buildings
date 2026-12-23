@@ -1,5 +1,5 @@
 {
- "count": 1422,
+ "count": 1436,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -5881,6 +5881,28 @@
    "file": "1913/landmarks/polish-club-house.glb"
   },
   {
+   "id": "presbyterian-mission-1913",
+   "name": "Presbyterian Mission, West 7th Street at Thayer",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": "by 1913",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30143,
+   "lat": 34.74538,
+   "heading": 182.7,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8786,
+   "bytes": 415956,
+   "file": "1913/landmarks/presbyterian-mission-1913.glb"
+  },
+  {
    "id": "primary-school-1913",
    "name": "Primary School beside the H. W. Gibbs School, 17th and Ringo",
    "era": 1913,
@@ -7222,6 +7244,28 @@
    "triangles": 9026,
    "bytes": 481688,
    "file": "1913/landmarks/temporary-home.glb"
+  },
+  {
+   "id": "tennis-club-house-1913",
+   "name": "Tennis Club House",
+   "era": 1913,
+   "stands_in": [
+    1913
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2901,
+   "lat": 34.74391,
+   "heading": 272.2,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7242,
+   "bytes": 373536,
+   "file": "1913/landmarks/tennis-club-house-1913.glb"
   },
   {
    "id": "terminal-hotel",
@@ -11407,6 +11451,28 @@
    "file": "1939/landmarks/shearman-concrete-pipe-factory-1939.glb"
   },
   {
+   "id": "shiloh-baptist-church-hanger-1919",
+   "name": "Shiloh Baptist Church",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1919",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25734,
+   "lat": 34.7363,
+   "heading": 91.8,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 14197,
+   "bytes": 630660,
+   "file": "1939/landmarks/shiloh-baptist-church-hanger-1919.glb"
+  },
+  {
    "id": "shiloh-baptist-church-hazel-street",
    "name": "Shiloh Baptist Church",
    "era": 1939,
@@ -13513,6 +13579,29 @@
    "file": "1961/landmarks/arkansas-baptist-hospital.glb"
   },
   {
+   "id": "arkansas-broom-works",
+   "name": "Arkansas Broom Works",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": "1939",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.24505,
+   "lat": 34.74148,
+   "heading": 277.4,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 25422,
+   "bytes": 1305916,
+   "file": "1961/landmarks/arkansas-broom-works.glb"
+  },
+  {
    "id": "arkansas-childrens-hospital",
    "name": "Arkansas Children's Hospital",
    "era": 1961,
@@ -14016,6 +14105,29 @@
    "triangles": 73759,
    "bytes": 3815044,
    "file": "1961/landmarks/baled-cotton-warehouses-f-and-g.glb"
+  },
+  {
+   "id": "baptist-state-hospital-laundry",
+   "name": "Baptist State Hospital laundry",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "by 1950",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29213,
+   "lat": 34.73991,
+   "heading": 92.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8628,
+   "bytes": 417428,
+   "file": "1961/landmarks/baptist-state-hospital-laundry.glb"
   },
   {
    "id": "baring-cross-machine-shop",
@@ -18258,6 +18370,30 @@
    "file": "1961/landmarks/fulk-building.glb"
   },
   {
+   "id": "fullers-chapel-primitive-baptist-church",
+   "name": "Fuller's Chapel Primitive Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.28281,
+   "lat": 34.77046,
+   "heading": 1.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6243,
+   "bytes": 330080,
+   "file": "1961/landmarks/fullers-chapel-primitive-baptist-church.glb"
+  },
+  {
    "id": "furniture-company-building",
    "name": "The Galloway Building (the Furniture Company Building), Main at E 6th, south-east corner, as Pfeifer's Home Center with its faux-granite front",
    "era": 1961,
@@ -18787,6 +18923,30 @@
    "file": "1961/landmarks/hall-high-school.glb"
   },
   {
+   "id": "hanger-cotton-gin",
+   "name": "Hanger Cotton Gin",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961,
+    1985
+   ],
+   "built": "1876",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.23371,
+   "lat": 34.68755,
+   "heading": 280.9,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 42436,
+   "bytes": 1879928,
+   "file": "1961/landmarks/hanger-cotton-gin.glb"
+  },
+  {
    "id": "hanger-house",
    "name": "Hanger House (1889), Scott",
    "era": 1961,
@@ -18948,6 +19108,29 @@
    "triangles": 14118,
    "bytes": 620468,
    "file": "1961/landmarks/holtzman-vinsonhaler-house.glb"
+  },
+  {
+   "id": "home-for-aged-women-center-street",
+   "name": "Home for Aged Women",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27669,
+   "lat": 34.7199,
+   "heading": 92.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6356,
+   "bytes": 324544,
+   "file": "1961/landmarks/home-for-aged-women-center-street.glb"
   },
   {
    "id": "horace-mann-high-school",
@@ -20864,6 +21047,51 @@
    "file": "1961/landmarks/minute-man-broadway.glb"
   },
   {
+   "id": "mission-east-11th-hanger",
+   "name": "Mission",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25737,
+   "lat": 34.7373,
+   "heading": 91.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 7092,
+   "bytes": 355332,
+   "file": "1961/landmarks/mission-east-11th-hanger.glb"
+  },
+  {
+   "id": "mission-west-3rd-high",
+   "name": "Mission",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2886,
+   "lat": 34.74864,
+   "heading": 178.8,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8094,
+   "bytes": 413008,
+   "file": "1961/landmarks/mission-west-3rd-high.glb"
+  },
+  {
    "id": "missionary-baptist-institute-dormitory-1961",
    "name": "The Missionary Baptist Institute, dormitory, Asher Avenue",
    "era": 1961,
@@ -22148,6 +22376,29 @@
    "file": "1961/landmarks/private-school-scott-street-1961.glb"
   },
   {
+   "id": "public-library-branch-nlr",
+   "name": "Public Library branch",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25837,
+   "lat": 34.76608,
+   "heading": 335.7,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 8764,
+   "bytes": 453832,
+   "file": "1961/landmarks/public-library-branch-nlr.glb"
+  },
+  {
    "id": "public-library",
    "name": "Little Rock Public Library, Seventh and Louisiana Streets (the Carnegie library of 1910)",
    "era": 1961,
@@ -22331,6 +22582,28 @@
    "triangles": 10530,
    "bytes": 496868,
    "file": "1961/landmarks/pulaski-hotel-1913.glb"
+  },
+  {
+   "id": "pump-house-arkansas-river",
+   "name": "Pump house in the pond",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.33147,
+   "lat": 34.70338,
+   "heading": 105.5,
+   "elev_m": null,
+   "plan_source": "aerial-1960",
+   "osm": false,
+   "triangles": 7654,
+   "bytes": 394576,
+   "file": "1961/landmarks/pump-house-arkansas-river.glb"
   },
   {
    "id": "pythian-hall-building",
@@ -22563,6 +22836,29 @@
    "triangles": 28206,
    "bytes": 1076708,
    "file": "1961/landmarks/remmel-flats-1913.glb"
+  },
+  {
+   "id": "rice-street-baptist-church",
+   "name": "Rice Street Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1939,
+    1961
+   ],
+   "built": null,
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.30102,
+   "lat": 34.7262,
+   "heading": 92.6,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 6851,
+   "bytes": 351444,
+   "file": "1961/landmarks/rice-street-baptist-church.glb"
   },
   {
    "id": "rightsell-school-1961",
@@ -23160,6 +23456,29 @@
    "triangles": 16468,
    "bytes": 775280,
    "file": "1961/landmarks/shearman-concrete-pipe-factory.glb"
+  },
+  {
+   "id": "shiloh-baptist-church-hanger",
+   "name": "Shiloh Baptist Church",
+   "era": 1961,
+   "stands_in": [
+    1961,
+    1985
+   ],
+   "built": "1919",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.25734,
+   "lat": 34.7363,
+   "heading": 91.8,
+   "elev_m": null,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 15365,
+   "bytes": 650504,
+   "file": "1961/landmarks/shiloh-baptist-church-hanger.glb"
   },
   {
    "id": "shiloh-baptist-church-hazel-street",
@@ -25546,11 +25865,11 @@
    "lon": -92.27438,
    "lat": 34.75215,
    "heading": 97.7,
-   "elev_m": 73.45,
+   "elev_m": 70.56,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 90590,
-   "bytes": 4556872,
+   "triangles": 90970,
+   "bytes": 4577392,
    "file": "1961/structures/broadway-bridge-1923.glb"
   },
   {
@@ -26387,8 +26706,8 @@
    "elev_m": null,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 80074,
-   "bytes": 3799196,
+   "triangles": 80454,
+   "bytes": 3818944,
    "file": "1985/landmarks/broadway-bridge-1985.glb"
   },
   {
