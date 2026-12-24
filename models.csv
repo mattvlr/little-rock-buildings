@@ -553,7 +553,9 @@ woodruff-school-1939,"William E. Woodruff School (1911), West 7th Street, with t
 wooley-electric-supply-co-building,"Holt Furniture Store building, West Seventh Street (built 1918, with its late-1920s east half), before the 1940s remodel",1939,1939,1918,landmark,modeled,,,-92.28317,34.74361,7.6,,aerial,,7816,338248,1939/landmarks/wooley-electric-supply-co-building.glb
 zoo-cat-house,Little Rock Zoo: Big Cat House,1939,1939,1934,landmark,modeled,,,-92.33295,34.74627,107.5,,sanborn,,10608,566348,1939/landmarks/zoo-cat-house.glb
 zoo-monkey-house,Little Rock Zoo: Monkey House (the main building),1939,1939,1936,landmark,modeled,,,-92.33149,34.74621,169.4,,sanborn,,11246,581236,1939/landmarks/zoo-monkey-house.glb
+arch-street-bridge-over-fourche-creek-1939,Arch Street bridge,1939,1939,1925,structure,modeled,,,-92.28019,34.70306,180,77.85,aerial,,4534,205288,1939/structures/arch-street-bridge-over-fourche-creek-1939.glb
 rock-island-bridge,"Rock Island (Choctaw) Bridge (1899), swing span as in 1961",1939,1939,1899,structure,modeled,,,-92.25874,34.74931,92,76.47,aerial,,328520,20427384,1939/structures/rock-island-bridge.glb
+springer-boulevard-bridge-1939,Springer Boulevard bridge,1939,1939,1900,structure,modeled,,,-92.25794,34.71677,180,76.47,aerial,,11455,489252,1939/structures/springer-boulevard-bridge-1939.glb
 brick-bungalow-0001,A brick bungalow,1961,1961;1985,1913-1950,house,kit,,brick bungalow,,,,,sanborn,,2136,140772,1961/houses/brick-bungalow-0001.glb
 brick-colonial-revival-house-0001,A brick Colonial Revival house,1961,1961;1985,1913-1950,house,kit,,brick Colonial Revival house,,,,,sanborn,,1692,116208,1961/houses/brick-colonial-revival-house-0001.glb
 brick-colonial-revival-house-0002,A brick Colonial Revival house,1961,1961;1985,1913-1950,house,kit,,brick Colonial Revival house,,,,,sanborn,,2024,134024,1961/houses/brick-colonial-revival-house-0002.glb
@@ -1148,7 +1150,11 @@ baring-cross-bridge,"Baring Cross Bridge (Missouri Pacific, 1929), swing span as
 broadway-bridge-1923,"The Broadway Bridge (1923), five open-spandrel concrete arches",1961,1939;1961,1923,structure,modeled,,,-92.27438,34.75215,97.7,70.56,sanborn,,90970,4577392,1961/structures/broadway-bridge-1923.glb
 hillcrest-footbridge-piers-1961,"The piers of the Hill Crest Foot Bridge, Allsopp Park",1961,1961;1985,c. 1903-1908,structure,modeled,,,-92.32030,34.75871,180,122.5,osm,yes,72,6304,1961/structures/hillcrest-footbridge-piers-1961.glb
 junction-bridge,"Junction Bridge (1884, piers rebuilt 1911-13), swing span as in 1961",1961,1939;1961,1884,structure,modeled,,,-92.26640,34.75091,100.5,74.66,aerial,,257710,15200900,1961/structures/junction-bridge.glb
+kanis-road-bridge-over-rock-creek-1961,Kanis Road bridge,1961,1961,1948,structure,modeled,,,-92.45875,34.75958,180,148.98,aerial,,3655,168232,1961/structures/kanis-road-bridge-over-rock-creek-1961.glb
 rock-island-bridge,"Rock Island (Choctaw) Bridge (1899), swing span as in 1961",1961,1961,1899,structure,modeled,,,-92.25874,34.74931,92,76.47,sanborn,,336056,20901896,1961/structures/rock-island-bridge.glb
+sibley-hole-road-bridge-1961,Sibley Hole Road bridge,1961,1961,1960,structure,modeled,,,-92.39500,34.66283,180,87.88,aerial,,1676,78380,1961/structures/sibley-hole-road-bridge-1961.glb
+stagecoach-road-bridge-over-brodie-creek-1961,Stagecoach Road bridge,1961,1961,1950,structure,modeled,,,-92.38238,34.70333,180,86.81,aerial,,5495,240052,1961/structures/stagecoach-road-bridge-over-brodie-creek-1961.glb
+stagecoach-road-bridge-over-rock-creek-1961,Stagecoach Road bridge,1961,1961,1950,structure,modeled,,,-92.35328,34.71789,180,83.03,aerial,,3758,171268,1961/structures/stagecoach-road-bridge-over-rock-creek-1961.glb
 adkins-elementary-jacksonville,Adkins Elementary Jacksonville,1985,1985,by Feb 1983,landmark,modeled,,,-92.13709,34.83934,266.7,,city-outline,,3004,244028,1985/landmarks/adkins-elementary-jacksonville.glb
 airport-terminal-1972,"Adams Field terminal of 1972, Little Rock Regional Airport (as on 17 April 1985)",1985,1985,1972,landmark,modeled,,,-92.22005,34.72932,201.5,,osm,yes,1168,87592,1985/landmarks/airport-terminal-1972.glb
 albert-pike-hotel,"The Albert Pike Hotel (Eugene Stern, 1928-29), 7th and Scott",1985,1985,1928-29,landmark,modeled,,,-92.26996,34.74166,280.4,,aerial-1960,,15179,726300,1985/landmarks/albert-pike-hotel.glb
@@ -1429,9 +1435,223 @@ worthen-bank-1928,"The Worthen Bank Building (George R. Mann, 1928), Main at 4th
 worthen-bank-building,Worthen Bank Building,1985,1985,November 1969,landmark,modeled,,,-92.27309,34.74473,189.4,,,,15980,738268,1985/landmarks/worthen-bank-building.glb
 zoo-cat-house,Little Rock Zoo: Big Cat House,1985,1985,1934,landmark,modeled,,,-92.33295,34.74627,107.5,,usgs-quad-1961,,10830,575972,1985/landmarks/zoo-cat-house.glb
 zoo-monkey-house,Little Rock Zoo: Reptile House and Tropical Bird House (the Monkey House of 1936),1985,1985,1936,landmark,modeled,,,-92.33149,34.74621,169.4,,sanborn,,10623,556880,1985/landmarks/zoo-monkey-house.glb
+alexander-road-over-creek-e13961-1985,Alexander Road bridge,1985,1985,1940,structure,modeled,,,-92.41239,34.64105,180,92.25,aerial-1983,,2798,130628,1985/structures/alexander-road-over-creek-e13961-1985.glb
+alpine-lane-over-creek-e14809-1985,Alpine Lane bridge,1985,1985,1975,structure,modeled,,,-92.46493,34.71774,180,132.71,aerial-1983,,3956,163980,1985/structures/alpine-lane-over-creek-e14809-1985.glb
+ar-391-w83364313-1985,AR 391 bridge,1985,1985,1962,structure,modeled,,,-92.12876,34.78488,180,82.29,aerial-1983,,9631,409568,1985/structures/ar-391-w83364313-1985.glb
+arch-street-over-fourche-creek-1985,Arch Street bridge,1985,1985,1985,structure,modeled,,,-92.27990,34.70300,180,76.36,aerial-1983,,3946,185196,1985/structures/arch-street-over-fourche-creek-1985.glb
+arlene-layman-dr-w37959337-1985,Arlene Layman Drive bridge,1985,1985,1963,structure,modeled,,,-92.31458,34.80466,180,100.83,aerial-1983,,10807,453668,1985/structures/arlene-layman-dr-w37959337-1985.glb
+asher-avenue-w388142077-1985,Asher Avenue bridge,1985,1985,1980,structure,modeled,,,-92.35318,34.71782,180,84.24,aerial-1983,,5646,258144,1985/structures/asher-avenue-w388142077-1985.glb
 baring-cross-bridge-1985,"Baring Cross Bridge (Missouri Pacific, 1929) with its lift span (as on 17 April 1985)",1985,1985,1929,structure,modeled,,,-92.28186,34.75430,119.5,73.78,aerial-1983,,248506,13906940,1985/structures/baring-cross-bridge-1985.glb
+batesville-pike-over-creek-e8674-1985,Batesville Pike bridge,1985,1985,1983,structure,modeled,,,-92.24116,34.86498,180,87.67,aerial-1983,,4009,178188,1985/structures/batesville-pike-over-creek-e8674-1985.glb
+bridge-w118528847-1985--2,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.27141,34.71138,180,88.55,aerial-1983,,15984,649388,1985/structures/bridge-w118528847-1985--2.glb
+bridge-w118528847-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.27064,34.71357,180,87.13,aerial-1983,,21639,906140,1985/structures/bridge-w118528847-1985.glb
+bridge-w148261933-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.15937,34.78175,180,83.45,aerial-1983,,12502,508052,1985/structures/bridge-w148261933-1985.glb
+bridge-w148261943-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.16396,34.78099,180,85.07,aerial-1983,,9432,394748,1985/structures/bridge-w148261943-1985.glb
+bridge-w148316006-1985,Bridge over East Belt Freeway,1985,1985,1978,structure,modeled,,,-92.27354,34.71038,180,87.2,aerial-1983,,19212,792992,1985/structures/bridge-w148316006-1985.glb
+bridge-w148316283-1-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25427,34.71527,180,83.8,aerial-1983,,17266,749684,1985/structures/bridge-w148316283-1-1985.glb
+bridge-w148316283-2-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25439,34.71382,180,80.1,aerial-1983,,6781,271216,1985/structures/bridge-w148316283-2-1985.glb
+bridge-w148316285-1985--2,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25513,34.71606,180,86.14,aerial-1983,,14085,609444,1985/structures/bridge-w148316285-1985--2.glb
+bridge-w148316285-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25640,34.71763,180,85.44,aerial-1983,,13038,550928,1985/structures/bridge-w148316285-1985.glb
+bridge-w150676993-1985,"Bridge, road not named",1985,1985,1983,structure,modeled,,,-92.25959,34.73404,180,95.83,aerial-1983,,5773,265184,1985/structures/bridge-w150676993-1985.glb
+bridge-w150677016-1985,"Bridge, road not named",1985,1985,1983,structure,modeled,,,-92.26154,34.73366,180,103.24,aerial-1983,,13522,594708,1985/structures/bridge-w150677016-1985.glb
+bridge-w150677018-1985,"Bridge, road not named",1985,1985,1981,structure,modeled,,,-92.26088,34.73639,180,98.85,aerial-1983,,4398,203940,1985/structures/bridge-w150677018-1985.glb
+bridge-w150677023-1985,Bridge over East 17th Street,1985,1985,1981,structure,modeled,,,-92.26334,34.73145,180,91.12,aerial-1983,,4174,167264,1985/structures/bridge-w150677023-1985.glb
+bridge-w182954886-1985--2,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25593,34.71753,180,85.99,aerial-1983,,16572,696868,1985/structures/bridge-w182954886-1985--2.glb
+bridge-w182954886-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25286,34.71676,180,84.31,aerial-1983,,17195,727740,1985/structures/bridge-w182954886-1985.glb
+bridge-w37959326-1985,"Bridge, road not named",1985,1985,1972,structure,modeled,,,-92.33968,34.82162,180,108.75,aerial-1983,,12284,509712,1985/structures/bridge-w37959326-1985.glb
+bridge-w37959330-1985,"Bridge, road not named",1985,1985,1972,structure,modeled,,,-92.34317,34.82321,180,108.69,aerial-1983,,12259,499408,1985/structures/bridge-w37959330-1985.glb
+bridge-w38073196-1985--2,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.27140,34.70741,180,93.19,aerial-1983,,15434,642448,1985/structures/bridge-w38073196-1985--2.glb
+bridge-w38073196-1985--3,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26875,34.70785,180,91.07,aerial-1983,,15546,655740,1985/structures/bridge-w38073196-1985--3.glb
+bridge-w38073196-1985--4,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26668,34.70932,180,83.89,aerial-1983,,15434,627024,1985/structures/bridge-w38073196-1985--4.glb
+bridge-w38073196-1985--5,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26474,34.71093,180,81.48,aerial-1983,,14887,609840,1985/structures/bridge-w38073196-1985--5.glb
+bridge-w38073196-1985,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.27409,34.70787,180,85.11,aerial-1983,,16284,664988,1985/structures/bridge-w38073196-1985.glb
+bridge-w38073212-1-1985--2,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26772,34.70824,180,84.17,aerial-1983,,11440,507652,1985/structures/bridge-w38073212-1-1985--2.glb
+bridge-w38073212-1-1985--3,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26556,34.70956,180,80.55,aerial-1983,,11314,468708,1985/structures/bridge-w38073212-1-1985--3.glb
+bridge-w38073212-1-1985--4,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.26395,34.71143,180,81.25,aerial-1983,,9446,366904,1985/structures/bridge-w38073212-1-1985--4.glb
+bridge-w38073212-1-1985,"Bridge, road not named",1985,1985,1979,structure,modeled,,,-92.27021,34.70900,180,86.62,aerial-1983,,12958,559036,1985/structures/bridge-w38073212-1-1985.glb
+bridge-w38211783-1985,"Bridge, road not named",1985,1985,1983,structure,modeled,,,-92.26198,34.73287,180,95.99,aerial-1983,,9528,432568,1985/structures/bridge-w38211783-1985.glb
+bridge-w38245196-1985,"Bridge, road not named",1985,1985,1963,structure,modeled,,,-92.26120,34.77902,180,91,aerial-1983,,6965,320612,1985/structures/bridge-w38245196-1985.glb
+bridge-w670556349-1985,"Bridge, road not named",1985,1985,1981,structure,modeled,,,-92.41095,34.85245,180,90.31,aerial-1983,,2512,122568,1985/structures/bridge-w670556349-1985.glb
+bridge-w78036926-1985--2,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25237,34.71607,180,80.1,aerial-1983,,12958,537284,1985/structures/bridge-w78036926-1985--2.glb
+bridge-w78036926-1985--3,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.24982,34.71681,180,80.73,aerial-1983,,2018,86348,1985/structures/bridge-w78036926-1985--3.glb
+bridge-w78036926-1985,"Bridge, road not named",1985,1985,1980,structure,modeled,,,-92.25372,34.71414,180,80.05,aerial-1983,,13067,534496,1985/structures/bridge-w78036926-1985.glb
+bridge-w78037143-1985--2,"Bridge, road not named",1985,1985,1977,structure,modeled,,,-92.26551,34.71051,180,82.13,aerial-1983,,20336,828748,1985/structures/bridge-w78037143-1985--2.glb
+bridge-w78037143-1985,"Bridge, road not named",1985,1985,1977,structure,modeled,,,-92.26831,34.70959,180,81.73,aerial-1983,,15253,639184,1985/structures/bridge-w78037143-1985.glb
+bridgeway-road-w51319843-1985,Bridgeway Road bridge,1985,1985,1972,structure,modeled,,,-92.35121,34.81513,180,89.75,aerial-1983,,5896,251228,1985/structures/bridgeway-road-w51319843-1985.glb
+cantrell-over-i-430,Cantrell Road over I-430,1985,1985,1973,structure,modeled,,,-92.39094,34.78821,180,163.27,aerial-1983,,28790,1101888,1985/structures/cantrell-over-i-430.glb
+cantrell-road-w684386809-1985,Cantrell Road bridge,1985,1985,1984,structure,modeled,,,-92.44411,34.80219,180,88.72,aerial-1983,,5256,231320,1985/structures/cantrell-road-w684386809-1985.glb
+cedar-hill-road-w481097824-1985,Cedar Hill Road over the railroad,1985,1985,1972,structure,modeled,,,-92.30826,34.76303,180,87.66,aerial-1983,,9119,412920,1985/structures/cedar-hill-road-w481097824-1985.glb
+center-street-w35740788-1985,Center Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27467,34.73857,180,95.69,aerial-1983,,5781,237188,1985/structures/center-street-w35740788-1985.glb
+chester-street-i-630,South Chester Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.28274,34.74136,180,101.08,aerial-1983,,13290,564340,1985/structures/chester-street-i-630.glb
+colonel-miller-road-over-creek-e14771-1985,Colonel Miller Road bridge,1985,1985,1971,structure,modeled,,,-92.43131,34.68329,180,101.25,aerial-1983,,2653,115792,1985/structures/colonel-miller-road-over-creek-e14771-1985.glb
+commerce-street-w1552410988-1985,Commerce Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.26793,34.73545,180,92.43,aerial-1983,,6181,251224,1985/structures/commerce-street-w1552410988-1985.glb
+converse-dr-w1117847017-1985,Converse Drive bridge,1985,1985,1965,structure,modeled,,,-92.38796,34.76401,180,120.36,aerial-1983,,3468,148692,1985/structures/converse-dr-w1117847017-1985.glb
+crystal-hill-road-w37959332-1985,Crystal Hill Road bridge,1985,1985,1963,structure,modeled,,,-92.33058,34.81724,180,105.42,aerial-1983,,13353,536224,1985/structures/crystal-hill-road-w37959332-1985.glb
+crystal-hill-road-w74481964-1985,Crystal Hill Road bridge,1985,1985,1972,structure,modeled,,,-92.35690,34.81055,180,90.41,aerial-1983,,13068,521160,1985/structures/crystal-hill-road-w74481964-1985.glb
+cumberland-street-w150677792-1985,Cumberland Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27007,34.73693,180,94.62,aerial-1983,,7252,299224,1985/structures/cumberland-street-w150677792-1985.glb
+david-o-dodd-road-w39701405-1985,David O Dodd Road bridge,1985,1985,1972,structure,modeled,,,-92.40382,34.69623,180,108.49,aerial-1983,,9984,395312,1985/structures/david-o-dodd-road-w39701405-1985.glb
+dr-martin-luther-king-dr-w150683898-1985,Dr Martin Luther King Drive over Wilbur D. Mills Freeway,1985,1985,1980,structure,modeled,,,-92.28832,34.74357,180,102.85,aerial-1983,,5818,243624,1985/structures/dr-martin-luther-king-dr-w150683898-1985.glb
+dreher-cut-off-road-w38251586-1985,Dreher Cut-Off Road bridge,1985,1985,1962,structure,modeled,,,-92.26611,34.64319,180,104.79,aerial-1983,,7375,319996,1985/structures/dreher-cut-off-road-w38251586-1985.glb
+east-6th-w37955522-1985,East 6th Street bridge,1985,1985,1981,structure,modeled,,,-92.26286,34.74207,180,96.31,aerial-1983,,22007,1009628,1985/structures/east-6th-w37955522-1985.glb
+east-9th-w37955525-1985,East 9th Street bridge,1985,1985,1981,structure,modeled,,,-92.26235,34.73951,180,94.59,aerial-1983,,7055,284820,1985/structures/east-9th-w37955525-1985.glb
+eureka-garden-road-w49546996-1985,Eureka Garden Road bridge,1985,1985,1962,structure,modeled,,,-92.19024,34.77818,180,84.4,aerial-1983,,6324,264964,1985/structures/eureka-garden-road-w49546996-1985.glb
+fair-park-boulevard-w150704612-1985,Fair Park Boulevard over Wilbur D. Mills Freeway,1985,1985,1965,structure,modeled,,,-92.33440,34.74510,180,112.54,aerial-1983,,4459,208244,1985/structures/fair-park-boulevard-w150704612-1985.glb
+i-30-arkansas-river-bridge--2,I-30 Arkansas River bridge,1985,1985,1961,structure,modeled,,,-92.26254,34.74894,180,91.42,aerial-1983,,22790,982156,1985/structures/i-30-arkansas-river-bridge--2.glb
+i-30-arkansas-river-bridge,I-30 Arkansas River bridge,1985,1985,1961,structure,modeled,,,-92.26243,34.75150,180,87.31,aerial-1983,,26688,1076460,1985/structures/i-30-arkansas-river-bridge.glb
+i-30-bishop-lindsey-avenue,I-30/US 65/US 67/US 167 over Bishop Lindsey Avenue,1985,1985,1961,structure,modeled,,,-92.26211,34.75990,180,85.41,aerial-1983,,11792,464384,1985/structures/i-30-bishop-lindsey-avenue.glb
+i-30-downtown-viaduct,I-30 southbound viaduct over East 2nd Street,1985,1985,1961,structure,modeled,,,-92.26294,34.74582,180,92.02,aerial-1983,,51078,2146124,1985/structures/i-30-downtown-viaduct.glb
+i-30-east-13th-north,I-30/US 65/US 67/US 167 over East 13th Street,1985,1985,1961,structure,modeled,,,-92.26189,34.76599,180,84.27,aerial-1983,,14060,606356,1985/structures/i-30-east-13th-north.glb
+i-30-east-15th-north,I-30/US 65/US 67/US 167 over East 15th Street,1985,1985,1961,structure,modeled,,,-92.26197,34.76821,180,82.9,aerial-1983,,8922,355096,1985/structures/i-30-east-15th-north.glb
+i-30-east-17th,I-30 over East 17th Street,1985,1985,1961,structure,modeled,,,-92.26285,34.73128,180,88.88,aerial-1983,,15560,634676,1985/structures/i-30-east-17th.glb
+i-30-east-19th-north,I-30/US 65/US 67/US 167 over East 19th Street,1985,1985,1961,structure,modeled,,,-92.26182,34.77203,180,85.69,aerial-1983,,11100,466860,1985/structures/i-30-east-19th-north.glb
+i-30-east-broadway,I-30/US 65/US 67/US 167 over East Broadway Street,1985,1985,1961,structure,modeled,,,-92.26239,34.75594,180,86.3,aerial-1983,,10035,409804,1985/structures/i-30-east-broadway.glb
+i-30-exit-loop-over-second-street-1985,I-30 loop over Second Street bridge,1985,1985,1961,structure,modeled,,,-92.26409,34.74620,180,88.29,aerial-1983,,8234,384280,1985/structures/i-30-exit-loop-over-second-street-1985.glb
+i-30-fourche-creek-nb--2,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28440,34.70730,180,86.05,aerial-1983,,10024,419568,1985/structures/i-30-fourche-creek-nb--2.glb
+i-30-fourche-creek-nb--3,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28688,34.70677,180,84.38,aerial-1983,,10609,446160,1985/structures/i-30-fourche-creek-nb--3.glb
+i-30-fourche-creek-nb,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28192,34.70784,180,83.88,aerial-1983,,11072,469748,1985/structures/i-30-fourche-creek-nb.glb
+i-30-fourche-creek-twin-bridges-1961-2--2,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28438,34.70682,180,85.39,aerial-1983,,10150,423060,1985/structures/i-30-fourche-creek-twin-bridges-1961-2--2.glb
+i-30-fourche-creek-twin-bridges-1961-2--3,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28186,34.70735,180,82.95,aerial-1983,,10536,436876,1985/structures/i-30-fourche-creek-twin-bridges-1961-2--3.glb
+i-30-fourche-creek-twin-bridges-1961-2,I-30 Fourche Creek twin bridges over Arch Street,1985,1985,1961,structure,modeled,,,-92.28690,34.70629,180,84.28,aerial-1983,,10464,439984,1985/structures/i-30-fourche-creek-twin-bridges-1961-2.glb
+i-30-frontage-road-w172197428-1985,I-30 Frontage Road bridge,1985,1985,1974,structure,modeled,,,-92.40361,34.66450,180,110.53,aerial-1983,,13210,572508,1985/structures/i-30-frontage-road-w172197428-1985.glb
+i-30-frontage-road-w402677824-1985,I-30 Frontage Road bridge,1985,1985,1975,structure,modeled,,,-92.41700,34.64928,180,91.94,aerial-1983,,2259,100856,1985/structures/i-30-frontage-road-w402677824-1985.glb
+i-30-jfk-fork,US 65 bridge,1985,1985,1961,structure,modeled,,,-92.26093,34.77768,180,85.38,aerial-1983,,8851,390364,1985/structures/i-30-jfk-fork.glb
+i-30-jones-street,I-30/US 65/US 67/US 167 over Sa Jones Drive,1985,1985,1961,structure,modeled,,,-92.26202,34.76191,180,85.85,aerial-1983,,17391,738208,1985/structures/i-30-jones-street.glb
+i-30-loops-second-street,Second Street ramp to I-30 over East 2nd Street,1985,1985,1961,structure,modeled,,,-92.26141,34.74599,180,90.24,aerial-1983,,13094,634536,1985/structures/i-30-loops-second-street.glb
+i-30-north-approach,I-30 over East Washington Avenue and the north approach of the river bridge,1985,1985,1961,structure,modeled,,,-92.26254,34.75344,180,85.58,aerial-1983,,22850,963416,1985/structures/i-30-north-approach.glb
+i-30-railroad-north,I-30/US 65/US 67/US 167 over the railroad,1985,1985,1961,structure,modeled,,,-92.26194,34.76397,180,88.19,aerial-1983,,17504,658428,1985/structures/i-30-railroad-north.glb
+i-30-sb-to-second-street-viaduct-1985,"I-30 Arkansas River bridge, the part over East 2nd Street",1985,1985,1961,structure,modeled,,,-92.26293,34.74674,180,91.99,aerial-1983,,11581,542968,1985/structures/i-30-sb-to-second-street-viaduct-1985.glb
+i-30-to-i-40-over-ditch-1985,I-30 ramp to I-40 over a ditch bridge,1985,1985,1961,structure,modeled,,,-92.25921,34.77566,180,77.87,aerial-1983,,4772,216504,1985/structures/i-30-to-i-40-over-ditch-1985.glb
+i-30-university-eb,I-30 over University Avenue,1985,1985,1960,structure,modeled,,,-92.35503,34.67884,180,97.84,aerial-1983,,6461,270812,1985/structures/i-30-university-eb.glb
+i-30-university-wb,I-30 over University Avenue,1985,1985,1960,structure,modeled,,,-92.35499,34.67927,180,97.49,aerial-1983,,3796,165312,1985/structures/i-30-university-wb.glb
+i-40-us-65-w1338564112-1985,I-40/US 65 bridge,1985,1985,1965,structure,modeled,,,-92.29567,34.78951,180,81.97,aerial-1983,,4888,205680,1985/structures/i-40-us-65-w1338564112-1985.glb
+i-40-us-65-w1338564114-1985,I-40/US 65 bridge,1985,1985,1965,structure,modeled,,,-92.29535,34.78971,180,80.86,aerial-1983,,4908,206036,1985/structures/i-40-us-65-w1338564114-1985.glb
+i-40-us-65-w37958223-1985,I-40/US 65 over Marche Road,1985,1985,1963,structure,modeled,,,-92.35043,34.85542,180,96.74,aerial-1983,,12518,518184,1985/structures/i-40-us-65-w37958223-1985.glb
+i-40-us-65-w37958227-1985,I-40/US 65 over Marche Road,1985,1985,1963,structure,modeled,,,-92.35131,34.85601,180,96.84,aerial-1983,,12873,528904,1985/structures/i-40-us-65-w37958227-1985.glb
+i-40-us-65-w37958523-1985,I-40/US 65 bridge,1985,1985,1963,structure,modeled,,,-92.34760,34.83558,180,82.59,aerial-1983,,3135,135680,1985/structures/i-40-us-65-w37958523-1985.glb
+i-40-us-65-w37958525-1985,I-40/US 65 bridge,1985,1985,1963,structure,modeled,,,-92.34812,34.83548,180,82.57,aerial-1983,,3087,134624,1985/structures/i-40-us-65-w37958525-1985.glb
+i-40-us-65-w51319866-1985,I-40/US 65 bridge,1985,1985,1963,structure,modeled,,,-92.36569,34.87030,180,82.68,aerial-1983,,8564,361248,1985/structures/i-40-us-65-w51319866-1985.glb
+i-40-us-65-w77122115-1985,I-40/US 65 over Mac Arthur Drive,1985,1985,1965,structure,modeled,,,-92.27838,34.78562,180,104.15,aerial-1983,,48239,2008788,1985/structures/i-40-us-65-w77122115-1985.glb
+i-40-us-65-w77820036-1985,I-40/US 65 over Valley View Drive,1985,1985,1965,structure,modeled,,,-92.28784,34.78667,180,91.57,aerial-1983,,13051,534996,1985/structures/i-40-us-65-w77820036-1985.glb
+i-40-w49546344-1985,I-40 over the railroad,1985,1985,1962,structure,modeled,,,-92.21122,34.77955,180,87.89,aerial-1983,,38994,1607468,1985/structures/i-40-w49546344-1985.glb
 i-430-arkansas-river-bridge,I-430 Arkansas River Bridge (1974) (as on 17 April 1985),1985,1985,opened December 1974,structure,modeled,,,-92.37559,34.80045,180,80,osm,yes,6438,440108,1985/structures/i-430-arkansas-river-bridge.glb
+i-430-i-30-ramps,I-430 ramp at I-30 bridge,1985,1985,1974,structure,modeled,,,-92.40241,34.66179,180,110.62,aerial-1983,,9566,396316,1985/structures/i-430-i-30-ramps.glb
+i-430-i-630-nb,I-430 over Hermitage Road,1985,1985,1975,structure,modeled,,,-92.39141,34.74840,180,123.47,aerial-1983,,19593,760216,1985/structures/i-430-i-630-nb.glb
+i-430-i-630-ramps,Bridge over Wilbur D. Mills Freeway,1985,1985,1975,structure,modeled,,,-92.38186,34.74824,180,131.38,aerial-1983,,13197,552192,1985/structures/i-430-i-630-ramps.glb
+i-430-us-70-w110235841-1985,I-430/US 70 over West Baseline Road,1985,1985,1974,structure,modeled,,,-92.40653,34.67092,180,93.81,aerial-1983,,10210,404340,1985/structures/i-430-us-70-w110235841-1985.glb
+i-430-us-70-w893146075-1985,I-430/US 70 bridge,1985,1985,1975,structure,modeled,,,-92.40731,34.67446,180,90.47,aerial-1983,,18153,753768,1985/structures/i-430-us-70-w893146075-1985.glb
+i-430-w110234784-1985,I-430 over West 36th Street,1985,1985,1974,structure,modeled,,,-92.40126,34.72132,180,104.86,aerial-1983,,12458,491152,1985/structures/i-430-w110234784-1985.glb
+i-430-w110235088-1985,I-430 over Colonel Glenn Road,1985,1985,1974,structure,modeled,,,-92.40178,34.71269,180,113.36,aerial-1983,,11998,489428,1985/structures/i-430-w110235088-1985.glb
+i-430-w1107289343-1985,I-430 bridge,1985,1985,1971,structure,modeled,,,-92.35269,34.81400,180,83.45,aerial-1983,,15668,637572,1985/structures/i-430-w1107289343-1985.glb
+i-430-w39699600-1985,I-430 over Breckenridge Drive,1985,1985,1972,structure,modeled,,,-92.39076,34.76335,180,129.47,aerial-1983,,11442,458656,1985/structures/i-430-w39699600-1985.glb
+i-430-w51319641-1985,I-430 over Pleasant Valley Drive,1985,1985,1970,structure,modeled,,,-92.39084,34.78125,180,164.79,aerial-1983,,10899,453584,1985/structures/i-430-w51319641-1985.glb
+i-440-bankhead-wye,Airport Road over East Belt Freeway,1985,1985,1976,structure,modeled,,,-92.22492,34.71725,180,82.72,aerial-1983,,24676,988764,1985/structures/i-440-bankhead-wye.glb
+i-440-england-road,East Belt Freeway over England Road,1985,1985,1979,structure,modeled,,,-92.16997,34.73552,180,84.73,aerial-1983,,18770,735384,1985/structures/i-440-england-road.glb
+i-440-faulkner-lake-road,East Belt Freeway over Faulkner Lake Road,1985,1985,1979,structure,modeled,,,-92.16299,34.74764,180,82.45,aerial-1983,,13113,515588,1985/structures/i-440-faulkner-lake-road.glb
+i-440-fourche-creek-viaduct--10,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.26053,34.71368,180,80.81,aerial-1983,,26654,1010424,1985/structures/i-440-fourche-creek-viaduct--10.glb
+i-440-fourche-creek-viaduct--11,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.26338,34.71343,180,80.86,aerial-1983,,25382,933916,1985/structures/i-440-fourche-creek-viaduct--11.glb
+i-440-fourche-creek-viaduct--12,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.26620,34.71387,180,81.66,aerial-1983,,23570,895024,1985/structures/i-440-fourche-creek-viaduct--12.glb
+i-440-fourche-creek-viaduct--13,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.26901,34.71435,180,87.65,aerial-1983,,23208,895900,1985/structures/i-440-fourche-creek-viaduct--13.glb
+i-440-fourche-creek-viaduct--14,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.27153,34.71333,180,85.32,aerial-1983,,24252,915212,1985/structures/i-440-fourche-creek-viaduct--14.glb
+i-440-fourche-creek-viaduct--2,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.23826,34.71708,180,89.94,aerial-1983,,27836,1048764,1985/structures/i-440-fourche-creek-viaduct--2.glb
+i-440-fourche-creek-viaduct--3,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.24114,34.71711,180,83,aerial-1983,,28208,1057176,1985/structures/i-440-fourche-creek-viaduct--3.glb
+i-440-fourche-creek-viaduct--4,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.24402,34.71709,180,80.58,aerial-1983,,27778,1009780,1985/structures/i-440-fourche-creek-viaduct--4.glb
+i-440-fourche-creek-viaduct--5,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.24690,34.71705,180,80.59,aerial-1983,,27644,1007588,1985/structures/i-440-fourche-creek-viaduct--5.glb
+i-440-fourche-creek-viaduct--6,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.24978,34.71698,180,81.12,aerial-1983,,27842,1079980,1985/structures/i-440-fourche-creek-viaduct--6.glb
+i-440-fourche-creek-viaduct--7,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.25259,34.71649,180,81.32,aerial-1983,,27532,1074664,1985/structures/i-440-fourche-creek-viaduct--7.glb
+i-440-fourche-creek-viaduct--8,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.25524,34.71556,180,83.34,aerial-1983,,27216,1056496,1985/structures/i-440-fourche-creek-viaduct--8.glb
+i-440-fourche-creek-viaduct--9,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.25787,34.71458,180,83.16,aerial-1983,,27996,1078044,1985/structures/i-440-fourche-creek-viaduct--9.glb
+i-440-fourche-creek-viaduct,East Belt Freeway over Frazier Pike,1985,1985,1977,structure,modeled,,,-92.23538,34.71694,180,86.62,aerial-1983,,27859,1019336,1985/structures/i-440-fourche-creek-viaduct.glb
+i-440-fourche-dam-pike,East Belt Freeway over Fourche Dam Pike,1985,1985,1977,structure,modeled,,,-92.18938,34.71603,180,83.07,aerial-1983,,11578,436704,1985/structures/i-440-fourche-dam-pike.glb
+i-440-i-30-east,"Bridge, road not named",1985,1985,1977,structure,modeled,,,-92.26312,34.71214,180,81.26,aerial-1983,,6322,250780,1985/structures/i-440-i-30-east.glb
+i-440-i-30-west,I-440 at I-30 bridge,1985,1985,1977,structure,modeled,,,-92.27091,34.71101,180,87.42,aerial-1983,,11906,482796,1985/structures/i-440-i-30-west.glb
+i-440-lindsey-road,East Belt Freeway over Lindsey Road,1985,1985,1977,structure,modeled,,,-92.21274,34.71669,180,84.95,aerial-1983,,14322,560588,1985/structures/i-440-lindsey-road.glb
+i-440-north-shore--2,East Belt Freeway bridge,1985,1985,1979,structure,modeled,,,-92.16234,34.75753,180,76.42,aerial-1983,,38931,1497600,1985/structures/i-440-north-shore--2.glb
+i-440-north-shore,East Belt Freeway bridge,1985,1985,1979,structure,modeled,,,-92.16245,34.75466,180,76.45,aerial-1983,,41001,1584048,1985/structures/i-440-north-shore.glb
+i-440-port-railroad,East Belt Freeway bridge,1985,1985,1976,structure,modeled,,,-92.21877,34.71655,180,87.56,aerial-1983,,18046,698336,1985/structures/i-440-port-railroad.glb
+i-440-ramp-to-i-30-nb-viaduct-1985--2,I-440 ramp to I-30 bridge,1985,1985,1979,structure,modeled,,,-92.26916,34.71587,180,85.31,aerial-1983,,15595,652152,1985/structures/i-440-ramp-to-i-30-nb-viaduct-1985--2.glb
+i-440-ramp-to-i-30-nb-viaduct-1985,I-440 ramp to I-30 bridge,1985,1985,1979,structure,modeled,,,-92.26661,34.71428,180,84.18,aerial-1983,,16347,675248,1985/structures/i-440-ramp-to-i-30-nb-viaduct-1985.glb
+i-440-river-bridge--2,East Belt Freeway bridge,1985,1985,1982,structure,modeled,,,-92.18024,34.72064,180,94.56,aerial-1983,,20138,796860,1985/structures/i-440-river-bridge--2.glb
+i-440-river-bridge--3,East Belt Freeway bridge,1985,1985,1982,structure,modeled,,,-92.17883,34.72263,180,95.57,aerial-1983,,16476,684556,1985/structures/i-440-river-bridge--3.glb
+i-440-river-bridge--4,East Belt Freeway bridge,1985,1985,1982,structure,modeled,,,-92.17743,34.72462,180,89.97,aerial-1983,,26694,992828,1985/structures/i-440-river-bridge--4.glb
+i-440-river-bridge--5,East Belt Freeway bridge,1985,1985,1982,structure,modeled,,,-92.17602,34.72660,180,82.28,aerial-1983,,27690,1049948,1985/structures/i-440-river-bridge--5.glb
+i-440-river-bridge,East Belt Freeway bridge,1985,1985,1982,structure,modeled,,,-92.18176,34.71871,180,87.85,aerial-1983,,27932,1115128,1985/structures/i-440-river-bridge.glb
+i-440-us-67-fork,Bridge over the railroad,1985,1985,1980,structure,modeled,,,-92.16189,34.77532,180,84.74,aerial-1983,,34272,1362272,1985/structures/i-440-us-67-fork.glb
+i-630-park-street,Wilbur D. Mills Freeway over South Park Street,1985,1985,1980,structure,modeled,,,-92.29746,34.74392,180,99.06,aerial-1983,,9870,394432,1985/structures/i-630-park-street.glb
+i-630-ramp-l,I-630 ramp L over I-30 bridge,1985,1985,1983,structure,modeled,,,-92.26174,34.73420,180,94.58,aerial-1983,,6706,274896,1985/structures/i-630-ramp-l.glb
+i-630-rodney-parham,Wilbur D. Mills Freeway over South Rodney Parham Road,1985,1985,1977,structure,modeled,,,-92.35945,34.74595,180,104.14,aerial-1983,,21095,772584,1985/structures/i-630-rodney-parham.glb
+i-630-university-avenue,Wilbur D. Mills Freeway over South University Avenue,1985,1985,1972,structure,modeled,,,-92.34140,34.74503,180,113.73,aerial-1983,,13736,585504,1985/structures/i-630-university-avenue.glb
+i-630-west-end,Wilbur D. Mills Freeway bridge,1985,1985,1977,structure,modeled,,,-92.36454,34.74663,180,101.91,aerial-1983,,16183,659272,1985/structures/i-630-west-end.glb
+john-barrow-road-w116024693-1985,John Barrow Road bridge,1985,1985,1975,structure,modeled,,,-92.37244,34.75170,180,100.34,aerial-1983,,2545,114756,1985/structures/john-barrow-road-w116024693-1985.glb
+john-barrow-road-w35881742-1985,John Barrow Road over Wilbur D. Mills Freeway,1985,1985,1977,structure,modeled,,,-92.37215,34.74676,180,121.22,aerial-1983,,36039,1469864,1985/structures/john-barrow-road-w35881742-1985.glb
+jonesboro-dr-w150704723-1985,Jonesboro Drive over Wilbur D. Mills Freeway,1985,1985,1965,structure,modeled,,,-92.32927,34.74472,180,117.25,aerial-1983,,6340,278616,1985/structures/jonesboro-dr-w150704723-1985.glb
 junction-bridge-1985,Junction Bridge (1884) with its 1970 lift span (as on 17 April 1985),1985,1985,1884,structure,modeled,,,-92.26640,34.75091,100.5,74.66,aerial-1983,,257792,14858396,1985/structures/junction-bridge-1985.glb
+kanis-road-bridge-over-rock-creek-1961,Kanis Road bridge,1985,1985,1948,structure,modeled,,,-92.45875,34.75958,180,149.05,aerial-1983,,3822,176492,1985/structures/kanis-road-bridge-over-rock-creek-1961.glb
+kanis-road-w152479894-1985,Kanis Road bridge,1985,1985,1974,structure,modeled,,,-92.39111,34.74299,180,145.39,aerial-1983,,11078,424672,1985/structures/kanis-road-w152479894-1985.glb
+kanis-road-w355764459-1985,Kanis Road bridge,1985,1985,1975,structure,modeled,,,-92.42313,34.75531,180,134.07,aerial-1983,,4919,218992,1985/structures/kanis-road-w355764459-1985.glb
+kanis-road-w388142073-1985,Kanis Road bridge,1985,1985,1975,structure,modeled,,,-92.44204,34.75588,180,142.33,aerial-1983,,2347,110216,1985/structures/kanis-road-w388142073-1985.glb
+kelly-road-over-i-40-1985,Kelly Road bridge,1985,1985,1972,structure,modeled,,,-92.34565,34.82705,180,102.22,aerial-1983,,7185,297548,1985/structures/kelly-road-over-i-40-1985.glb
+la-harpe-viaduct,La Harpe Boulevard over the railroad,1985,1985,1956,structure,modeled,,,-92.28333,34.75232,180,90.78,aerial-1983,,7403,302140,1985/structures/la-harpe-viaduct.glb
+lindsey-road-w148315651-1985,Lindsey Road bridge,1985,1985,1969,structure,modeled,,,-92.21358,34.71887,180,79.01,aerial-1983,,8540,359220,1985/structures/lindsey-road-w148315651-1985.glb
+macon-dr-w673666413-1985,Macon Drive bridge,1985,1985,1978,structure,modeled,,,-92.40033,34.76782,180,129.39,aerial-1983,,2720,123640,1985/structures/macon-dr-w673666413-1985.glb
 main-street-bridge-1973,Main Street Bridge (1973) (as on 17 April 1985),1985,1985,1967-1973,structure,modeled,,,-92.26903,34.75058,180,80,aerial-1983,,6654,450996,1985/structures/main-street-bridge-1973.glb
+marche-road-w51319862-1985,Marche Road bridge,1985,1985,1975,structure,modeled,,,-92.36132,34.86730,180,88.44,aerial-1983,,7840,330380,1985/structures/marche-road-w51319862-1985.glb
+marshall-street-w150683903-1985,Marshall Street over Wilbur D. Mills Freeway,1985,1985,1980,structure,modeled,,,-92.29146,34.74384,180,110.3,aerial-1983,,4504,187644,1985/structures/marshall-street-w150683903-1985.glb
+mccain-boulevard-w12934990-1985,McCain Boulevard bridge,1985,1985,1979,structure,modeled,,,-92.22529,34.78987,180,112.92,aerial-1983,,10982,445132,1985/structures/mccain-boulevard-w12934990-1985.glb
 murray-lock-and-dam,Murray Lock and Dam (as on 17 April 1985),1985,1985,in operation October 1968,structure,modeled,,,-92.35795,34.79073,180,78.8,aerial-1983,,3648,257768,1985/structures/murray-lock-and-dam.glb
+north-alexander-road-w1416610875-1985,North Alexander Road bridge,1985,1985,1975,structure,modeled,,,-92.44512,34.63348,180,97.42,aerial-1983,,3857,176236,1985/structures/north-alexander-road-w1416610875-1985.glb
+north-beverly-avenue-w675035281-1985,North Beverly Avenue bridge,1985,1985,1973,structure,modeled,,,-92.21956,34.82283,180,84.41,aerial-1983,,1968,89284,1985/structures/north-beverly-avenue-w675035281-1985.glb
+north-hills-boulevard-w893455391-1985,North Hills Boulevard bridge,1985,1985,1978,structure,modeled,,,-92.23704,34.80380,180,107.5,aerial-1983,,12147,533792,1985/structures/north-hills-boulevard-w893455391-1985.glb
+north-palm-street-w617823563-1985,North Palm Street over the railroad,1985,1985,1975,structure,modeled,,,-92.23718,34.76228,180,76.95,aerial-1983,,1708,72664,1985/structures/north-palm-street-w617823563-1985.glb
+old-shackleford-road-over-brodie-creek-1985,Old Shackleford Road bridge,1985,1985,1975,structure,modeled,,,-92.39513,34.71986,180,94.01,aerial-1983,,1203,53652,1985/structures/old-shackleford-road-over-brodie-creek-1985.glb
+onieda-street-over-creek-e12008-1985,Onieda Street bridge,1985,1985,1975,structure,modeled,,,-92.17235,34.85341,180,76.91,aerial-1983,,2400,104612,1985/structures/onieda-street-over-creek-e12008-1985.glb
+pride-valley-dr-w388142114-1985,Pride Valley Drive bridge,1985,1985,1980,structure,modeled,,,-92.43357,34.75459,180,138.36,aerial-1983,,1374,60316,1985/structures/pride-valley-dr-w388142114-1985.glb
 rock-island-bridge-1985,Rock Island (Choctaw) Bridge (1899) with its lift span (as on 17 April 1985),1985,1985,1899,structure,modeled,,,-92.25874,34.74931,92,76.47,aerial,,336448,20266040,1985/structures/rock-island-bridge-1985.glb
+rodney-parham-i-430,North Rodney Parham Road bridge,1985,1985,1970,structure,modeled,,,-92.39024,34.76851,180,141.85,aerial-1983,,18345,732956,1985/structures/rodney-parham-i-430.glb
+scott-street-w174621732-1985,Scott Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27115,34.73750,180,95,aerial-1983,,6789,288784,1985/structures/scott-street-w174621732-1985.glb
+second-street-ramp-to-i-30-nb-viaduct-1985,Second Street ramp to I-30 over Markham Street,1985,1985,1961,structure,modeled,,,-92.26251,34.74717,180,91.66,aerial-1983,,9313,400752,1985/structures/second-street-ramp-to-i-30-nb-viaduct-1985.glb
+second-street-to-i-30-sb-viaduct-1985,Second Street ramp to I-30 over East 3rd Street,1985,1985,1961,structure,modeled,,,-92.26311,34.74516,180,91.36,aerial-1983,,14099,635904,1985/structures/second-street-to-i-30-sb-viaduct-1985.glb
+second-street-viaduct-east,East 2nd Street bridge,1985,1985,1961,structure,modeled,,,-92.26343,34.74572,180,85.03,aerial-1983,,9155,408600,1985/structures/second-street-viaduct-east.glb
+second-street-viaduct,East 2nd Street viaduct,1985,1985,1961,structure,modeled,,,-92.26512,34.74615,180,89.48,aerial-1983,,28492,1219156,1985/structures/second-street-viaduct.glb
+sibley-hole-road-bridge-1961,Sibley Hole Road bridge,1985,1985,1960,structure,modeled,,,-92.39496,34.66283,180,87.88,aerial-1983,,1569,74944,1985/structures/sibley-hole-road-bridge-1961.glb
+south-battery-street-w150683910-1985,South Battery Street over Wilbur D. Mills Freeway,1985,1985,1980,structure,modeled,,,-92.29385,34.74403,180,114.61,aerial-1983,,6952,279428,1985/structures/south-battery-street-w150683910-1985.glb
+south-bowman-road-w914913063-1985,South Bowman Road bridge,1985,1985,1950,structure,modeled,,,-92.40776,34.73175,180,108.24,aerial-1983,,4094,175448,1985/structures/south-bowman-road-w914913063-1985.glb
+south-bowman-road-w914917763-1985,South Bowman Road bridge,1985,1985,1964,structure,modeled,,,-92.40859,34.71850,180,101.7,aerial-1983,,5715,248640,1985/structures/south-bowman-road-w914917763-1985.glb
+south-broadway-street-w150681368-1985,South Broadway Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27699,34.73926,180,97.03,aerial-1983,,6779,288192,1985/structures/south-broadway-street-w150681368-1985.glb
+south-cedar-street-w150704649-1985,South Cedar Street over Wilbur D. Mills Freeway,1985,1985,1965,structure,modeled,,,-92.31771,34.74450,180,122.69,aerial-1983,,4066,185784,1985/structures/south-cedar-street-w150704649-1985.glb
+south-hughes-street-w182939548-1985,South Hughes Street over Wilbur D. Mills Freeway,1985,1985,1975,structure,modeled,,,-92.35024,34.74551,180,124.18,aerial-1983,,5272,217260,1985/structures/south-hughes-street-w182939548-1985.glb
+south-louisiana-street-w150681136-1985,South Louisiana Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27389,34.73830,180,95.56,aerial-1983,,6335,287520,1985/structures/south-louisiana-street-w150681136-1985.glb
+south-main-street-w150681158-1985,South Main Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27234,34.73786,180,96.44,aerial-1983,,7333,308408,1985/structures/south-main-street-w150681158-1985.glb
+south-pine-street-w150704729-1985,South Pine Street over Wilbur D. Mills Freeway,1985,1985,1965,structure,modeled,,,-92.31662,34.74449,180,118.2,aerial-1983,,4212,189404,1985/structures/south-pine-street-w150704729-1985.glb
+south-shackleford-road-w39150059-1985,South Shackleford Road bridge,1985,1985,1973,structure,modeled,,,-92.39459,34.73578,180,136.32,aerial-1983,,17706,699204,1985/structures/south-shackleford-road-w39150059-1985.glb
+south-shackleford-road-w914913068-1985,South Shackleford Road bridge,1985,1985,1983,structure,modeled,,,-92.39318,34.71837,180,96.56,aerial-1983,,5240,224028,1985/structures/south-shackleford-road-w914913068-1985.glb
+south-state-street-w150680356-1985,South State Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.28047,34.74032,180,103.09,aerial-1983,,7125,296796,1985/structures/south-state-street-w150680356-1985.glb
+south-woodrow-street-w150704739-1985,South Woodrow Street over Wilbur D. Mills Freeway,1985,1985,1967,structure,modeled,,,-92.30563,34.74344,180,99.83,aerial-1983,,5477,249792,1985/structures/south-woodrow-street-w150704739-1985.glb
+springer-boulevard-w148316290-1985,Springer Boulevard bridge,1985,1985,1974,structure,modeled,,,-92.25777,34.71685,180,78.96,aerial-1983,,18281,732900,1985/structures/springer-boulevard-w148316290-1985.glb
+stagecoach-road-bridge-over-brodie-creek-1961,Stagecoach Road bridge,1985,1985,1950,structure,modeled,,,-92.38239,34.70331,180,86.8,aerial-1983,,5001,218748,1985/structures/stagecoach-road-bridge-over-brodie-creek-1961.glb
+stagecoach-road-i-430,Stagecoach Road bridge,1985,1985,1972,structure,modeled,,,-92.40673,34.67896,180,94.43,aerial-1983,,19289,759276,1985/structures/stagecoach-road-i-430.glb
+stagecoach-road-over-fourche-creek-1985,Stagecoach Road bridge,1985,1985,1975,structure,modeled,,,-92.43653,34.64825,180,91.43,aerial-1983,,4359,196472,1985/structures/stagecoach-road-over-fourche-creek-1985.glb
+stagecoach-road-w1042119479-1985,Stagecoach Road bridge,1985,1985,1975,structure,modeled,,,-92.40058,34.68536,180,87,aerial-1983,,2746,124204,1985/structures/stagecoach-road-w1042119479-1985.glb
+sullivan-road-over-creek-e15135-1985,Sullivan Road bridge,1985,1985,1971,structure,modeled,,,-92.46576,34.69451,180,125.2,aerial-1983,,2286,100140,1985/structures/sullivan-road-over-creek-e15135-1985.glb
+sun-valley-road-w673444602-1985,Sun Valley Road bridge,1985,1985,1960,structure,modeled,,,-92.35543,34.74860,180,101.69,aerial-1983,,1793,85328,1985/structures/sun-valley-road-w673444602-1985.glb
+tournament-dr-w77021440-1985,Tournament Drive bridge,1985,1985,1972,structure,modeled,,,-92.32576,34.79892,180,77.28,aerial-1983,,5777,260036,1985/structures/tournament-dr-w77021440-1985.glb
+tully-cove-over-taylor-loop-creek-1985,Tulley Cove bridge,1985,1985,1975,structure,modeled,,,-92.44915,34.80362,180,81.39,aerial-1983,,1192,55724,1985/structures/tully-cove-over-taylor-loop-creek-1985.glb
+us-167-w37963677-1985,US 167 bridge,1985,1985,1962,structure,modeled,,,-92.23212,34.77814,180,86.29,aerial-1983,,9876,425304,1985/structures/us-167-w37963677-1985.glb
+us-167-w50319080-1985,US 167 bridge,1985,1985,1965,structure,modeled,,,-92.23082,34.78018,180,94.07,aerial-1983,,7842,336616,1985/structures/us-167-w50319080-1985.glb
+us-65-us-167-w148316008-1985,US 65/US 167 over the railroad,1985,1985,1960,structure,modeled,,,-92.27088,34.70466,180,86.81,aerial-1983,,18715,766928,1985/structures/us-65-us-167-w148316008-1985.glb
+us-65-us-167-w148316010-1985,US 65/US 167 over the railroad,1985,1985,1960,structure,modeled,,,-92.27015,34.70484,180,86.38,aerial-1983,,22065,910040,1985/structures/us-65-us-167-w148316010-1985.glb
+us-65-us-167-w38073215-1985,"Bridge, road not named",1985,1985,1960,structure,modeled,,,-92.27097,34.70810,180,87.14,aerial-1983,,6939,291660,1985/structures/us-65-us-167-w38073215-1985.glb
+us-65-us-167-w38250806-1985,US 65/US 167 over West Dixon Road,1985,1985,1961,structure,modeled,,,-92.26578,34.67257,180,94.04,aerial-1983,,13898,581180,1985/structures/us-65-us-167-w38250806-1985.glb
+us-65-w38245203-1985,US 65 bridge,1985,1985,1960,structure,modeled,,,-92.26053,34.77598,180,84.72,aerial-1983,,7885,350388,1985/structures/us-65-w38245203-1985.glb
+us-67-sb-lanes-over-redmond-rd-1961-2,US 67 southbound over South Redmond Road,1985,1985,1965,structure,modeled,,,-92.12985,34.86169,180,87.16,aerial-1983,,21565,908720,1985/structures/us-67-sb-lanes-over-redmond-rd-1961-2.glb
+us-67-us-167-w38245195-1985,US 67/US 167 bridge,1985,1985,1960,structure,modeled,,,-92.25834,34.77740,180,85.51,aerial-1983,,9245,400896,1985/structures/us-67-us-167-w38245195-1985.glb
+us-70-w53505283-1985,US 70 over East Belt Freeway,1985,1985,1977,structure,modeled,,,-92.16190,34.77102,180,85.05,aerial-1983,,10011,404112,1985/structures/us-70-w53505283-1985.glb
+us67-hook-over-i40-wb-1985,US 67 to I-40 ramp bridge,1985,1985,1962,structure,modeled,,,-92.22909,34.77845,180,86.54,aerial-1983,,18052,808220,1985/structures/us67-hook-over-i40-wb-1985.glb
+west-11th-w1380982123-1985,West 11th Street over South Summit Street,1985,1985,1930,structure,modeled,,,-92.29522,34.74063,180,113.74,aerial-1983,,5313,220820,1985/structures/west-11th-w1380982123-1985.glb
+west-32nd-w596613804-1985,West 32nd Street bridge,1985,1985,1970,structure,modeled,,,-92.33745,34.72304,180,82.44,aerial-1983,,4749,203712,1985/structures/west-32nd-w596613804-1985.glb
+west-36th-over-creek-e15998-1985,West 36th Street bridge,1985,1985,1978,structure,modeled,,,-92.39894,34.72223,180,96.99,aerial-1983,,2656,127560,1985/structures/west-36th-over-creek-e15998-1985.glb
+west-markham-street-w150955799-1985,West Markham Street bridge,1985,1985,1974,structure,modeled,,,-92.39152,34.75391,180,124.81,aerial-1983,,14286,571440,1985/structures/west-markham-street-w150955799-1985.glb
+west-markham-street-w152479865-1985,West Markham Street bridge,1985,1985,1970,structure,modeled,,,-92.37318,34.75328,180,101.25,aerial-1983,,3241,138072,1985/structures/west-markham-street-w152479865-1985.glb
+west-military-dr-w37959344-1985,West Military Drive bridge,1985,1985,1963,structure,modeled,,,-92.30268,34.79743,180,97.78,aerial-1983,,6932,297232,1985/structures/west-military-dr-w37959344-1985.glb
+wilbur-d-mills-freeway-w150704645-1985,Wilbur D. Mills Freeway over Rice Street,1985,1985,1969,structure,modeled,,,-92.30113,34.74349,180,99.07,aerial-1983,,34759,1413716,1985/structures/wilbur-d-mills-freeway-w150704645-1985.glb
+windchime-avenue-w1198054173-1985,Windchime Avenue bridge,1985,1985,1970,structure,modeled,,,-92.21304,34.82405,180,76.76,aerial-1983,,1902,102856,1985/structures/windchime-avenue-w1198054173-1985.glb
+young-road-w37959336-1985,Young Road bridge,1985,1985,1963,structure,modeled,,,-92.32224,34.81334,180,89.6,aerial-1983,,6581,284360,1985/structures/young-road-w37959336-1985.glb

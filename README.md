@@ -1,6 +1,6 @@
 # Little Rock buildings
 
-3D models of buildings in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 1436 models, all glTF.
+3D models of buildings and bridges in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 1656 models, all glTF.
 
 I'm building a city sim of Little Rock through the years. These are the buildings I've made for it so far. They seemed worth putting out on their own.
 
@@ -13,11 +13,12 @@ I'm building a city sim of Little Rock through the years. These are the building
 | `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 364 |
 | `1913/structures` | the three railroad bridges and a footbridge | 4 |
 | `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 186 |
+| `1939/structures` | a river bridge and two road bridges | 3 |
 | `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 552 |
-| `1961/structures` | four river bridges and the piers of the old footbridge | 5 |
+| `1961/structures` | four river bridges, four creek bridges and the piers of the old footbridge | 9 |
 | `1961/houses` | a sample of houses, with a few garages, sheds and stores | 38 |
 | `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 280 |
-| `1985/structures` | five river bridges and Murray Lock and Dam | 6 |
+| `1985/structures` | five big river bridges, Murray Lock and Dam, and the road bridges: freeways, ramps, viaducts and small creek crossings | 220 |
 
 Each year is really one day: 15 June 1913, 8 November 1939, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.
 
@@ -41,16 +42,18 @@ Some models are solid and some are guesses. If I couldn't find a picture of a bu
 
 Models marked `kit` in the `method` column weren't done one at a time. A kit builds a house (or a small bank, school, church or store) of a given type on the real footprint. The footprint and the number of stories are real. The porch, roof and windows are the kit's.
 
+The 1985 road bridges come from one program too. The length, width, height and curve of each one are its own, from old aerial photos, lidar, the federal bridge inventory and OpenStreetMap. What those don't say is filled in by rule. The beams, columns and railings are standard parts. A long bridge is split into a few files, numbered `--2`, `--3` and so on. The green parts are the grass banks at the ends. The gaps in them are where the road goes, and the road isn't in the file.
+
 Some are simple, but the newest are much more detailed. All of them are flat colors, no textures.
 
 ## The files
 
-- glTF 2.0 binary (`.glb`), one building per file, nothing external. The biggest file is about 1.5 MB and the whole set is about 190 MB.
+- glTF 2.0 binary (`.glb`), one building or bridge per file, nothing external. The biggest file is about 21 MB and the whole set is about 1.7 GB.
 - Units are meters. Y is up.
 - On a building, the front faces +Z. The origin is in the middle of the footprint, with the first floor at y = 0. Foundations go below zero so a building can sit on a slope.
 - Bridges are different. The origin is a point on the bridge, not always the middle, and y = 0 is that bridge's own reference height, not the ground or the water. Piers go well below it.
-- No textures, no images, no UVs. Color comes from each material's base color, or from vertex colors on 189 of the models.
-- Positions, normals and indexed triangles. Half the models are under 3,100 triangles. The newest landmarks run 10,000 to 30,000, and the biggest is about 31,000.
+- No textures, no images, no UVs. Color comes from each material's base color, or from vertex colors on 167 of the models.
+- Positions, normals and indexed triangles. Half the models are under 13,000 triangles. The newest landmarks run a lot higher, and the biggest, the Rock Island Bridge, is about 336,000.
 - One level of detail. No LODs.
 - The three lift bridges in `1985/structures` have a morph target called `raised` that lifts the span.
 
@@ -96,15 +99,15 @@ Any glTF viewer works. Drag a file onto [gltf-viewer.donmccurdy.com](https://glt
 
 ![1913, sheet 1](previews/sheets/1913-01.png)
 
-**1939**, 187 models. Sheets: [1](previews/sheets/1939-01.png) · [2](previews/sheets/1939-02.png) · [3](previews/sheets/1939-03.png) · [4](previews/sheets/1939-04.png) · [5](previews/sheets/1939-05.png) · [6](previews/sheets/1939-06.png) · [7](previews/sheets/1939-07.png)
+**1939**, 189 models. Sheets: [1](previews/sheets/1939-01.png) · [2](previews/sheets/1939-02.png) · [3](previews/sheets/1939-03.png) · [4](previews/sheets/1939-04.png) · [5](previews/sheets/1939-05.png) · [6](previews/sheets/1939-06.png) · [7](previews/sheets/1939-07.png)
 
 ![1939, sheet 1](previews/sheets/1939-01.png)
 
-**1961**, 557 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png) · [10](previews/sheets/1961-10.png) · [11](previews/sheets/1961-11.png) · [12](previews/sheets/1961-12.png) · [13](previews/sheets/1961-13.png) · [14](previews/sheets/1961-14.png) · [15](previews/sheets/1961-15.png) · [16](previews/sheets/1961-16.png) · [17](previews/sheets/1961-17.png) · [18](previews/sheets/1961-18.png) · [19](previews/sheets/1961-19.png)
+**1961**, 561 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png) · [10](previews/sheets/1961-10.png) · [11](previews/sheets/1961-11.png) · [12](previews/sheets/1961-12.png) · [13](previews/sheets/1961-13.png) · [14](previews/sheets/1961-14.png) · [15](previews/sheets/1961-15.png) · [16](previews/sheets/1961-16.png) · [17](previews/sheets/1961-17.png) · [18](previews/sheets/1961-18.png) · [19](previews/sheets/1961-19.png)
 
 ![1961, sheet 1](previews/sheets/1961-01.png)
 
-**1985**, 286 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png) · [9](previews/sheets/1985-09.png) · [10](previews/sheets/1985-10.png)
+**1985**, 500 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png) · [9](previews/sheets/1985-09.png) · [10](previews/sheets/1985-10.png) · [11](previews/sheets/1985-11.png) · [12](previews/sheets/1985-12.png) · [13](previews/sheets/1985-13.png) · [14](previews/sheets/1985-14.png) · [15](previews/sheets/1985-15.png) · [16](previews/sheets/1985-16.png) · [17](previews/sheets/1985-17.png)
 
 ![1985, sheet 1](previews/sheets/1985-01.png)
 
