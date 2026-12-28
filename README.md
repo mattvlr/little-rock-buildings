@@ -1,6 +1,6 @@
 # Little Rock buildings
 
-3D models of buildings and bridges in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 1656 models, all glTF.
+3D models of buildings and bridges in Little Rock and North Little Rock, Arkansas, the way they stood in 1913, 1939, 1961 and 1985. 1663 models, all glTF.
 
 I'm building a city sim of Little Rock through the years. These are the buildings I've made for it so far. They seemed worth putting out on their own.
 
@@ -12,13 +12,13 @@ I'm building a city sim of Little Rock through the years. These are the building
 |---|---|---|
 | `1913/landmarks` | churches, schools, hotels, banks, stores, public buildings | 364 |
 | `1913/structures` | the three railroad bridges and a footbridge | 4 |
-| `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 186 |
-| `1939/structures` | a river bridge and two road bridges | 3 |
+| `1939/landmarks` | the buildings I made just for 1939: Main Street blocks in Little Rock and North Little Rock, the Albert Pike temple, the Terminal Hotel and warehouse, a few schools, the zoo's cat and monkey houses | 189 |
+| `1939/structures` | a river bridge and two road bridges | 4 |
 | `1961/landmarks` | the same kinds of buildings, plus the Capitol, the stadium and the zoo | 552 |
-| `1961/structures` | four river bridges, four creek bridges and the piers of the old footbridge | 9 |
+| `1961/structures` | four river bridges, four creek bridges and the piers of the old footbridge | 10 |
 | `1961/houses` | a sample of houses, with a few garages, sheds and stores | 38 |
-| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 280 |
-| `1985/structures` | five big river bridges, Murray Lock and Dam, and the road bridges: freeways, ramps, viaducts and small creek crossings | 220 |
+| `1985/landmarks` | towers, malls, hospitals, schools, churches, the airport | 281 |
+| `1985/structures` | five big river bridges, Murray Lock and Dam, and the road bridges: freeways, ramps, viaducts and small creek crossings | 221 |
 
 Each year is really one day: 15 June 1913, 8 November 1939, 19 April 1961 and 17 April 1985. A model shows the building the way it was on that day, as best I could work out.
 
@@ -99,15 +99,15 @@ Any glTF viewer works. Drag a file onto [gltf-viewer.donmccurdy.com](https://glt
 
 ![1913, sheet 1](previews/sheets/1913-01.png)
 
-**1939**, 189 models. Sheets: [1](previews/sheets/1939-01.png) · [2](previews/sheets/1939-02.png) · [3](previews/sheets/1939-03.png) · [4](previews/sheets/1939-04.png) · [5](previews/sheets/1939-05.png) · [6](previews/sheets/1939-06.png) · [7](previews/sheets/1939-07.png)
+**1939**, 193 models. Sheets: [1](previews/sheets/1939-01.png) · [2](previews/sheets/1939-02.png) · [3](previews/sheets/1939-03.png) · [4](previews/sheets/1939-04.png) · [5](previews/sheets/1939-05.png) · [6](previews/sheets/1939-06.png) · [7](previews/sheets/1939-07.png)
 
 ![1939, sheet 1](previews/sheets/1939-01.png)
 
-**1961**, 561 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png) · [10](previews/sheets/1961-10.png) · [11](previews/sheets/1961-11.png) · [12](previews/sheets/1961-12.png) · [13](previews/sheets/1961-13.png) · [14](previews/sheets/1961-14.png) · [15](previews/sheets/1961-15.png) · [16](previews/sheets/1961-16.png) · [17](previews/sheets/1961-17.png) · [18](previews/sheets/1961-18.png) · [19](previews/sheets/1961-19.png)
+**1961**, 562 models. Sheets: [1](previews/sheets/1961-01.png) · [2](previews/sheets/1961-02.png) · [3](previews/sheets/1961-03.png) · [4](previews/sheets/1961-04.png) · [5](previews/sheets/1961-05.png) · [6](previews/sheets/1961-06.png) · [7](previews/sheets/1961-07.png) · [8](previews/sheets/1961-08.png) · [9](previews/sheets/1961-09.png) · [10](previews/sheets/1961-10.png) · [11](previews/sheets/1961-11.png) · [12](previews/sheets/1961-12.png) · [13](previews/sheets/1961-13.png) · [14](previews/sheets/1961-14.png) · [15](previews/sheets/1961-15.png) · [16](previews/sheets/1961-16.png) · [17](previews/sheets/1961-17.png) · [18](previews/sheets/1961-18.png) · [19](previews/sheets/1961-19.png)
 
 ![1961, sheet 1](previews/sheets/1961-01.png)
 
-**1985**, 500 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png) · [9](previews/sheets/1985-09.png) · [10](previews/sheets/1985-10.png) · [11](previews/sheets/1985-11.png) · [12](previews/sheets/1985-12.png) · [13](previews/sheets/1985-13.png) · [14](previews/sheets/1985-14.png) · [15](previews/sheets/1985-15.png) · [16](previews/sheets/1985-16.png) · [17](previews/sheets/1985-17.png)
+**1985**, 502 models. Sheets: [1](previews/sheets/1985-01.png) · [2](previews/sheets/1985-02.png) · [3](previews/sheets/1985-03.png) · [4](previews/sheets/1985-04.png) · [5](previews/sheets/1985-05.png) · [6](previews/sheets/1985-06.png) · [7](previews/sheets/1985-07.png) · [8](previews/sheets/1985-08.png) · [9](previews/sheets/1985-09.png) · [10](previews/sheets/1985-10.png) · [11](previews/sheets/1985-11.png) · [12](previews/sheets/1985-12.png) · [13](previews/sheets/1985-13.png) · [14](previews/sheets/1985-14.png) · [15](previews/sheets/1985-15.png) · [16](previews/sheets/1985-16.png) · [17](previews/sheets/1985-17.png)
 
 ![1985, sheet 1](previews/sheets/1985-01.png)
 

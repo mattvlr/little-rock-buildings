@@ -1,5 +1,5 @@
 {
- "count": 1656,
+ "count": 1663,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -446,8 +446,7 @@
    "name": "The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",
    "era": 1913,
    "stands_in": [
-    1913,
-    1939
+    1913
    ],
    "built": "1908",
    "kind": "landmark",
@@ -460,8 +459,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 17127,
-   "bytes": 772660,
+   "triangles": 551843,
+   "bytes": 26710380,
    "file": "1913/landmarks/arkansas-gazette-building.glb"
   },
   {
@@ -1859,8 +1858,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 32058,
-   "bytes": 1374936,
+   "triangles": 505049,
+   "bytes": 18578036,
    "file": "1913/landmarks/ch-first-methodist-1913.glb"
   },
   {
@@ -3206,12 +3205,12 @@
    "style": null,
    "lon": -92.27843,
    "lat": 34.74292,
-   "heading": 279.9,
+   "heading": 278.9,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 12340,
-   "bytes": 560880,
+   "triangles": 137110,
+   "bytes": 6079948,
    "file": "1913/landmarks/first-baptist-church.glb"
   },
   {
@@ -3232,8 +3231,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 22452,
-   "bytes": 1000232,
+   "triangles": 227134,
+   "bytes": 9062544,
    "file": "1913/landmarks/first-lutheran-church.glb"
   },
   {
@@ -4510,8 +4509,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 27197,
-   "bytes": 1092740,
+   "triangles": 267306,
+   "bytes": 11699364,
    "file": "1913/landmarks/lincoln-house.glb"
   },
   {
@@ -5982,12 +5981,12 @@
    "style": null,
    "lon": -92.2744,
    "lat": 34.74791,
-   "heading": 188.4,
+   "heading": 189.1,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 96289,
-   "bytes": 4669168,
+   "triangles": 546344,
+   "bytes": 25148356,
    "file": "1913/landmarks/pulaski-courthouse-1889.glb"
   },
   {
@@ -6756,8 +6755,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 18134,
-   "bytes": 762980,
+   "triangles": 384427,
+   "bytes": 18573552,
    "file": "1913/landmarks/st-andrews-cathedral.glb"
   },
   {
@@ -7147,14 +7146,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.28927,
+   "lon": -92.28886,
    "lat": 34.74659,
    "heading": 92.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 18294,
-   "bytes": 794056,
+   "triangles": 678914,
+   "bytes": 28486952,
    "file": "1913/landmarks/state-capitol.glb"
   },
   {
@@ -7281,12 +7280,12 @@
    "style": null,
    "lon": -92.28557,
    "lat": 34.74994,
-   "heading": 278.0,
+   "heading": 279.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11732,
-   "bytes": 577812,
+   "triangles": 89246,
+   "bytes": 4115180,
    "file": "1913/landmarks/terminal-hotel.glb"
   },
   {
@@ -8393,6 +8392,28 @@
    "file": "1939/landmarks/arkansas-fuel-oil-bulk-station.glb"
   },
   {
+   "id": "arkansas-gazette-building",
+   "name": "The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1908",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27151,
+   "lat": 34.74657,
+   "heading": 189.5,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 551843,
+   "bytes": 26710380,
+   "file": "1939/landmarks/arkansas-gazette-building.glb"
+  },
+  {
    "id": "arkansas-power-light-co",
    "name": "Arkansas Power & Light Co. power house",
    "era": 1939,
@@ -8872,8 +8893,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 34926,
-   "bytes": 1468248,
+   "triangles": 495825,
+   "bytes": 18280672,
    "file": "1939/landmarks/ch-first-methodist-1939.glb"
   },
   {
@@ -9664,8 +9685,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 22460,
-   "bytes": 1004108,
+   "triangles": 228232,
+   "bytes": 9133212,
    "file": "1939/landmarks/first-lutheran-church.glb"
   },
   {
@@ -9689,6 +9710,28 @@
    "triangles": 13397,
    "bytes": 639940,
    "file": "1939/landmarks/first-pentecostal-church.glb"
+  },
+  {
+   "id": "first-presbyterian-church-1921",
+   "name": "First Presbyterian Church (1921)",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1920-1921",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27073,
+   "lat": 34.74096,
+   "heading": 9.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 162517,
+   "bytes": 6859324,
+   "file": "1939/landmarks/first-presbyterian-church-1921.glb"
   },
   {
    "id": "fort-roots-service-row",
@@ -11583,6 +11626,28 @@
    "file": "1939/landmarks/st-andrews-ame-church.glb"
   },
   {
+   "id": "st-andrews-cathedral",
+   "name": "St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 19 April 1961",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1878-81",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.2723,
+   "lat": 34.74248,
+   "heading": 278.8,
+   "elev_m": null,
+   "plan_source": null,
+   "osm": false,
+   "triangles": 384427,
+   "bytes": 18573552,
+   "file": "1939/landmarks/st-andrews-cathedral.glb"
+  },
+  {
    "id": "st-bartholomew-catholic-school-church",
    "name": "St. Bartholomew Catholic School",
    "era": 1939,
@@ -11860,12 +11925,12 @@
    "style": null,
    "lon": -92.28557,
    "lat": 34.74994,
-   "heading": 278.0,
+   "heading": 279.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11732,
-   "bytes": 577812,
+   "triangles": 89246,
+   "bytes": 4115180,
    "file": "1939/landmarks/terminal-hotel.glb"
   },
   {
@@ -12241,6 +12306,28 @@
    "triangles": 4534,
    "bytes": 205288,
    "file": "1939/structures/arch-street-bridge-over-fourche-creek-1939.glb"
+  },
+  {
+   "id": "cantrell-road-viaduct-1961",
+   "name": "Cantrell Road viaduct",
+   "era": 1939,
+   "stands_in": [
+    1939
+   ],
+   "built": "1930",
+   "kind": "structure",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29305,
+   "lat": 34.75427,
+   "heading": 180.0,
+   "elev_m": 71.14,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 30298,
+   "bytes": 1164292,
+   "file": "1939/structures/cantrell-road-viaduct-1961.glb"
   },
   {
    "id": "rock-island-bridge",
@@ -13753,8 +13840,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 16675,
-   "bytes": 752624,
+   "triangles": 553442,
+   "bytes": 26761464,
    "file": "1961/landmarks/arkansas-gazette-building.glb"
   },
   {
@@ -15665,8 +15752,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 44076,
-   "bytes": 1806292,
+   "triangles": 567237,
+   "bytes": 21034080,
    "file": "1961/landmarks/ch-first-methodist-1961.glb"
   },
   {
@@ -16771,8 +16858,8 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27084,
-   "lat": 34.74738,
+   "lon": -92.27085,
+   "lat": 34.74697,
    "heading": 98.8,
    "elev_m": null,
    "plan_source": "sanborn",
@@ -17843,12 +17930,12 @@
    "style": null,
    "lon": -92.27843,
    "lat": 34.74292,
-   "heading": 279.9,
+   "heading": 278.9,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 12810,
-   "bytes": 578696,
+   "triangles": 143514,
+   "bytes": 6364112,
    "file": "1961/landmarks/first-baptist-church.glb"
   },
   {
@@ -17938,8 +18025,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 24534,
-   "bytes": 1090356,
+   "triangles": 238277,
+   "bytes": 9585644,
    "file": "1961/landmarks/first-lutheran-church.glb"
   },
   {
@@ -17966,26 +18053,25 @@
   },
   {
    "id": "first-presbyterian-church-1921",
-   "name": "First Presbyterian Church (John Parks Almand, 1921), as on 19 April 1961",
+   "name": "First Presbyterian Church (1921)",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
-   "built": "1921",
+   "built": "1920-1921",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.27074,
-   "lat": 34.7408,
-   "heading": 8.0,
+   "lon": -92.27073,
+   "lat": 34.74096,
+   "heading": 9.3,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 5419,
-   "bytes": 343124,
+   "triangles": 172977,
+   "bytes": 7327696,
    "file": "1961/landmarks/first-presbyterian-church-1921.glb"
   },
   {
@@ -18761,7 +18847,7 @@
   },
   {
    "id": "glenn-hotel",
-   "name": "Glenn Hotel",
+   "name": "Palace Hotel",
    "era": 1961,
    "stands_in": [
     1939,
@@ -19962,8 +20048,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 27197,
-   "bytes": 1092740,
+   "triangles": 267306,
+   "bytes": 11699364,
    "file": "1961/landmarks/lincoln-house.glb"
   },
   {
@@ -21257,8 +21343,7 @@
    "era": 1961,
    "stands_in": [
     1939,
-    1961,
-    1985
+    1961
    ],
    "built": "1929",
    "kind": "landmark",
@@ -21271,8 +21356,8 @@
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11694,
-   "bytes": 531644,
+   "triangles": 262935,
+   "bytes": 9181960,
    "file": "1961/landmarks/moore-building.glb"
   },
   {
@@ -22467,12 +22552,12 @@
   },
   {
    "id": "pulaski-county-detention-home-1961",
-   "name": "Pulaski County Detention Home, later building",
+   "name": "Empire Life Insurance Company of America Building",
    "era": 1961,
    "stands_in": [
     1961
    ],
-   "built": null,
+   "built": "1959-1960",
    "kind": "landmark",
    "method": "modeled",
    "confidence": null,
@@ -22525,12 +22610,12 @@
    "style": null,
    "lon": -92.2744,
    "lat": 34.74791,
-   "heading": 188.4,
+   "heading": 189.1,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 96289,
-   "bytes": 4669168,
+   "triangles": 546344,
+   "bytes": 25148356,
    "file": "1961/landmarks/pulaski-courthouse-1889.glb"
   },
   {
@@ -22803,7 +22888,7 @@
    "lat": 34.73782,
    "heading": 9.0,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 12346,
    "bytes": 580432,
@@ -23828,7 +23913,6 @@
    "name": "St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 19 April 1961",
    "era": 1961,
    "stands_in": [
-    1939,
     1961,
     1985
    ],
@@ -23841,10 +23925,10 @@
    "lat": 34.74248,
    "heading": 278.8,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": null,
    "osm": false,
-   "triangles": 18134,
-   "bytes": 762980,
+   "triangles": 384427,
+   "bytes": 18573556,
    "file": "1961/landmarks/st-andrews-cathedral.glb"
   },
   {
@@ -24046,7 +24130,7 @@
    "lat": 34.73328,
    "heading": 7.9,
    "elev_m": null,
-   "plan_source": "aerial-1960",
+   "plan_source": "sanborn",
    "osm": false,
    "triangles": 5656,
    "bytes": 280064,
@@ -24122,7 +24206,7 @@
   },
   {
    "id": "state-capitol",
-   "name": "The Arkansas State Capitol (1899-1915), as on 19 April 1961",
+   "name": "The Arkansas State Capitol (1899-1915)",
    "era": 1961,
    "stands_in": [
     1939,
@@ -24134,14 +24218,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.2891,
-   "lat": 34.7466,
+   "lon": -92.28886,
+   "lat": 34.74659,
    "heading": 92.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11038,
-   "bytes": 469340,
+   "triangles": 720474,
+   "bytes": 30144148,
    "file": "1961/landmarks/state-capitol.glb"
   },
   {
@@ -24410,12 +24494,12 @@
    "style": null,
    "lon": -92.28557,
    "lat": 34.74994,
-   "heading": 278.0,
+   "heading": 279.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11542,
-   "bytes": 567540,
+   "triangles": 74804,
+   "bytes": 3620756,
    "file": "1961/landmarks/terminal-hotel.glb"
   },
   {
@@ -25915,6 +25999,28 @@
    "triangles": 90970,
    "bytes": 4577392,
    "file": "1961/structures/broadway-bridge-1923.glb"
+  },
+  {
+   "id": "cantrell-road-viaduct-1961",
+   "name": "Cantrell Road viaduct",
+   "era": 1961,
+   "stands_in": [
+    1961
+   ],
+   "built": "1930",
+   "kind": "structure",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29305,
+   "lat": 34.75427,
+   "heading": 180.0,
+   "elev_m": 71.14,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 30298,
+   "bytes": 1164292,
+   "file": "1961/structures/cantrell-road-viaduct-1961.glb"
   },
   {
    "id": "hillcrest-footbridge-piers-1961",
@@ -29373,6 +29479,28 @@
    "file": "1985/landmarks/mills-school.glb"
   },
   {
+   "id": "moore-building",
+   "name": "Moore Building, Center Street at West Sixth (1929)",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1929",
+   "kind": "landmark",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.27333,
+   "lat": 34.74362,
+   "heading": 189.3,
+   "elev_m": null,
+   "plan_source": "sanborn",
+   "osm": false,
+   "triangles": 272879,
+   "bytes": 9614768,
+   "file": "1985/landmarks/moore-building.glb"
+  },
+  {
    "id": "mosaic-templars-temple",
    "name": "Mosaic Templars of America National Grand Temple (1913), the 1918 annex gone (burned 1984), as on 17 April 1985",
    "era": 1985,
@@ -30420,12 +30548,12 @@
    "style": null,
    "lon": -92.2744,
    "lat": 34.74791,
-   "heading": 188.4,
+   "heading": 189.1,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": null,
    "osm": false,
-   "triangles": 80641,
-   "bytes": 3912900,
+   "triangles": 493547,
+   "bytes": 22867788,
    "file": "1985/landmarks/pulaski-courthouse-1889-1985.glb"
   },
   {
@@ -30598,7 +30726,7 @@
    "lat": 34.73782,
    "heading": 9.0,
    "elev_m": null,
-   "plan_source": "sanborn",
+   "plan_source": "aerial-1960",
    "osm": false,
    "triangles": 12346,
    "bytes": 580416,
@@ -31322,12 +31450,12 @@
    "style": null,
    "lon": -92.28557,
    "lat": 34.74994,
-   "heading": 278.0,
+   "heading": 279.2,
    "elev_m": null,
    "plan_source": "sanborn",
    "osm": false,
-   "triangles": 11442,
-   "bytes": 560396,
+   "triangles": 87984,
+   "bytes": 4053928,
    "file": "1985/landmarks/terminal-hotel.glb"
   },
   {
@@ -32182,10 +32310,10 @@
    "lat": 34.74473,
    "heading": 189.4,
    "elev_m": null,
-   "plan_source": null,
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 15980,
-   "bytes": 738268,
+   "triangles": 51626,
+   "bytes": 2287208,
    "file": "1985/landmarks/worthen-bank-building.glb"
   },
   {
@@ -33199,6 +33327,28 @@
    "triangles": 28790,
    "bytes": 1101888,
    "file": "1985/structures/cantrell-over-i-430.glb"
+  },
+  {
+   "id": "cantrell-road-viaduct-1961",
+   "name": "Cantrell Road viaduct",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1930",
+   "kind": "structure",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29305,
+   "lat": 34.75427,
+   "heading": 180.0,
+   "elev_m": 71.14,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 33292,
+   "bytes": 1298072,
+   "file": "1985/structures/cantrell-road-viaduct-1961.glb"
   },
   {
    "id": "cantrell-road-w684386809-1985",
@@ -34444,14 +34594,14 @@
    "method": "modeled",
    "confidence": null,
    "style": null,
-   "lon": -92.39141,
+   "lon": -92.39145,
    "lat": 34.7484,
    "heading": 180.0,
-   "elev_m": 123.47,
+   "elev_m": 123.46,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 19593,
-   "bytes": 760216,
+   "triangles": 23259,
+   "bytes": 906984,
    "file": "1985/structures/i-430-i-630-nb.glb"
   },
   {

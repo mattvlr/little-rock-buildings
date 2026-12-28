@@ -19,7 +19,7 @@ arkansas-baptist-college-main,"Arkansas Baptist College, the Main Building (1893
 arkansas-cold-storage-co-1913,"Arkansas Cold Storage Co. and Merchants Lighting Co., Electric Plant, Ice Plant and Cold Storage",1913,1913,by 1913,landmark,modeled,,,-92.26601,34.74835,195,,sanborn,,16944,804736,1913/landmarks/arkansas-cold-storage-co-1913.glb
 arkansas-cotton-oil-co-mill,Arkansas Cotton Oil Co. Cotton Oil Mill (Little Rock Mill),1913,1913,,landmark,modeled,,,-92.26865,34.76251,214,,sanborn,,23593,1130300,1913/landmarks/arkansas-cotton-oil-co-mill.glb
 arkansas-foundry,"Arkansas Foundry Co., East 4th Street",1913,1913,by 1913,landmark,modeled,,,-92.26177,34.74405,0,,sanborn,,42177,2059092,1913/landmarks/arkansas-foundry.glb
-arkansas-gazette-building,"The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",1913,1913;1939,1908,landmark,modeled,,,-92.27151,34.74657,189.5,,sanborn,,17127,772660,1913/landmarks/arkansas-gazette-building.glb
+arkansas-gazette-building,"The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",1913,1913,1908,landmark,modeled,,,-92.27151,34.74657,189.5,,sanborn,,551843,26710380,1913/landmarks/arkansas-gazette-building.glb
 arkansas-power-light-co,Little Rock Railway & Electric Co. power house,1913,1913,by 1904,landmark,modeled,,,-92.27645,34.75021,189.4,,sanborn,,25261,1116736,1913/landmarks/arkansas-power-light-co.glb
 arkansas-school-for-the-blind-1913,"Arkansas School for the Blind, main building (1868-85), 18th and Center",1913,1913,1868,landmark,modeled,,,-92.27613,34.73116,0,,sanborn,,1828,114988,1913/landmarks/arkansas-school-for-the-blind-1913.glb
 arkansas-state-hospital-main-building,Arkansas State Hospital for Nervous Diseases,1913,1913,1883,landmark,modeled,,,-92.32139,34.74914,90,,sanborn,,220969,10137960,1913/landmarks/arkansas-state-hospital-main-building.glb
@@ -82,7 +82,7 @@ ch-first-church-of-christ-scientist-1913,"First Church of Christ, Scientist, 20t
 ch-first-congregational-1913,"First Congregational Church, 9th and Gaines (the frame chapel beside its unfinished brick successor)",1913,1913,,landmark,modeled,low,,-92.28003,34.74107,279.3,,sanborn,,3940,246696,1913/landmarks/ch-first-congregational-1913.glb
 ch-first-congregational-pulaski-heights-1913,"First Congregational Church, Kavanaugh Boulevard, Pulaski Heights (concrete block)",1913,1913;1939,,landmark,modeled,low,,-92.31782,34.75695,182.2,,sanborn,,5796,371768,1913/landmarks/ch-first-congregational-pulaski-heights-1913.glb
 ch-first-german-evangelical-1913,"First German Evangelical Church, East 8th Street (the frame church beside the Lutheran school)",1913,1913;1939,,landmark,modeled,low,,-92.26824,34.74114,98.8,,sanborn,,4798,300372,1913/landmarks/ch-first-german-evangelical-1913.glb
-ch-first-methodist-1913,"First Methodist Episcopal Church, South (8th and Center)",1913,1913,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,32058,1374936,1913/landmarks/ch-first-methodist-1913.glb
+ch-first-methodist-1913,"First Methodist Episcopal Church, South (8th and Center)",1913,1913,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,505049,18578036,1913/landmarks/ch-first-methodist-1913.glb
 ch-first-methodist-nlr-1913,"First M.E. Church, South, North Maple, North Little Rock (June 1913)",1913,1913,1913,landmark,modeled,,,-92.26873,34.75647,270.8,,sanborn,,21801,1003856,1913/landmarks/ch-first-methodist-nlr-1913.glb
 ch-first-presbyterian-argenta-1913,"First Presbyterian Church, 4th and Maple, Argenta (the frame church)",1913,1913,,landmark,modeled,low,,-92.26912,34.75731,90,,sanborn,,4224,265704,1913/landmarks/ch-first-presbyterian-argenta-1913.glb
 ch-gardner-memorial-1913,"Gardner Memorial M.E. Church, South, 18th and Schaer, North Little Rock",1913,1913,by 1913,landmark,modeled,,,-92.27755,34.77212,91,,sanborn,,20536,1055552,1913/landmarks/ch-gardner-memorial-1913.glb
@@ -143,8 +143,8 @@ enterprise-lumber-co,Enterprise Lumber Co. yard and planing mill,1913,1913,,land
 faucette-building,"Faucette Building, Main Street at East Fourth, North Little Rock (1890-91)",1913,1913,1891,landmark,modeled,,,-92.26747,34.75721,271,,sanborn,,10955,530796,1913/landmarks/faucette-building.glb
 fire-department-hose-company-no-6,Fire Department Hose Company No. 6,1913,1913,,landmark,modeled,,,-92.27981,34.72647,272.4,,sanborn,,6399,314500,1913/landmarks/fire-department-hose-company-no-6.glb
 fire-station-no-5,Fire Department Station No. 5,1913,1913,,landmark,modeled,,,-92.28693,34.73717,9,,sanborn,,13668,650696,1913/landmarks/fire-station-no-5.glb
-first-baptist-church,"First Missionary Baptist Church (1882), S Gaines at W 7th, south-east corner",1913,1913,1882,landmark,modeled,,,-92.27843,34.74292,279.9,,sanborn,,12340,560880,1913/landmarks/first-baptist-church.glb
-first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1913,1913,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,22452,1000232,1913/landmarks/first-lutheran-church.glb
+first-baptist-church,"First Missionary Baptist Church (1882), S Gaines at W 7th, south-east corner",1913,1913,1882,landmark,modeled,,,-92.27843,34.74292,278.9,,sanborn,,137110,6079948,1913/landmarks/first-baptist-church.glb
+first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1913,1913,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,227134,9062544,1913/landmarks/first-lutheran-church.glb
 first-presbyterian-1913,"First Presbyterian Church, brick, with a corner tower and spire, at 5th and Scott, as in June 1913",1913,1913,1869,landmark,modeled,,,-92.27018,34.74426,98.8,,sanborn,,23073,1059616,1913/landmarks/first-presbyterian-1913.glb
 fones-bros-warehouse-no-2,Fones Bros. Hardware Warehouse No. 2,1913,1913,,landmark,modeled,,,-92.27090,34.74926,188.7,,sanborn,,40706,1847500,1913/landmarks/fones-bros-warehouse-no-2.glb
 fones-bros-wholesale-hardware,"Fones Bros. Wholesale Hardware, with the C. J. Lincoln Company wholesale drug house, N. Main and Markham, as in June 1913",1913,1913,,landmark,modeled,,,-92.27030,34.74882,98.8,,sanborn,,33556,1572128,1913/landmarks/fones-bros-wholesale-hardware.glb
@@ -202,7 +202,7 @@ kindervater-s-butcher-shop,"Kindervater's Butcher Shop block, East 9th Street",1
 knights-of-columbus-club-rooms,K of C Club Rooms,1913,1913,1913,landmark,modeled,,,-92.26998,34.74254,279.3,,sanborn,,13021,622408,1913/landmarks/knights-of-columbus-club-rooms.glb
 kramer-school-1913,"Fred Kramer School (1895), Sherman, with its entrance tower, as in 1913",1913,1913,1895,landmark,modeled,,,-92.26522,34.74093,272,,sanborn,,45617,1998852,1913/landmarks/kramer-school-1913.glb
 lincoln-building,"Lincoln Building, South Main Street at Fifteenth (1905)",1913,1913,1905,landmark,modeled,,,-92.27275,34.73448,279.5,,sanborn,,11691,588152,1913/landmarks/lincoln-building.glb
-lincoln-house,Lincoln House,1913,1913,1872-78,landmark,modeled,,,-92.26889,34.74165,9,,sanborn,,27197,1092740,1913/landmarks/lincoln-house.glb
+lincoln-house,Lincoln House,1913,1913,1872-78,landmark,modeled,,,-92.26889,34.74165,9,,sanborn,,267306,11699364,1913/landmarks/lincoln-house.glb
 lincoln-theater,"Lincoln Theater, canvas roof",1913,1913,,landmark,modeled,,,-92.28395,34.74203,189.3,,sanborn,,8842,386348,1913/landmarks/lincoln-theater.glb
 lindell-hotel,Lindell Hotel,1913,1913,,landmark,modeled,,,-92.27207,34.74610,99.5,,sanborn,,13481,691344,1913/landmarks/lindell-hotel.glb
 little-rock-brewing-ice-company-brewhouse-1913,Little Rock Brewing & Ice Company brewery,1913,1913,1898,landmark,modeled,,,-92.26018,34.74616,91,,sanborn,,37707,1513696,1913/landmarks/little-rock-brewing-ice-company-brewhouse-1913.glb
@@ -269,7 +269,7 @@ presbyterian-mission-1913,"Presbyterian Mission, West 7th Street at Thayer",1913
 primary-school-1913,"Primary School beside the H. W. Gibbs School, 17th and Ringo",1913,1913,by 1913,landmark,modeled,,,-92.28642,34.73289,279.4,,sanborn,,626,45112,1913/landmarks/primary-school-1913.glb
 public-library-1913,"Little Rock Public Library (the Carnegie library), Seventh and Louisiana Streets",1913,1913,1910,landmark,modeled,,,-92.27303,34.74209,99.6,,sanborn,,12717,546788,1913/landmarks/public-library-1913.glb
 pulaski-county-jail,Pulaski County Jail,1913,1913,by 1886,landmark,modeled,,,-92.27328,34.74961,189.4,,sanborn,,22332,1025348,1913/landmarks/pulaski-county-jail.glb
-pulaski-courthouse-1889,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",1913,1913,1887-89,landmark,modeled,,,-92.27440,34.74791,188.4,,sanborn,,96289,4669168,1913/landmarks/pulaski-courthouse-1889.glb
+pulaski-courthouse-1889,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",1913,1913,1887-89,landmark,modeled,,,-92.27440,34.74791,189.1,,sanborn,,546344,25148356,1913/landmarks/pulaski-courthouse-1889.glb
 pulaski-courthouse-1914-site-1913,"Pulaski County Courthouse, the Mann building under construction, June 1913",1913,1913,1913-14,landmark,modeled,,,-92.27434,34.74830,8.8,,sanborn,,316,23428,1913/landmarks/pulaski-courthouse-1914-site-1913.glb
 pulaski-gas-light-co-gas-plant-1913,Pulaski Gas Light Co. gas works,1913,1913,standing in June 1913,landmark,modeled,,,-92.26767,34.74872,188.2,,sanborn,,69671,3280520,1913/landmarks/pulaski-gas-light-co-gas-plant-1913.glb
 pulaski-heights-school-1913,Pulaski Heights Public School,1913,1913,c.1905,landmark,modeled,,,-92.31586,34.75407,182,,sanborn,,289,22992,1913/landmarks/pulaski-heights-school-1913.glb
@@ -304,7 +304,7 @@ southwestern-telegraph-and-telephone-company-building,Southwestern Telegraph & T
 southwestern-telephone-material-yard,Southwestern Telegr. & Teleph. Co. Material Yard (Material Storage),1913,1913,,landmark,modeled,,,-92.27736,34.74321,279.4,,sanborn,,25506,1214204,1913/landmarks/southwestern-telephone-material-yard.glb
 spear-hart-warehouse-1913,Spear-Hart Oil Co. warehouses,1913,1913,,landmark,modeled,,,-92.25442,34.73322,181.8,,sanborn,,32326,1517584,1913/landmarks/spear-hart-warehouse-1913.glb
 sperindio-hotel,Sperindio Hotel,1913,1913,1873,landmark,modeled,,,-92.27124,34.74710,9.4,,sanborn,,28616,1203392,1913/landmarks/sperindio-hotel.glb
-st-andrews-cathedral,"St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 15 June 1913",1913,1913,1878-81,landmark,modeled,,,-92.27230,34.74248,278.8,,sanborn,,18134,762980,1913/landmarks/st-andrews-cathedral.glb
+st-andrews-cathedral,"St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 15 June 1913",1913,1913,1878-81,landmark,modeled,,,-92.27230,34.74248,278.8,,sanborn,,384427,18573552,1913/landmarks/st-andrews-cathedral.glb
 st-bartholomew-catholic-school-church,St. Bartholomew Catholic School & Church,1913,1913,before 1913,landmark,modeled,,,-92.29173,34.73500,272.4,,sanborn,,8800,385200,1913/landmarks/st-bartholomew-catholic-school-church.glb
 st-edward-church,"St Edward Catholic Church (Charles L. Thompson, 1901-05), E 9th and Sherman",1913,1913,1901-05,landmark,modeled,,,-92.26532,34.73976,271.6,,sanborn,,33503,1495776,1913/landmarks/st-edward-church.glb
 st-elmo-flats,St. Elmo Flats,1913,1913,,landmark,modeled,,,,,,,sanborn,,16702,755980,1913/landmarks/st-elmo-flats.glb
@@ -322,13 +322,13 @@ st-pauls-german-evangelical-school-1913,"St. Paul's German Evangelical School, 1
 st-philip-s-episcopal-church,"St. Phillips Church (Episcopal), S. Gaines",1913,1913,,landmark,modeled,,,-92.27908,34.74055,279.3,,sanborn,,6657,280392,1913/landmarks/st-philip-s-episcopal-church.glb
 star-cafe-mayo-hotel-block,Star Cafe / Mayo Hotel block,1913,1913,,landmark,modeled,,,-92.28325,34.74976,9.9,,sanborn,,9082,428124,1913/landmarks/star-cafe-mayo-hotel-block.glb
 state-blind-school-colored-1913,"State Blind School, 19th and Wolfe",1913,1913,by 1913,landmark,kit,low,,-92.29421,34.74101,180,,sanborn,,1404,97828,1913/landmarks/state-blind-school-colored-1913.glb
-state-capitol,The Arkansas State Capitol (1899-1915),1913,1913,1899-1915,landmark,modeled,,,-92.28927,34.74659,92.2,,sanborn,,18294,794056,1913/landmarks/state-capitol.glb
+state-capitol,The Arkansas State Capitol (1899-1915),1913,1913,1899-1915,landmark,modeled,,,-92.28886,34.74659,92.2,,sanborn,,678914,28486952,1913/landmarks/state-capitol.glb
 state-hospital-infirmary,Infirmary of the State Hospital for Nervous Diseases,1913,1913,,landmark,modeled,,,-92.32338,34.74935,2.2,,sanborn,,66680,2779836,1913/landmarks/state-hospital-infirmary.glb
 taylor-building,"Taylor Building, Main Street (c.1900)",1913,1913,c.1900,landmark,modeled,,,-92.27111,34.74593,99.1,,sanborn,,11653,586644,1913/landmarks/taylor-building.glb
 temple-bnai-israel-1913,"Temple B'nai Israel, Capitol Avenue and Broadway",1913,1913,1897,landmark,modeled,,,-92.27562,34.74501,279.2,,sanborn,,30760,1231692,1913/landmarks/temple-bnai-israel-1913.glb
 temporary-home,Temporary Home,1913,1913,,landmark,modeled,,,-92.31427,34.74135,182.9,,sanborn,,9026,481688,1913/landmarks/temporary-home.glb
 tennis-club-house-1913,Tennis Club House,1913,1913,,landmark,modeled,,,-92.29010,34.74391,272.2,,sanborn,,7242,373536,1913/landmarks/tennis-club-house-1913.glb
-terminal-hotel,"The Terminal Hotel, Markham and Victory",1913,1913,c.1905-09,landmark,modeled,,,-92.28557,34.74994,278,,sanborn,,11732,577812,1913/landmarks/terminal-hotel.glb
+terminal-hotel,"The Terminal Hotel, Markham and Victory",1913,1913,c.1905-09,landmark,modeled,,,-92.28557,34.74994,279.2,,sanborn,,89246,4115180,1913/landmarks/terminal-hotel.glb
 terry-dairy-co,Terry Dairy Co.,1913,1913,1913,landmark,modeled,,,-92.27227,34.73127,272,,sanborn,,12386,612516,1913/landmarks/terry-dairy-co.glb
 terry-house,"William L. Terry House (early 1880s), Scott",1913,1913,early 1880s,landmark,modeled,,,,,,,sanborn,,49502,1881304,1913/landmarks/terry-house.glb
 the-park-theatre-1913,"The Park Theatre (the Palace Theatre from its opening on 1 June 1914), Capitol Avenue at Spring Street",1913,1913,1913-14,landmark,modeled,,,-92.27442,34.74492,189.5,,sanborn,,11486,517660,1913/landmarks/the-park-theatre-1913.glb
@@ -379,6 +379,7 @@ argenta-high-school-1939,"Argenta High School (1912-13; auditorium 1915; gymnasi
 arkansas-childrens-hospital,Arkansas Children's Home & Hospital,1939,1939,1923-24,landmark,modeled,,,-92.29304,34.74327,2.3,,sanborn,,37307,1618712,1939/landmarks/arkansas-childrens-hospital.glb
 arkansas-fertilizer-co,"Arkansas Fertilizer Co. fertilizer plant (division of Mathieson Chemical Corp. by 1950), North Little Rock",1939,1939,by 1939,landmark,modeled,,,-92.24179,34.75773,181,,sanborn,,96167,3918236,1939/landmarks/arkansas-fertilizer-co.glb
 arkansas-fuel-oil-bulk-station,Arkansas Fuel Oil Co. bulk oil station,1939,1939,,landmark,modeled,,,-92.25544,34.73988,55,,sanborn,,21564,847116,1939/landmarks/arkansas-fuel-oil-bulk-station.glb
+arkansas-gazette-building,"The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",1939,1939,1908,landmark,modeled,,,-92.27151,34.74657,189.5,,sanborn,,551843,26710380,1939/landmarks/arkansas-gazette-building.glb
 arkansas-power-light-co,Arkansas Power & Light Co. power house,1939,1939,by 1939,landmark,modeled,,,-92.27645,34.75021,189.4,,sanborn,,19514,853468,1939/landmarks/arkansas-power-light-co.glb
 arkansas-state-hospital-main-building,Arkansas State Hospital,1939,1939,1883,landmark,modeled,,,-92.32141,34.74906,90,,sanborn,,219557,10063936,1939/landmarks/arkansas-state-hospital-main-building.glb
 baptist-state-hospital,Baptist State Hospital,1939,1939,1924,landmark,modeled,,,-92.29220,34.73870,182,,sanborn,,39972,1727692,1939/landmarks/baptist-state-hospital.glb
@@ -400,7 +401,7 @@ central-baptist-church-nlr,Central Baptist Church (brick-veneered frame church) 
 central-fire-station-1939,"Little Rock Central Fire Station (Thompson and Harding, 1913), with the rear steel-frame training tower, as on 8 November 1939",1939,1939,1913,landmark,modeled,,,-92.27600,34.74919,188.8,,sanborn,,46082,1644396,1939/landmarks/central-fire-station-1939.glb
 ch-duncan-chapel-1939,"Duncan Chapel M.E. Church, East 27th",1939,1939,,landmark,modeled,,,-92.27051,34.72275,181.4,,sanborn,,15887,828312,1939/landmarks/ch-duncan-chapel-1939.glb
 ch-east-end-methodist-1939,"Washington Av. M.E. Church (Methodist Episcopal), East Washington, North Little Rock: the brick sanctuary of about 1923 with its open gabled porch, no rear block",1939,1939,c. 1923,landmark,modeled,,,-92.24059,34.75378,178.7,,sanborn,,39987,2125928,1939/landmarks/ch-east-end-methodist-1939.glb
-ch-first-methodist-1939,"First Methodist Episcopal Church, South (8th and Center)",1939,1939,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,34926,1468248,1939/landmarks/ch-first-methodist-1939.glb
+ch-first-methodist-1939,"First Methodist Episcopal Church, South (8th and Center)",1939,1939,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,495825,18280672,1939/landmarks/ch-first-methodist-1939.glb
 ch-first-methodist-nlr-1939,"First M.E. Church, South (First Methodist Church), North Maple, North Little Rock (Nov 1939)",1939,1939,1913,landmark,modeled,,,-92.26873,34.75647,270.8,,sanborn,,21669,998048,1939/landmarks/ch-first-methodist-nlr-1939.glb
 ch-forest-park-methodist-1939,"Forest Park Methodist Church, Pierce and Cantrell",1939,1939,1912-14,landmark,modeled,,,-92.33809,34.76817,271.4,,sanborn,,28717,1521736,1939/landmarks/ch-forest-park-methodist-1939.glb
 ch-gardner-memorial-1939,"Gardner Memorial M.E. Church, South, 18th and Schaer, North Little Rock",1939,1939,standing at the 1939 survey,landmark,modeled,,,-92.27755,34.77212,91,,sanborn,,16914,799476,1939/landmarks/ch-gardner-memorial-1939.glb
@@ -436,8 +437,9 @@ fire-department-hose-company-no-6,Fire Department Hose Company No. 6,1939,1939,,
 fire-dept-engine-co-4-1939,Fire Department Engine Company No. 4 (former Logan H. Roots Memorial and City Hospital),1939,1939,1898,landmark,modeled,,,-92.26428,34.74661,279.8,,sanborn,,19292,780060,1939/landmarks/fire-dept-engine-co-4-1939.glb
 first-baptist-church-oak-street,"First Baptist Church, Oak Street",1939,1939,not found,landmark,modeled,,,-92.31603,34.73505,182.6,,sanborn,,10794,570380,1939/landmarks/first-baptist-church-oak-street.glb
 first-baptist-seventh-street-mission,Trinity Baptist Church,1939,1939,by 1939,landmark,modeled,,,-92.30383,34.74520,2.5,,sanborn,,7708,385868,1939/landmarks/first-baptist-seventh-street-mission.glb
-first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1939,1939,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,22460,1004108,1939/landmarks/first-lutheran-church.glb
+first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1939,1939,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,228232,9133212,1939/landmarks/first-lutheran-church.glb
 first-pentecostal-church,"Pentecostal Church (the former St. Paul's Episcopal Chapel), Victory Street",1939,1939,,landmark,modeled,,,-92.28648,34.74606,278.9,,sanborn,,13397,639940,1939/landmarks/first-pentecostal-church.glb
+first-presbyterian-church-1921,First Presbyterian Church (1921),1939,1939,1920-1921,landmark,modeled,,,-92.27073,34.74096,9.3,,sanborn,,162517,6859324,1939/landmarks/first-presbyterian-church-1921.glb
 fort-roots-service-row,"Fort Logan H. Roots, the service row (guard house 5, bakery 6, storehouse 7, stables 8, shops 14, firehouse 20)",1939,1939,1896,landmark,modeled,,,-92.29314,34.77445,143,,aerial-1983,,57949,2690488,1939/landmarks/fort-roots-service-row.glb
 fulk-building,"Fulk Building, Third and Main Streets (1900)",1939,1939,1900,landmark,modeled,,,-92.27109,34.74603,99,,sanborn,,12009,583324,1939/landmarks/fulk-building.glb
 furniture-company-building,"The Galloway Building (Charles L. Thompson, 1912; the Furniture Company Building), Main at E 6th, south-east corner, with its Thompson front",1939,1939,1912,landmark,modeled,,,-92.27120,34.74292,279.4,,sanborn,,11158,581292,1939/landmarks/furniture-company-building.glb
@@ -524,6 +526,7 @@ southern-cotton-oil-co-mill,"The Southern Cotton Oil Co., oil mill and fertilize
 southern-ice-plant-no-2-1939,"Southern Ice Co., Inc., Artificial Ice Plant No. 2 (the former brewery)",1939,1939,1898,landmark,modeled,,,-92.26018,34.74616,91,,sanborn,,32090,1296024,1939/landmarks/southern-ice-plant-no-2-1939.glb
 southwestern-telegraph-and-telephone-company-building,Southwestern Bell Telephone Company Building,1939,1939,1906,landmark,modeled,,,-92.27244,34.74198,279.9,,sanborn,,45467,2324152,1939/landmarks/southwestern-telegraph-and-telephone-company-building.glb
 st-andrews-ame-church,St. Andrew's A.M.E. Church,1939,1939,,landmark,modeled,,,-92.28317,34.71619,0,,sanborn,,8728,466428,1939/landmarks/st-andrews-ame-church.glb
+st-andrews-cathedral,"St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 19 April 1961",1939,1939,1878-81,landmark,modeled,,,-92.27230,34.74248,278.8,,,,384427,18573552,1939/landmarks/st-andrews-cathedral.glb
 st-bartholomew-catholic-school-church,St. Bartholomew Catholic School,1939,1939,before 1913,landmark,modeled,,,-92.29175,34.73499,272.4,,sanborn,,9195,405576,1939/landmarks/st-bartholomew-catholic-school-church.glb
 st-mark-baptist-church-1939,Greater St. Mark Baptist Church,1939,1939,,landmark,modeled,,,-92.28697,34.71840,272.5,,sanborn,,6115,273204,1939/landmarks/st-mark-baptist-church-1939.glb
 st-matthews-temple,St. Matthews Temple,1939,1939,,landmark,modeled,,,-92.26684,34.77908,92.2,,sanborn,,17181,769200,1939/landmarks/st-matthews-temple.glb
@@ -536,7 +539,7 @@ taylor-building,"Taylor Building, Main Street (c.1900)",1939,1939,c.1900,landmar
 temple-bnai-israel-1913,"Temple B'nai Israel, Capitol Avenue and Broadway",1939,1939,1897,landmark,modeled,,,-92.27562,34.74501,279.2,,sanborn,,30760,1231692,1939/landmarks/temple-bnai-israel-1913.glb
 temple-missionary-baptist-church-1939,"Temple Missionary Baptist Church (small frame church veneered in cement), Wright Avenue",1939,1939,,landmark,modeled,,,-92.30076,34.73275,182.3,,sanborn,,6067,309808,1939/landmarks/temple-missionary-baptist-church-1939.glb
 tent-awning-building,"Little Rock Tent & Awning Company building (the Tuf Nut garment factory), East Third Street at Commerce, the 1927 two-story block before the 1940 wing",1939,1939,1927,landmark,modeled,,,-92.26630,34.74525,9.2,,sanborn,,5051,265108,1939/landmarks/tent-awning-building.glb
-terminal-hotel,"Terminal Hotel, Markham and Victory",1939,1939,c.1905-09,landmark,modeled,,,-92.28557,34.74994,278,,sanborn,,11732,577812,1939/landmarks/terminal-hotel.glb
+terminal-hotel,"Terminal Hotel, Markham and Victory",1939,1939,c.1905-09,landmark,modeled,,,-92.28557,34.74994,279.2,,sanborn,,89246,4115180,1939/landmarks/terminal-hotel.glb
 terminal-warehouse,"Terminal Warehouse, East Markham Street (1926)",1939,1939,1926,landmark,modeled,,,-92.26489,34.74762,191.1,,sanborn,,16137,778068,1939/landmarks/terminal-warehouse.glb
 territorial-restoration-houses-1939,"Arkansas Territorial Restoration: the Brownlee (Noland), McVicar (Conway) and Woodruff houses, the Legacy House and the outbuildings (8 November 1939)",1939,1939,c.1820s-40s houses,landmark,modeled,,,-92.26826,34.74634,98.8,,sanborn,,91206,4338868,1939/landmarks/territorial-restoration-houses-1939.glb
 terry-dairy-co,Terry Dairy Co.,1939,1939,1913,landmark,modeled,,,-92.27227,34.73127,272,,sanborn,,35566,1715080,1939/landmarks/terry-dairy-co.glb
@@ -554,6 +557,7 @@ wooley-electric-supply-co-building,"Holt Furniture Store building, West Seventh 
 zoo-cat-house,Little Rock Zoo: Big Cat House,1939,1939,1934,landmark,modeled,,,-92.33295,34.74627,107.5,,sanborn,,10608,566348,1939/landmarks/zoo-cat-house.glb
 zoo-monkey-house,Little Rock Zoo: Monkey House (the main building),1939,1939,1936,landmark,modeled,,,-92.33149,34.74621,169.4,,sanborn,,11246,581236,1939/landmarks/zoo-monkey-house.glb
 arch-street-bridge-over-fourche-creek-1939,Arch Street bridge,1939,1939,1925,structure,modeled,,,-92.28019,34.70306,180,77.85,aerial,,4534,205288,1939/structures/arch-street-bridge-over-fourche-creek-1939.glb
+cantrell-road-viaduct-1961,Cantrell Road viaduct,1939,1939,1930,structure,modeled,,,-92.29305,34.75427,180,71.14,sanborn,,30298,1164292,1939/structures/cantrell-road-viaduct-1961.glb
 rock-island-bridge,"Rock Island (Choctaw) Bridge (1899), swing span as in 1961",1939,1939,1899,structure,modeled,,,-92.25874,34.74931,92,76.47,aerial,,328520,20427384,1939/structures/rock-island-bridge.glb
 springer-boulevard-bridge-1939,Springer Boulevard bridge,1939,1939,1900,structure,modeled,,,-92.25794,34.71677,180,76.47,aerial,,11455,489252,1939/structures/springer-boulevard-bridge-1939.glb
 brick-bungalow-0001,A brick bungalow,1961,1961;1985,1913-1950,house,kit,,brick bungalow,,,,,sanborn,,2136,140772,1961/houses/brick-bungalow-0001.glb
@@ -619,7 +623,7 @@ arkansas-childrens-hospital,Arkansas Children's Hospital,1961,1961,1923-24,landm
 arkansas-cotton-oil-co-mill,Arkansas Cotton Oil Co. Cotton Oil Mill (Little Rock Mill),1961,1939;1961,,landmark,modeled,,,-92.26865,34.76251,214,,sanborn,,23638,1143008,1961/landmarks/arkansas-cotton-oil-co-mill.glb
 arkansas-fertilizer-co,"Arkansas Fertilizer Co. fertilizer plant (division of Mathieson Chemical Corp. by 1950), North Little Rock",1961,1961,by 1939,landmark,modeled,,,-92.24179,34.75773,181,,usgs-quad-1961,,90848,3669012,1961/landmarks/arkansas-fertilizer-co.glb
 arkansas-fuel-oil-bulk-station,Arkansas Fuel Oil Co. bulk oil station,1961,1961,,landmark,modeled,,,-92.25544,34.73988,55,,sanborn,,23484,929704,1961/landmarks/arkansas-fuel-oil-bulk-station.glb
-arkansas-gazette-building,"The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",1961,1961;1985,1908,landmark,modeled,,,-92.27151,34.74657,189.5,,sanborn,,16675,752624,1961/landmarks/arkansas-gazette-building.glb
+arkansas-gazette-building,"The Arkansas Gazette Building (1908), W 3rd at Louisiana, north-east corner",1961,1961;1985,1908,landmark,modeled,,,-92.27151,34.74657,189.5,,sanborn,,553442,26761464,1961/landmarks/arkansas-gazette-building.glb
 arkansas-power-light-building,Arkansas Power & Light Building,1961,1961;1985,1959,landmark,modeled,,,-92.27334,34.73994,99.2,,sanborn,,43363,1838384,1961/landmarks/arkansas-power-light-building.glb
 arkansas-power-light-co,Arkansas Power & Light Co. power plant (boiler house),1961,1961,by 1950,landmark,modeled,,,-92.27645,34.75021,189.4,,sanborn,,36564,1483116,1961/landmarks/arkansas-power-light-co.glb
 arkansas-school-for-the-blind-1961,"Arkansas School for the Blind, administration building (1939), West Markham",1961,1939;1961;1985,1939,landmark,modeled,,,-92.30320,34.75276,187.7,,sanborn,,1890,119924,1961/landmarks/arkansas-school-for-the-blind-1961.glb
@@ -702,7 +706,7 @@ ch-first-baptist-1961,"First Baptist Church, 12th and Louisiana Streets",1961,19
 ch-first-christian-1961,"First Christian Church, 10th and Louisiana Streets",1961,1939;1961;1985,1887,landmark,modeled,,,-92.27299,34.73920,279.2,,sanborn,,14279,581780,1961/landmarks/ch-first-christian-1961.glb
 ch-first-christian-argenta-1961,"First Christian Church, West 4th Street, North Little Rock",1961,1939;1961;1985,,landmark,modeled,low,,-92.27227,34.75559,181.2,,sanborn,,5308,331892,1961/landmarks/ch-first-christian-argenta-1961.glb
 ch-first-church-of-christ-scientist-1961,"First Church of Christ, Scientist (1919-20, John Parks Almand), 20th and Louisiana; an Evangelical Methodist church in 1961",1961,1939;1961;1985,1919-20,landmark,modeled,,,-92.27529,34.72959,91.5,,sanborn,,1033,86388,1961/landmarks/ch-first-church-of-christ-scientist-1961.glb
-ch-first-methodist-1961,"First Methodist Church (First United Methodist Church from 1968), 8th and Center",1961,1961;1985,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,44076,1806292,1961/landmarks/ch-first-methodist-1961.glb
+ch-first-methodist-1961,"First Methodist Church (First United Methodist Church from 1968), 8th and Center",1961,1961;1985,1899-1900,landmark,modeled,,,-92.27372,34.74166,279.2,,sanborn,,567237,21034080,1961/landmarks/ch-first-methodist-1961.glb
 ch-first-presbyterian-argenta-1961,"First Presbyterian Church, 4th and Maple, North Little Rock (the brick church of 1913)",1961,1939;1961;1985,1913,landmark,modeled,low,,-92.26911,34.75734,181.2,,sanborn,,4756,311416,1961/landmarks/ch-first-presbyterian-argenta-1961.glb
 ch-forest-park-methodist-1961,"Masonic lodge (the former Forest Park Methodist Church), Pierce and Cantrell",1961,1961;1985,1912-14,landmark,modeled,,,-92.33809,34.76817,271.4,,sanborn,,27781,1477104,1961/landmarks/ch-forest-park-methodist-1961.glb
 ch-foursquare-gospel-1961,"Foursquare Gospel Church, West 10th Street",1961,1939;1961;1985,1930s,landmark,modeled,low,,-92.29307,34.74136,92.3,,sanborn,,2456,153988,1961/landmarks/ch-foursquare-gospel-1961.glb
@@ -750,7 +754,7 @@ clinic-909-main,Clinic,1961,1939;1961;1985,,landmark,modeled,,,-92.27181,34.7397
 coca-cola-bottling-co,Coca-Cola Bottling Co.,1961,1939;1961,,landmark,modeled,,,-92.27678,34.74482,9.4,,sanborn,,43794,1833872,1961/landmarks/coca-cola-bottling-co.glb
 coleman-dairy,Coleman Dairy,1961,1961;1985,1946,landmark,modeled,,,-92.33816,34.71769,351,,aerial-1960,,25026,1164112,1961/landmarks/coleman-dairy.glb
 commerce-street-building-near-10th,Apartments at S. Commerce St.,1961,1961;1985,1949,landmark,modeled,,,-92.26741,34.73890,99.5,,sanborn,,13458,608456,1961/landmarks/commerce-street-building-near-10th.glb
-commercial-national-bank-1961,"The Bankers Trust Company Building (1914; the Commercial National Bank), 2nd and Main",1961,1939;1961,1914,landmark,modeled,,,-92.27084,34.74738,98.8,,sanborn,,2623,167520,1961/landmarks/commercial-national-bank-1961.glb
+commercial-national-bank-1961,"The Bankers Trust Company Building (1914; the Commercial National Bank), 2nd and Main",1961,1939;1961,1914,landmark,modeled,,,-92.27085,34.74697,98.8,,sanborn,,2623,167520,1961/landmarks/commercial-national-bank-1961.glb
 community-bakery,Community Bakery,1961,1961;1985,,landmark,modeled,,,-92.27292,34.73563,99.5,,sanborn,,6521,341424,1961/landmarks/community-bakery.glb
 concordia-hall,"Concordia Hall, East Markham Street",1961,1939;1961;1985,1882,landmark,modeled,,,-92.26628,34.74726,8.2,,sanborn,,11249,561708,1961/landmarks/concordia-hall.glb
 cook-building-1961,"The Cook Building, Main Street at West Fifth, North Little Rock (c. 1891 and 1895)",1961,1961;1985,1891,landmark,modeled,,,-92.26793,34.75790,91.8,,sanborn,,10838,543584,1961/landmarks/cook-building-1961.glb
@@ -797,13 +801,13 @@ fire-station-no-10-kavanaugh,Fire Department Engine Company No. 10,1961,1939;196
 fire-station-no-2,Fire Station No. 2,1961,1939;1961;1985,1917,landmark,modeled,,,-92.26733,34.73672,9.5,,sanborn,,25530,1222696,1961/landmarks/fire-station-no-2.glb
 first-baptist-church-oak-street,"First Baptist Church, Oak Street",1961,1961;1985,not found,landmark,modeled,,,-92.31603,34.73505,182.6,,sanborn,,9381,486256,1961/landmarks/first-baptist-church-oak-street.glb
 first-baptist-church-sa-jones,"First Baptist Church, North Pine Street, North Little Rock",1961,1939;1961,by 1939,landmark,modeled,,,-92.26047,34.76201,90,,sanborn,,6132,280888,1961/landmarks/first-baptist-church-sa-jones.glb
-first-baptist-church,"First Missionary Baptist Church (1882), S Gaines at W 7th, south-east corner (belfry spire gone, as by the 1970s)",1961,1939;1961;1985,1882,landmark,modeled,,,-92.27843,34.74292,279.9,,sanborn,,12810,578696,1961/landmarks/first-baptist-church.glb
+first-baptist-church,"First Missionary Baptist Church (1882), S Gaines at W 7th, south-east corner (belfry spire gone, as by the 1970s)",1961,1939;1961;1985,1882,landmark,modeled,,,-92.27843,34.74292,278.9,,sanborn,,143514,6364112,1961/landmarks/first-baptist-church.glb
 first-baptist-seventh-street-mission,First Baptist Church's 7th Street Mission,1961,1961,by 1939,landmark,modeled,,,-92.30383,34.74520,2.5,,sanborn,,12140,601140,1961/landmarks/first-baptist-seventh-street-mission.glb
 first-christian-church-2,"Mt. Sinai Christian Church, Willow at W 23rd, North Little Rock",1961,1961;1985,by 1950,landmark,modeled,low,,-92.27131,34.77662,92.3,,sanborn,,664,49564,1961/landmarks/first-christian-church-2.glb
 first-church-of-the-nazarene,1st Church of the Nazarene,1961,1939;1961,not found,landmark,modeled,,,-92.29406,34.74283,92.3,,sanborn,,19013,916928,1961/landmarks/first-church-of-the-nazarene.glb
-first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1961,1961;1985,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,24534,1090356,1961/landmarks/first-lutheran-church.glb
+first-lutheran-church,"First Lutheran Church (First German Evangelical Lutheran, 1888)",1961,1961;1985,1888,landmark,modeled,,,-92.26836,34.74093,99.3,,sanborn,,238277,9585644,1961/landmarks/first-lutheran-church.glb
 first-pentecostal-church,"1st Pentecostal Church, Victory Street",1961,1961,,landmark,modeled,,,-92.28648,34.74606,278.9,,sanborn,,7419,346892,1961/landmarks/first-pentecostal-church.glb
-first-presbyterian-church-1921,"First Presbyterian Church (John Parks Almand, 1921), as on 19 April 1961",1961,1939;1961;1985,1921,landmark,modeled,,,-92.27074,34.74080,8,,sanborn,,5419,343124,1961/landmarks/first-presbyterian-church-1921.glb
+first-presbyterian-church-1921,First Presbyterian Church (1921),1961,1961;1985,1920-1921,landmark,modeled,,,-92.27073,34.74096,9.3,,sanborn,,172977,7327696,1961/landmarks/first-presbyterian-church-1921.glb
 fischer-building,Fischer Building (West Seventh Street) and Foster Furniture showroom,1961,1961;1985,1009 c.1950,landmark,modeled,,,-92.28271,34.74361,9.4,,aerial-1960,,13710,737752,1961/landmarks/fischer-building.glb
 fitzgerald-hall,"Fitzgerald Hall (Little Rock College, St. John's Seminary), North Tyler Street",1961,1939;1961;1985,1916,landmark,modeled,,,-92.33411,34.77494,90.5,,sanborn,,90387,3900596,1961/landmarks/fitzgerald-hall.glb
 florence-crittenton-rescue-home-for-girls,Florence Crittenton Rescue Home for Girls,1961,1939;1961;1985,1917-1918,landmark,modeled,,,-92.31400,34.74146,180,,aerial-1960,,12640,534684,1961/landmarks/florence-crittenton-rescue-home-for-girls.glb
@@ -837,7 +841,7 @@ geo-niemeyer-hay-1939,"Wholesale grocery and feed warehouse, North Arch Street (
 george-d-d-huie-grocery-store-building,George D. D. Huie Grocery Store Building,1961,1961;1985,1949,landmark,modeled,,,-92.26007,34.76714,270.5,,sanborn,,8841,434880,1961/landmarks/george-d-d-huie-grocery-store-building.glb
 george-r-mann-building,"Adkins Building (the George R. Mann Building of 1906), East Capitol Avenue",1961,1939;1961,1906,landmark,modeled,,,-92.27037,34.74395,9.4,,aerial-1960,,11323,482864,1961/landmarks/george-r-mann-building.glb
 gladden-apartments,Gladden Apartments,1961,1939;1961;1985,1925,landmark,modeled,,,-92.26563,34.74313,5.6,,sanborn,,62002,2473532,1961/landmarks/gladden-apartments.glb
-glenn-hotel,Glenn Hotel,1961,1939;1961,by 1913,landmark,modeled,,,-92.26896,34.75435,271.2,,sanborn,,22940,1020224,1961/landmarks/glenn-hotel.glb
+glenn-hotel,Palace Hotel,1961,1939;1961,by 1913,landmark,modeled,,,-92.26896,34.75435,271.2,,sanborn,,22940,1020224,1961/landmarks/glenn-hotel.glb
 glover-building,Glover Building,1961,1939;1961,1926,landmark,modeled,,,-92.27408,34.74867,188.4,,aerial-1960,,20382,907048,1961/landmarks/glover-building.glb
 goodwill-industries,GOODWILL INDUSTRIES,1961,1961;1985,,landmark,modeled,,,-92.28480,34.74390,9.5,,sanborn,,19414,980572,1961/landmarks/goodwill-industries.glb
 government-engineering-dept,GOVERNMENT ENGINEERING DEPT,1961,1961,,landmark,modeled,,,-92.27548,34.74628,279.4,,sanborn,,28662,1324352,1961/landmarks/government-engineering-dept.glb
@@ -888,7 +892,7 @@ lamar-porter-field,"Lamar Porter Field (Lamar Porter Boys' Club Athletic Field, 
 lassis-inn,"Lassis Inn, E 27th Street",1961,1961;1985,moved here 1931,landmark,modeled,,,-92.26841,34.72274,183.1,,aerial-1983,,14218,744372,1961/landmarks/lassis-inn.glb
 lincoln-building,"Lincoln Building, South Main Street at Fifteenth (1905)",1961,1961;1985,1905,landmark,modeled,,,-92.27275,34.73448,279.5,,sanborn,,11083,552024,1961/landmarks/lincoln-building.glb
 lincoln-hotel,Lincoln Hotel,1961,1939;1961,,landmark,modeled,,,-92.28370,34.74982,9.6,,sanborn,,19644,950140,1961/landmarks/lincoln-hotel.glb
-lincoln-house,Lincoln House,1961,1939;1961;1985,1872-78,landmark,modeled,,,-92.26889,34.74165,9,,sanborn,,27197,1092740,1961/landmarks/lincoln-house.glb
+lincoln-house,Lincoln House,1961,1939;1961;1985,1872-78,landmark,modeled,,,-92.26889,34.74165,9,,sanborn,,267306,11699364,1961/landmarks/lincoln-house.glb
 little-rock-boys-club,"Little Rock Boys Club, Eighth and Scott Streets (1930)",1961,1939;1961;1985,1930,landmark,modeled,,,-92.27026,34.74078,279.3,,sanborn,,11079,578984,1961/landmarks/little-rock-boys-club.glb
 little-rock-city-hall-1961,"Little Rock City Hall (Charles L. Thompson, 1907-08), dome gone (1956) and windows bricked in (1960), as on 19 April 1961",1961,1961;1985,1907-08,landmark,modeled,,,-92.27556,34.74908,188.8,,sanborn,,148767,6951616,1961/landmarks/little-rock-city-hall-1961.glb
 little-rock-cold-storage-co,"Little Rock Cold Storage Co., Ice Plant",1961,1961,1920,landmark,modeled,,,-92.26601,34.74835,195,,aerial-1960,,24157,1155768,1961/landmarks/little-rock-cold-storage-co.glb
@@ -945,7 +949,7 @@ missionary-baptist-institute-educational-building,"Educational Building, Mission
 missouri-pacific-freight-house-magnolia-street,"Freight house, North Magnolia Street",1961,1961;1985,,landmark,modeled,,,-92.26552,34.75752,91.4,,sanborn,,23668,1099504,1961/landmarks/missouri-pacific-freight-house-magnolia-street.glb
 missouri-pacific-hospital-1925,"Missouri Pacific Hospital, the 1925 building, Cantrell Road",1961,1939;1961;1985,1925,landmark,modeled,,,-92.28419,34.75328,188.8,,sanborn,,68696,2917820,1961/landmarks/missouri-pacific-hospital-1925.glb
 missouri-pacific-hospital-wing-1960,"Missouri Pacific Hospital, the 1960 wing, Cantrell Road",1961,1961;1985,1959-60,landmark,modeled,,,-92.28479,34.75358,188.8,,aerial-1960,,1532,89308,1961/landmarks/missouri-pacific-hospital-wing-1960.glb
-moore-building,"Moore Building, Center Street at West Sixth (1929)",1961,1939;1961;1985,1929,landmark,modeled,,,-92.27333,34.74362,189.3,,sanborn,,11694,531644,1961/landmarks/moore-building.glb
+moore-building,"Moore Building, Center Street at West Sixth (1929)",1961,1939;1961,1929,landmark,modeled,,,-92.27333,34.74362,189.3,,sanborn,,262935,9181960,1961/landmarks/moore-building.glb
 morris-hall,"Morris Hall, St. John's Seminary (the former Little Rock College), Pulaski Heights (1916)",1961,1961;1985,1916,landmark,modeled,,,-92.33328,34.77568,181.8,,sanborn,,12260,567784,1961/landmarks/morris-hall.glb
 mosaic-templars-temple,"Mosaic Templars of America National Grand Temple (1913) with the 1918 annex, as on 19 April 1961",1961,1939;1961,1913,landmark,modeled,,,-92.27705,34.74084,8.8,,sanborn,,27955,1444940,1961/landmarks/mosaic-templars-temple.glb
 mount-st-mary-academy-1908,"Mount St. Mary Academy and Convent, the main building (1907-08, the annex of 1923, the Sisters' wing of 1926 and the open walks to Marian Hall of 1954)",1961,1961,1907-1908,landmark,modeled,,,-92.32974,34.76016,205.8,,sanborn,,56410,2450616,1961/landmarks/mount-st-mary-academy-1908.glb
@@ -998,9 +1002,9 @@ price-chiropractic-clinic,Price Chiropractic Clinic,1961,1961;1985,1955,landmark
 private-school-scott-street-1961,"Private school, 25th and Scott (a converted house)",1961,1939;1961;1985,by 1913 as a dwelling,landmark,modeled,low,,-92.26999,34.73952,189.3,,sanborn,,740,51600,1961/landmarks/private-school-scott-street-1961.glb
 public-library-branch-nlr,Public Library branch,1961,1961;1985,,landmark,modeled,,,-92.25837,34.76608,335.7,,sanborn,,8764,453832,1961/landmarks/public-library-branch-nlr.glb
 public-library,"Little Rock Public Library, Seventh and Louisiana Streets (the Carnegie library of 1910)",1961,1939;1961,1910,landmark,modeled,,,-92.27303,34.74209,99.6,,sanborn,,12659,552200,1961/landmarks/public-library.glb
-pulaski-county-detention-home-1961,"Pulaski County Detention Home, later building",1961,1961,,landmark,modeled,,,-92.30590,34.72498,17.9,,sanborn,,13639,640196,1961/landmarks/pulaski-county-detention-home-1961.glb
+pulaski-county-detention-home-1961,Empire Life Insurance Company of America Building,1961,1961,1959-1960,landmark,modeled,,,-92.30590,34.72498,17.9,,sanborn,,13639,640196,1961/landmarks/pulaski-county-detention-home-1961.glb
 pulaski-county-hospital,Pulaski County Hospital,1961,1961;1985,1942,landmark,modeled,,,-92.30804,34.72475,3.5,,sanborn,,54947,2394684,1961/landmarks/pulaski-county-hospital.glb
-pulaski-courthouse-1889,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",1961,1939;1961,1887-89,landmark,modeled,,,-92.27440,34.74791,188.4,,sanborn,,96289,4669168,1961/landmarks/pulaski-courthouse-1889.glb
+pulaski-courthouse-1889,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), with its clock tower",1961,1939;1961,1887-89,landmark,modeled,,,-92.27440,34.74791,189.1,,sanborn,,546344,25148356,1961/landmarks/pulaski-courthouse-1889.glb
 pulaski-courthouse-1914,"Pulaski County Courthouse, the 1913-14 building (George R. Mann), as on 19 April 1961",1961,1939;1961;1985,1913-14,landmark,modeled,,,-92.27434,34.74830,8.8,,sanborn,,7508,456308,1961/landmarks/pulaski-courthouse-1914.glb
 pulaski-heights-masonic-lodge-673,"Pulaski Heights Masonic Lodge No. 673, F. & A. M., on Kavanaugh Boulevard",1961,1939;1961,before 1939,landmark,modeled,,,-92.32347,34.75760,181,,sanborn,,26252,1242752,1961/landmarks/pulaski-heights-masonic-lodge-673.glb
 pulaski-heights-school-1961,Pulaski Heights School (1926) with its 1936 auditorium,1961,1939;1961;1985,1926,landmark,modeled,,,-92.31584,34.75411,92,,sanborn,,3503,212192,1961/landmarks/pulaski-heights-school-1961.glb
@@ -1012,7 +1016,7 @@ ragland-house,"Ragland House (1891-92), Center",1961,1939;1961;1985,1891-92,land
 rapillard-building-1913,Rapillard Building,1961,1939;1961;1985,1908,landmark,modeled,,,-92.26769,34.76035,91.7,,sanborn,,13417,593604,1961/landmarks/rapillard-building-1913.glb
 ray-winder-field,"Travelers Field (Ray Winder Field from 1966), Fair Park",1961,1939;1961,1931-32,landmark,modeled,,,-92.32811,34.74568,288.5,,sanborn,,86893,4642848,1961/landmarks/ray-winder-field.glb
 razorback-drive-in,Razorback Drive-In,1961,1961,1952,landmark,modeled,,,-92.26203,34.72884,335,,aerial-1960,,22250,1211832,1961/landmarks/razorback-drive-in.glb
-red-crown-building,Red Crown Building,1961,1961,,landmark,modeled,,,-92.26954,34.73782,9,,sanborn,,12346,580432,1961/landmarks/red-crown-building.glb
+red-crown-building,Red Crown Building,1961,1961,,landmark,modeled,,,-92.26954,34.73782,9,,aerial-1960,,12346,580432,1961/landmarks/red-crown-building.glb
 reichardt-house,Reichardt House,1961,1939;1961;1985,1870,landmark,modeled,,,-92.25967,34.73588,272,,sanborn,,27666,1204228,1961/landmarks/reichardt-house.glb
 remmel-apartments,Remmel Apartments (Spring Street),1961,1939;1961;1985,1917,landmark,modeled,,,-92.27722,34.73262,100.7,,sanborn,,10613,513896,1961/landmarks/remmel-apartments.glb
 remmel-flats-1913,Remmel Flats,1961,1939;1961;1985,1906,landmark,modeled,,,,,,,sanborn,,28206,1076708,1961/landmarks/remmel-flats-1913.glb
@@ -1057,7 +1061,7 @@ southwestern-telegraph-and-telephone-company-building,Southwestern Bell Telephon
 spanish-court-apartments-second-wing,"Spanish Court Apartments, second wing",1961,1939;1961;1985,1913-1950,landmark,spec,,,,,,,sanborn,,1316,79124,1961/landmarks/spanish-court-apartments-second-wing.glb
 spanish-court-apartments,Spanish Court Apartments,1961,1961;1985,1913-1950,landmark,spec,,,,,,,sanborn,,4004,224296,1961/landmarks/spanish-court-apartments.glb
 st-andrews-ame-church,St. Andrew's A.M.E. Church,1961,1961;1985,,landmark,modeled,,,-92.28317,34.71619,0,,sanborn,,12104,637688,1961/landmarks/st-andrews-ame-church.glb
-st-andrews-cathedral,"St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 19 April 1961",1961,1939;1961;1985,1878-81,landmark,modeled,,,-92.27230,34.74248,278.8,,sanborn,,18134,762980,1961/landmarks/st-andrews-cathedral.glb
+st-andrews-cathedral,"St. Andrew's Cathedral (R.C., 1878-81, steeple 1887), as on 19 April 1961",1961,1961;1985,1878-81,landmark,modeled,,,-92.27230,34.74248,278.8,,,,384427,18573556,1961/landmarks/st-andrews-cathedral.glb
 st-edward-church,"St Edward Catholic Church (Charles L. Thompson, 1901-05), E 9th and Sherman",1961,1939;1961;1985,1901-05,landmark,modeled,,,-92.26532,34.73976,271.6,,sanborn,,33503,1495776,1961/landmarks/st-edward-church.glb
 st-elmo-flats,St. Elmo Flats,1961,1939;1961,,landmark,modeled,,,,,,,sanborn,,18710,863956,1961/landmarks/st-elmo-flats.glb
 st-joseph-s-home,St. Joseph's Home,1961,1939;1961;1985,1910,landmark,modeled,,,-92.27158,34.81658,184.1,,aerial-1983,,75120,2857908,1961/landmarks/st-joseph-s-home.glb
@@ -1066,11 +1070,11 @@ st-mark-baptist-church-1961,St. Mark Baptist Church,1961,1961,,landmark,modeled,
 st-matthews-temple,St. Matthews Temple,1961,1961,,landmark,modeled,,,-92.26687,34.77907,92.2,,sanborn,,17181,769200,1961/landmarks/st-matthews-temple.glb
 st-paul-baptist-church,St. Paul Baptist Church,1961,1961,by 1960,landmark,modeled,,,-92.26898,34.72328,271.8,,sanborn,,9444,436788,1961/landmarks/st-paul-baptist-church.glb
 st-pauls-methodist,"St Paul's Methodist Church, Durwood Road (sanctuary, chapel and school wing of 1953-60)",1961,1961,1953-60,landmark,modeled,,,-92.34970,34.77316,271.6,,aerial-1960,,15126,680080,1961/landmarks/st-pauls-methodist.glb
-st-peter-s-rock-baptist-church,"St. Peter's Rock Baptist Church, West Eighteenth Street (1941)",1961,1961;1985,1941,landmark,modeled,,,-92.28857,34.73328,7.9,,aerial-1960,,5656,280064,1961/landmarks/st-peter-s-rock-baptist-church.glb
+st-peter-s-rock-baptist-church,"St. Peter's Rock Baptist Church, West Eighteenth Street (1941)",1961,1961;1985,1941,landmark,modeled,,,-92.28857,34.73328,7.9,,sanborn,,5656,280064,1961/landmarks/st-peter-s-rock-baptist-church.glb
 st-philip-s-episcopal-church,"St. Philip's Episcopal Church, S. Gaines",1961,1939;1961,,landmark,modeled,,,-92.27908,34.74055,279.3,,usgs-quad-1961,,8146,345236,1961/landmarks/st-philip-s-episcopal-church.glb
 st-vincent-convent-1961,"Convent (1924), St Vincent's Infirmary, 10th and Bishop",1961,1939;1961,1924,landmark,modeled,,,-92.29012,34.74126,272.5,,sanborn,,1260,82976,1961/landmarks/st-vincent-convent-1961.glb
 star-cafe-mayo-hotel-block,Star Cafe / Mayo Hotel block,1961,1961,,landmark,modeled,,,-92.28325,34.74976,9.9,,sanborn,,9082,428124,1961/landmarks/star-cafe-mayo-hotel-block.glb
-state-capitol,"The Arkansas State Capitol (1899-1915), as on 19 April 1961",1961,1939;1961;1985,1899-1915,landmark,modeled,,,-92.28910,34.74660,92.2,,sanborn,,11038,469340,1961/landmarks/state-capitol.glb
+state-capitol,The Arkansas State Capitol (1899-1915),1961,1939;1961;1985,1899-1915,landmark,modeled,,,-92.28886,34.74659,92.2,,sanborn,,720474,30144148,1961/landmarks/state-capitol.glb
 state-hospital-infirmary,Infirmary of the State Hospital for Nervous Diseases,1961,1939;1961,,landmark,modeled,,,-92.32338,34.74935,2.2,,sanborn,,82999,3713956,1961/landmarks/state-hospital-infirmary.glb
 stebbins-and-roberts-office-building-and-factory,Stebbins and Roberts Office Building and Factory,1961,1961,1947,landmark,modeled,,,-92.25605,34.74233,180.2,,aerial,,28500,1272396,1961/landmarks/stebbins-and-roberts-office-building-and-factory.glb
 sterling-department-store,Sterling Department Store,1961,1961;1985,1918,landmark,modeled,,,-92.27328,34.74433,9.5,,sanborn,,30573,1492992,1961/landmarks/sterling-department-store.glb
@@ -1082,7 +1086,7 @@ taylor-building,"Taylor Building, Main Street (c.1900)",1961,1961;1985,c.1900,la
 temple-baptist-church,"Temple Baptist Church and its hall, Wright Avenue",1961,1961,1950s,landmark,modeled,,,-92.30076,34.73275,182.3,,sanborn,,11781,529028,1961/landmarks/temple-baptist-church.glb
 temple-bnai-israel-1961,"Temple B'nai Israel, Capitol Avenue and Broadway",1961,1961,1897,landmark,modeled,,,-92.27562,34.74501,279.2,,sanborn,,37438,1505876,1961/landmarks/temple-bnai-israel-1961.glb
 tent-awning-building,"Little Rock Tent & Awning Company building, East Third Street at Commerce (1927, enlarged 1940)",1961,1961;1985,1927,landmark,modeled,,,-92.26630,34.74525,9.2,,sanborn,,10943,571160,1961/landmarks/tent-awning-building.glb
-terminal-hotel,"Terminal Hotel, Markham and Victory",1961,1961,c.1905-09,landmark,modeled,,,-92.28557,34.74994,278,,sanborn,,11542,567540,1961/landmarks/terminal-hotel.glb
+terminal-hotel,"Terminal Hotel, Markham and Victory",1961,1961,c.1905-09,landmark,modeled,,,-92.28557,34.74994,279.2,,sanborn,,74804,3620756,1961/landmarks/terminal-hotel.glb
 terminal-warehouse,"Terminal Warehouse, East Markham Street (1926)",1961,1961;1985,1926,landmark,modeled,,,-92.26489,34.74762,191.1,,aerial-1960,,16185,778184,1961/landmarks/terminal-warehouse.glb
 territorial-restoration-houses,"Arkansas Territorial Restoration: the Brownlee (Noland), McVicar (Conway) and Woodruff houses, the Legacy House and the outbuildings",1961,1961;1985,c.1820s-40s houses,landmark,modeled,,,-92.26826,34.74634,98.8,,sanborn,,157405,7607300,1961/landmarks/territorial-restoration-houses.glb
 terry-dairy-co,Terry Dairy Co.,1961,1961;1985,1913,landmark,modeled,,,-92.27227,34.73127,272,,sanborn,,37751,1835984,1961/landmarks/terry-dairy-co.glb
@@ -1148,6 +1152,7 @@ zoo-concession-stand,Little Rock Zoo: WPA concession stand (later the Elephant H
 zoo-monkey-house,Little Rock Zoo: Monkey House (the main building),1961,1961,1936,landmark,modeled,,,-92.33149,34.74621,169.4,,sanborn,,11306,584476,1961/landmarks/zoo-monkey-house.glb
 baring-cross-bridge,"Baring Cross Bridge (Missouri Pacific, 1929), swing span as in 1961",1961,1939;1961,1929,structure,modeled,,,-92.28186,34.75430,119.5,73.78,usgs-quad-1961,,215010,12772964,1961/structures/baring-cross-bridge.glb
 broadway-bridge-1923,"The Broadway Bridge (1923), five open-spandrel concrete arches",1961,1939;1961,1923,structure,modeled,,,-92.27438,34.75215,97.7,70.56,sanborn,,90970,4577392,1961/structures/broadway-bridge-1923.glb
+cantrell-road-viaduct-1961,Cantrell Road viaduct,1961,1961,1930,structure,modeled,,,-92.29305,34.75427,180,71.14,sanborn,,30298,1164292,1961/structures/cantrell-road-viaduct-1961.glb
 hillcrest-footbridge-piers-1961,"The piers of the Hill Crest Foot Bridge, Allsopp Park",1961,1961;1985,c. 1903-1908,structure,modeled,,,-92.32030,34.75871,180,122.5,osm,yes,72,6304,1961/structures/hillcrest-footbridge-piers-1961.glb
 junction-bridge,"Junction Bridge (1884, piers rebuilt 1911-13), swing span as in 1961",1961,1939;1961,1884,structure,modeled,,,-92.26640,34.75091,100.5,74.66,aerial,,257710,15200900,1961/structures/junction-bridge.glb
 kanis-road-bridge-over-rock-creek-1961,Kanis Road bridge,1961,1961,1948,structure,modeled,,,-92.45875,34.75958,180,148.98,aerial,,3655,168232,1961/structures/kanis-road-bridge-over-rock-creek-1961.glb
@@ -1305,6 +1310,7 @@ memorial-hospital-nlr,"Memorial Hospital, North Little Rock (Arkansas Baptist)",
 metropolitan-career-technical-center-building-part,"Metropolitan Career Technical Center building, part (its 1985 name not known)",1985,1985,1961-1970,landmark,modeled,,,-92.31878,34.67781,3.5,,city-outline,,1102,89596,1985/landmarks/metropolitan-career-technical-center-building-part.glb
 metropolitan-career-technical-center-building,Metropolitan Vocational Center,1985,1985,1964,landmark,modeled,,,-92.31816,34.67783,3.6,,city-outline,,100,10948,1985/landmarks/metropolitan-career-technical-center-building.glb
 mills-school,Mills school (by 1970),1985,1985,1961-1970,landmark,modeled,,,-92.25253,34.67340,181.7,,city-outline,,2356,185208,1985/landmarks/mills-school.glb
+moore-building,"Moore Building, Center Street at West Sixth (1929)",1985,1985,1929,landmark,modeled,,,-92.27333,34.74362,189.3,,sanborn,,272879,9614768,1985/landmarks/moore-building.glb
 mosaic-templars-temple,"Mosaic Templars of America National Grand Temple (1913), the 1918 annex gone (burned 1984), as on 17 April 1985",1985,1985,1913,landmark,modeled,,,-92.27705,34.74084,8.8,,sanborn,,24701,1277660,1985/landmarks/mosaic-templars-temple.glb
 murphy-jeffries-building,Murphy-Jeffries Building,1985,1985,1925,landmark,modeled,,,-92.28981,34.72069,273,,sanborn,,12498,644580,1985/landmarks/murphy-jeffries-building.glb
 national-investors-life-building,"National Investors Life Building, S Broadway",1985,1985,1964,landmark,modeled,,,-92.27500,34.74744,279.4,,aerial-1983,,130,13184,1985/landmarks/national-investors-life-building.glb
@@ -1352,7 +1358,7 @@ professor-bowl-west,Professor Bowl West,1985,1985,1970-Feb 1983,landmark,modeled
 pulaski-academy-bo500063856,Pulaski Academy (part),1985,1985,1970-Feb 1983,landmark,modeled,,,-92.41207,34.77200,343.4,,city-outline,,2346,188040,1985/landmarks/pulaski-academy-bo500063856.glb
 pulaski-academy,Pulaski Academy,1985,1985,1970-Feb 1983,landmark,modeled,,,-92.41443,34.77177,36.4,,city-outline,,3186,253700,1985/landmarks/pulaski-academy.glb
 pulaski-county-detention-home-1985,"Pulaski County Detention Home, later building",1985,1985,,landmark,modeled,,,-92.30590,34.72498,17.9,,aerial-1983,,15207,715784,1985/landmarks/pulaski-county-detention-home-1985.glb
-pulaski-courthouse-1889-1985,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), clock tower cut down to its base",1985,1985,1887-89,landmark,modeled,,,-92.27440,34.74791,188.4,,sanborn,,80641,3912900,1985/landmarks/pulaski-courthouse-1889-1985.glb
+pulaski-courthouse-1889-1985,"Pulaski County Courthouse, the 1887-89 building (Max A. Orlopp Jr.), clock tower cut down to its base",1985,1985,1887-89,landmark,modeled,,,-92.27440,34.74791,189.1,,,,493547,22867788,1985/landmarks/pulaski-courthouse-1889-1985.glb
 pulaski-heights-masonic-lodge-673,"Pulaski Heights Masonic Lodge No. 673, F. & A. M., on Kavanaugh Boulevard",1985,1985,before 1939,landmark,modeled,,,-92.32347,34.75760,181,,sanborn,,23244,1131304,1985/landmarks/pulaski-heights-masonic-lodge-673.glb
 pulaski-tech-building-a-nlr,Pulaski Tech Building A NLR,1985,1985,1970-Feb 1983,landmark,modeled,,,-92.30064,34.78308,38.1,,city-outline,,3180,256344,1985/landmarks/pulaski-tech-building-a-nlr.glb
 quapaw-quarter-nursing-center,"Quapaw Quarter Nursing Center, South Cumberland Street",1985,1985,1975,landmark,modeled,,,-92.27127,34.73371,8.9,,aerial-1983,,487,31152,1985/landmarks/quapaw-quarter-nursing-center.glb
@@ -1360,7 +1366,7 @@ quapaw-towers,Quapaw Towers,1985,1985,1967,landmark,modeled,,,-92.26397,34.74016
 quigley-stadium,Quigley Stadium,1985,1985,1936-37,landmark,modeled,,,-92.30174,34.73690,2.1,,aerial-1960,,61585,3232584,1985/landmarks/quigley-stadium.glb
 ray-winder-field,"Ray Winder Field (Travelers Field, 1932), Fair Park",1985,1985,1931-32,landmark,modeled,,,-92.32811,34.74568,288.5,,sanborn,,86617,4627944,1985/landmarks/ray-winder-field.glb
 red-carpet-inn,"Little Rock Job Corps Center, Vance (built 1974 as the Red Carpet Inn)",1985,1985,1974,landmark,modeled,,,-92.26553,34.72884,241.2,,aerial-1983,,31210,1497048,1985/landmarks/red-carpet-inn.glb
-red-crown-building,Red Crown Building,1985,1985,,landmark,modeled,,,-92.26954,34.73782,9,,sanborn,,12346,580416,1985/landmarks/red-crown-building.glb
+red-crown-building,Red Crown Building,1985,1985,,landmark,modeled,,,-92.26954,34.73782,9,,aerial-1960,,12346,580416,1985/landmarks/red-crown-building.glb
 ridge-road-middle-school-nlr,Ridge Road Middle School NLR,1985,1985,by Feb 1983,landmark,modeled,,,-92.26518,34.79653,348.2,,city-outline,,3084,243012,1985/landmarks/ridge-road-middle-school-nlr.glb
 robinson-auditorium,"Joseph Taylor Robinson Memorial Auditorium (1939-40), W Markham",1985,1985,1939-40,landmark,modeled,,,-92.27446,34.74925,188.9,,sanborn,,31591,1408860,1985/landmarks/robinson-auditorium.glb
 rock-island-biddle-car-repair-shop,Car Repair Shop,1985,1985,before 1939,landmark,modeled,,,-92.26225,34.71726,168,,sanborn,,108664,5008668,1985/landmarks/rock-island-biddle-car-repair-shop.glb
@@ -1393,7 +1399,7 @@ stephens-building-under-construction,"First South Building / Stephens Building, 
 sylvan-hills-high-school,Sylvan Hills High School,1985,1985,by Feb 1983,landmark,modeled,,,-92.23543,34.85028,307.4,,city-outline,,3556,282688,1985/landmarks/sylvan-hills-high-school.glb
 temple-baptist-church,"Temple Baptist Church and its hall, Wright Avenue",1985,1985,1950s,landmark,modeled,,,-92.30076,34.73275,182.3,,sanborn,,11375,508496,1985/landmarks/temple-baptist-church.glb
 temple-bnai-israel-1975,"Temple B'nai Israel (1975), N Rodney Parham",1985,1985,dedicated 1975,landmark,modeled,,,-92.40314,34.78652,1.1,,aerial-1983,,162,14448,1985/landmarks/temple-bnai-israel-1975.glb
-terminal-hotel,"Station House apartments (the former Terminal Hotel), Markham and Victory",1985,1985,c.1905-09,landmark,modeled,,,-92.28557,34.74994,278,,sanborn,,11442,560396,1985/landmarks/terminal-hotel.glb
+terminal-hotel,"Station House apartments (the former Terminal Hotel), Markham and Victory",1985,1985,c.1905-09,landmark,modeled,,,-92.28557,34.74994,279.2,,sanborn,,87984,4053928,1985/landmarks/terminal-hotel.glb
 terry-elementary,Terry Elementary,1985,1985,1961-1970,landmark,modeled,,,-92.39535,34.75850,53,,city-outline,,1270,102256,1985/landmarks/terry-elementary.glb
 tower-building-1985,"The Tower Building (1960), 4th and Center, after the 1982-83 renovation (as on 17 April 1985)",1985,1985,c.1958-1960,landmark,modeled,,,-92.27291,34.74570,188.9,,aerial-1983,,6290,445252,1985/landmarks/tower-building-1985.glb
 tuf-nut-garment-manufacturing-company,"Tuf Nut Garment Manufacturing Company building, South Rock Street (1922, enlarged 1946; Dailey's office furniture, with the 1966 office strip)",1985,1985,1922,landmark,modeled,,,-92.26749,34.74542,99.3,,sanborn,,11754,583740,1985/landmarks/tuf-nut-garment-manufacturing-company.glb
@@ -1432,7 +1438,7 @@ watson-elementary,Watson Elementary,1985,1985,1961-1970,landmark,modeled,,,-92.3
 western-hills-elementary,Western Hills Elementary (zigzag roof),1985,1985,1961-1970,landmark,modeled,,,-92.35844,34.70857,1.3,,city-outline,,3680,291368,1985/landmarks/western-hills-elementary.glb
 woodruff-school-1985,"William E. Woodruff School (1911), West 7th Street, with the additions of 1925, 1950 and 1980, 1985",1985,1985,1911,landmark,modeled,,,-92.30710,34.74586,183.5,,sanborn,,33245,1390880,1985/landmarks/woodruff-school-1985.glb
 worthen-bank-1928,"The Worthen Bank Building (George R. Mann, 1928), Main at 4th",1985,1985,1928,landmark,modeled,,,-92.27057,34.74496,278.8,,sanborn,,1535,102404,1985/landmarks/worthen-bank-1928.glb
-worthen-bank-building,Worthen Bank Building,1985,1985,November 1969,landmark,modeled,,,-92.27309,34.74473,189.4,,,,15980,738268,1985/landmarks/worthen-bank-building.glb
+worthen-bank-building,Worthen Bank Building,1985,1985,November 1969,landmark,modeled,,,-92.27309,34.74473,189.4,,aerial-1983,,51626,2287208,1985/landmarks/worthen-bank-building.glb
 zoo-cat-house,Little Rock Zoo: Big Cat House,1985,1985,1934,landmark,modeled,,,-92.33295,34.74627,107.5,,usgs-quad-1961,,10830,575972,1985/landmarks/zoo-cat-house.glb
 zoo-monkey-house,Little Rock Zoo: Reptile House and Tropical Bird House (the Monkey House of 1936),1985,1985,1936,landmark,modeled,,,-92.33149,34.74621,169.4,,sanborn,,10623,556880,1985/landmarks/zoo-monkey-house.glb
 alexander-road-over-creek-e13961-1985,Alexander Road bridge,1985,1985,1940,structure,modeled,,,-92.41239,34.64105,180,92.25,aerial-1983,,2798,130628,1985/structures/alexander-road-over-creek-e13961-1985.glb
@@ -1479,6 +1485,7 @@ bridge-w78037143-1985--2,"Bridge, road not named",1985,1985,1977,structure,model
 bridge-w78037143-1985,"Bridge, road not named",1985,1985,1977,structure,modeled,,,-92.26831,34.70959,180,81.73,aerial-1983,,15253,639184,1985/structures/bridge-w78037143-1985.glb
 bridgeway-road-w51319843-1985,Bridgeway Road bridge,1985,1985,1972,structure,modeled,,,-92.35121,34.81513,180,89.75,aerial-1983,,5896,251228,1985/structures/bridgeway-road-w51319843-1985.glb
 cantrell-over-i-430,Cantrell Road over I-430,1985,1985,1973,structure,modeled,,,-92.39094,34.78821,180,163.27,aerial-1983,,28790,1101888,1985/structures/cantrell-over-i-430.glb
+cantrell-road-viaduct-1961,Cantrell Road viaduct,1985,1985,1930,structure,modeled,,,-92.29305,34.75427,180,71.14,aerial-1983,,33292,1298072,1985/structures/cantrell-road-viaduct-1961.glb
 cantrell-road-w684386809-1985,Cantrell Road bridge,1985,1985,1984,structure,modeled,,,-92.44411,34.80219,180,88.72,aerial-1983,,5256,231320,1985/structures/cantrell-road-w684386809-1985.glb
 cedar-hill-road-w481097824-1985,Cedar Hill Road over the railroad,1985,1985,1972,structure,modeled,,,-92.30826,34.76303,180,87.66,aerial-1983,,9119,412920,1985/structures/cedar-hill-road-w481097824-1985.glb
 center-street-w35740788-1985,Center Street over Wilbur D. Mills Freeway,1985,1985,1979,structure,modeled,,,-92.27467,34.73857,180,95.69,aerial-1983,,5781,237188,1985/structures/center-street-w35740788-1985.glb
@@ -1535,7 +1542,7 @@ i-40-us-65-w77820036-1985,I-40/US 65 over Valley View Drive,1985,1985,1965,struc
 i-40-w49546344-1985,I-40 over the railroad,1985,1985,1962,structure,modeled,,,-92.21122,34.77955,180,87.89,aerial-1983,,38994,1607468,1985/structures/i-40-w49546344-1985.glb
 i-430-arkansas-river-bridge,I-430 Arkansas River Bridge (1974) (as on 17 April 1985),1985,1985,opened December 1974,structure,modeled,,,-92.37559,34.80045,180,80,osm,yes,6438,440108,1985/structures/i-430-arkansas-river-bridge.glb
 i-430-i-30-ramps,I-430 ramp at I-30 bridge,1985,1985,1974,structure,modeled,,,-92.40241,34.66179,180,110.62,aerial-1983,,9566,396316,1985/structures/i-430-i-30-ramps.glb
-i-430-i-630-nb,I-430 over Hermitage Road,1985,1985,1975,structure,modeled,,,-92.39141,34.74840,180,123.47,aerial-1983,,19593,760216,1985/structures/i-430-i-630-nb.glb
+i-430-i-630-nb,I-430 over Hermitage Road,1985,1985,1975,structure,modeled,,,-92.39145,34.74840,180,123.46,aerial-1983,,23259,906984,1985/structures/i-430-i-630-nb.glb
 i-430-i-630-ramps,Bridge over Wilbur D. Mills Freeway,1985,1985,1975,structure,modeled,,,-92.38186,34.74824,180,131.38,aerial-1983,,13197,552192,1985/structures/i-430-i-630-ramps.glb
 i-430-us-70-w110235841-1985,I-430/US 70 over West Baseline Road,1985,1985,1974,structure,modeled,,,-92.40653,34.67092,180,93.81,aerial-1983,,10210,404340,1985/structures/i-430-us-70-w110235841-1985.glb
 i-430-us-70-w893146075-1985,I-430/US 70 bridge,1985,1985,1975,structure,modeled,,,-92.40731,34.67446,180,90.47,aerial-1983,,18153,753768,1985/structures/i-430-us-70-w893146075-1985.glb
