@@ -1,5 +1,5 @@
 {
- "count": 1663,
+ "count": 1664,
  "models": [
   {
    "id": "abc-manual-training-1913",
@@ -32510,8 +32510,8 @@
    "elev_m": 73.78,
    "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 248506,
-   "bytes": 13906940,
+   "triangles": 240378,
+   "bytes": 13468044,
    "file": "1985/structures/baring-cross-bridge-1985.glb"
   },
   {
@@ -36165,6 +36165,28 @@
    "triangles": 18345,
    "bytes": 732956,
    "file": "1985/structures/rodney-parham-i-430.glb"
+  },
+  {
+   "id": "rose-creek-spur-bridge-1985",
+   "name": "Rose Creek spur bridge",
+   "era": 1985,
+   "stands_in": [
+    1985
+   ],
+   "built": "1984",
+   "kind": "structure",
+   "method": "modeled",
+   "confidence": null,
+   "style": null,
+   "lon": -92.29281,
+   "lat": 34.75385,
+   "heading": 195.3,
+   "elev_m": 74.59,
+   "plan_source": "aerial-1983",
+   "osm": false,
+   "triangles": 118150,
+   "bytes": 5235472,
+   "file": "1985/structures/rose-creek-spur-bridge-1985.glb"
   },
   {
    "id": "scott-street-w174621732-1985",
