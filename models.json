@@ -36138,10 +36138,10 @@
    "lat": 34.74931,
    "heading": 92.0,
    "elev_m": 76.47,
-   "plan_source": "aerial",
+   "plan_source": "aerial-1983",
    "osm": false,
-   "triangles": 336448,
-   "bytes": 20266040,
+   "triangles": 330798,
+   "bytes": 19965364,
    "file": "1985/structures/rock-island-bridge-1985.glb"
   },
   {
